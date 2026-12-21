@@ -1,5 +1,5 @@
-Output: Protel
-Type  : ProtelNetlist
+Output: Protel2 Netlist
+Type  : Protel2Netlist
 From  : Project [ECTU.PrjPcb]
    Generated File[ECTU.NET]
 
@@ -7,4 +7,4 @@ From  : Project [ECTU.PrjPcb]
 Files Generated   : 1
 Documents Printed : 0
 
-Finished Output Generation At 13:21:36 On 03/11/2026
+Finished Output Generation At 16:05:46 On 06/12/2026

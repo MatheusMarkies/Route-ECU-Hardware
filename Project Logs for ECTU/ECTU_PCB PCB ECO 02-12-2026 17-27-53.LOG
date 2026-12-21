@@ -1,0 +1,243 @@
+Removed Pin From Net: NetName=GND Pin=D25-A
+Removed Pin From Net: NetName=RELAY1_CMD Pin=D25-C
+Removed Pin From Net: NetName=GND Pin=D27-A
+Removed Pin From Net: NetName=RELAY2_CMD Pin=D27-C
+Removed Pin From Net: NetName=PWM3_LEVEL_SEL Pin=U1-2
+Removed Pin From Net: NetName=PWM4_LEVEL_SEL Pin=U1-37
+Removed Pin From Net: NetName=RELAY2_CMD Pin=U1-57
+Removed Pin From Net: NetName=PWM1_CMD Pin=U1-59
+Removed Pin From Net: NetName=PWM2_CMD Pin=U1-60
+Removed Pin From Net: NetName=PWM3_CMD Pin=U1-61
+Removed Pin From Net: NetName=PWM4_CMD Pin=U1-62
+Removed Pin From Net: NetName=PWM1_LEVEL_SEL Pin=U1-97
+Removed Pin From Net: NetName=PWM2_LEVEL_SEL Pin=U1-98
+Removed Pin From Net: NetName=CAN_CTRL_INT1_N Pin=U2-51
+Change Component Footprint: Designator=D25 Old Footprint=DIO_BZT52C3V3_RHG New Footprint=DIO_BZT52C4V3-7-F
+Change Component Footprint: Designator=D27 Old Footprint=DIO_BZT52C3V3_RHG New Footprint=DIO_BZT52C4V3-7-F
+Change Component Comment : Designator=D25 Old Comment=BZT52C3V3_RHG New Comment=BZT52C4V3-7-F
+Change Component Comment : Designator=D27 Old Comment=BZT52C3V3_RHG New Comment=BZT52C4V3-7-F
+Change Component Designator: OldDesignator=R? NewDesignator=R134
+Change Component Designator: OldDesignator=R? NewDesignator=R135
+Change Component Designator: OldDesignator=R? NewDesignator=R136
+Change Component Designator: OldDesignator=R? NewDesignator=R137
+Change Component Designator: OldDesignator=R? NewDesignator=R138
+Change Component Designator: OldDesignator=R? NewDesignator=R139
+Change Component Designator: OldDesignator=R? NewDesignator=R140
+Change Component Designator: OldDesignator=R? NewDesignator=R141
+Change Component Designator: OldDesignator=R? NewDesignator=R142
+Change Component Designator: OldDesignator=R? NewDesignator=R143
+Change Component Designator: OldDesignator=R? NewDesignator=R144
+Change Component Designator: OldDesignator=R? NewDesignator=R145
+Change Component Designator: OldDesignator=R? NewDesignator=R146
+Change Component Designator: OldDesignator=R? NewDesignator=R147
+Change Component Designator: OldDesignator=R? NewDesignator=R148
+Change Component Designator: OldDesignator=R? NewDesignator=R149
+Change Component Designator: OldDesignator=U? NewDesignator=U37
+Change Component Designator: OldDesignator=U? NewDesignator=U38
+Change Component Designator: OldDesignator=U? NewDesignator=U39
+Change Component Designator: OldDesignator=U? NewDesignator=U40
+Change component parameters: Designator = "D25" ("D25"); Footprint = "DIO_BZT52C3V3_RHG"; UniqueID = "\DRZNJHOR" ("\DRZNJHOR")
+Change component parameters (AddParameter): Name = "DATASHEET_URL"; Value = "https://s3.amazonaws.com/snapeda/datasheet/BZT52C4V3-7-F_Diodes_Inc..pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MANUFACTURER"; Value = "Diodes Inc."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MAXIMUM_PACKAGE_HEIGHT"; Value = "1.45mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MPN"; Value = "BZT52C4V3-7-F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOD-123 Fairchild Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PARTREV"; Value = "38-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/BZT52C4V3-7-F/Diodes+Inc./view-part/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "STANDARD"; Value = "Manufacturer Recommendations"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "UNIT"; Value = "mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "D27" ("D27"); Footprint = "DIO_BZT52C3V3_RHG"; UniqueID = "\RPXGFOYZ" ("\RPXGFOYZ")
+Change component parameters (AddParameter): Name = "DATASHEET_URL"; Value = "https://s3.amazonaws.com/snapeda/datasheet/BZT52C4V3-7-F_Diodes_Inc..pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MANUFACTURER"; Value = "Diodes Inc."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MAXIMUM_PACKAGE_HEIGHT"; Value = "1.45mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MPN"; Value = "BZT52C4V3-7-F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOD-123 Fairchild Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PARTREV"; Value = "38-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/BZT52C4V3-7-F/Diodes+Inc./view-part/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "STANDARD"; Value = "Manufacturer Recommendations"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "UNIT"; Value = "mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J10(TE_796739-2)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Centerline_Pitch"; Value = "9.53 mm[.375 in]"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant with Exemptions"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "796739-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number_of_Positions"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/796739-2/TE%20Connectivity%20AMP%20Connectors/view-part/279084/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TE_purchase_URL"; Value = "https://www.te.com/usa-en/product-796739-2.html?te_bu=Cor&te_type=disp&te_campaign=seda_glo_cor-seda-global-disp-prtnr-fy19-seda-model-bom-cta_sma-317_1&elqCampaignId=32493"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R124(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R125(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R126(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R127(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R128(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R129(RESC3116X65N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC1206FR-074K7L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "3116 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R130(RESC3116X65N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC1206FR-074K7L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "3116 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R131(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R132(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R133(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R150(RES_ERJU03J223V)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ERJU03J223V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1608-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ERJU03J223V/Panasonic/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R151(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R152(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=RELAY1_CMD Pin=D25-1
+Added Pin To Net: NetName=GND Pin=D25-2
+Added Pin To Net: NetName=RELAY2_CMD Pin=D27-1
+Added Pin To Net: NetName=GND Pin=D27-2
+Added Pin To Net: NetName=VBAT_IN Pin=J10-1
+Added Pin To Net: NetName=GND Pin=J10-2
+Added Pin To Net: NetName=CAN_CTRL_CS_N Pin=R124-1
+Added Pin To Net: NetName=V3V3 Pin=R124-2
+Added Pin To Net: NetName=SD_D0 Pin=R125-1
+Added Pin To Net: NetName=V3V3 Pin=R125-2
+Added Pin To Net: NetName=SD_D1 Pin=R126-1
+Added Pin To Net: NetName=V3V3 Pin=R126-2
+Added Pin To Net: NetName=SD_D2 Pin=R127-1
+Added Pin To Net: NetName=V3V3 Pin=R127-2
+Added Pin To Net: NetName=SD_D3 Pin=R128-1
+Added Pin To Net: NetName=V3V3 Pin=R128-2
+Added Pin To Net: NetName=V3V3 Pin=R129-1
+Added Pin To Net: NetName=ADC2_CS_N Pin=R129-2
+Added Pin To Net: NetName=V3V3 Pin=R130-1
+Added Pin To Net: NetName=ADC1_CS_N Pin=R130-2
+Added Pin To Net: NetName=TEMP_SDA Pin=R131-1
+Added Pin To Net: NetName=V3V3 Pin=R131-2
+Added Pin To Net: NetName=TEMP_SCL Pin=R132-1
+Added Pin To Net: NetName=V3V3 Pin=R132-2
+Added Pin To Net: NetName=EGT_CS_N Pin=R133-1
+Added Pin To Net: NetName=V3V3 Pin=R133-2
+Added Pin To Net: NetName=SD_CMD Pin=R150-1
+Added Pin To Net: NetName=V3V3 Pin=R150-2
+Added Pin To Net: NetName=V3V3 Pin=R151-2
+Added Pin To Net: NetName=V3V3 Pin=R152-2
+Added Pin To Net: NetName=RELAY2_CMD Pin=U1-91
+Added Pin To Net: NetName=PWM3_CMD Pin=U2-27
+Added Pin To Net: NetName=PWM4_CMD Pin=U2-28
+Added Pin To Net: NetName=PWM1_LEVEL_SEL Pin=U2-29
+Added Pin To Net: NetName=CAN_CTRL_INT1_N Pin=U2-52
+Added Pin To Net: NetName=PWM2_LEVEL_SEL Pin=U2-57
+Added Pin To Net: NetName=PWM1_CMD Pin=U2-58
+Added Pin To Net: NetName=PWM2_CMD Pin=U2-59
+Added Pin To Net: NetName=PWM3_LEVEL_SEL Pin=U2-60
+Added Pin To Net: NetName=PWM4_LEVEL_SEL Pin=U2-61
+Added Pin To Net: NetName=GND Pin=U6-3
+Added Pin To Net: NetName=GND Pin=U7-3
+Added Pin To Net: NetName=NetR151_1 Pin=R151-1
+Added Pin To Net: NetName=NetR151_1 Pin=U6-2
+Added Net: Name=NetR151_1
+Added Pin To Net: NetName=NetR152_1 Pin=R152-1
+Added Pin To Net: NetName=NetR152_1 Pin=U7-2
+Added Net: Name=NetR152_1
+Added Member To Class: ClassName=PowerManagement Member=Component J10 796739-2
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R124 10K
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R125 10K
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R126 10K
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R127 10K
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R128 10K
+Added Member To Class: ClassName=ExternalInterface Member=Component R129 10K
+Added Member To Class: ClassName=ExternalInterface Member=Component R130 10K
+Added Member To Class: ClassName=TemperatureSensors Member=Component R131 4.7K
+Added Member To Class: ClassName=TemperatureSensors Member=Component R132 4.7K
+Added Member To Class: ClassName=TemperatureSensors Member=Component R133 10K
+Added Member To Class: ClassName=BSPD Member=Component R134 10K
+Added Member To Class: ClassName=BSPD Member=Component R135 10K
+Added Member To Class: ClassName=BSPD Member=Component R136 10K
+Added Member To Class: ClassName=BSPD Member=Component R138 10K
+Added Member To Class: ClassName=BSPD Member=Component R139 80K
+Added Member To Class: ClassName=BSPD Member=Component R140 10K
+Added Member To Class: ClassName=BSPD Member=Component R141 80K
+Added Member To Class: ClassName=BSPD Member=Component R142 80K
+Added Member To Class: ClassName=BSPD Member=Component R143 80K
+Added Member To Class: ClassName=BSPD Member=Component R144 10K
+Added Member To Class: ClassName=BSPD Member=Component R145 10K
+Added Member To Class: ClassName=BSPD Member=Component R146 10K
+Added Member To Class: ClassName=BSPD Member=Component R147 10K
+Added Member To Class: ClassName=BSPD Member=Component R148 10K
+Added Member To Class: ClassName=BSPD Member=Component R149 10K
+Added Member To Class: ClassName=CommunicationInterfaces Member=Component R150 10K
+Added Member To Class: ClassName=ExternalInterface Member=Component R151 10K
+Added Member To Class: ClassName=ExternalInterface Member=Component R152 10K
+Added Member To Class: ClassName=BSPD Member=Component U37 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U38 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U40 LM393D
