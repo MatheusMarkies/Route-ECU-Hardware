@@ -1,0 +1,532 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C56
+Change Component Designator: OldDesignator=C? NewDesignator=C57
+Change Component Designator: OldDesignator=C? NewDesignator=C58
+Change Component Designator: OldDesignator=C? NewDesignator=C59
+Change Component Designator: OldDesignator=C? NewDesignator=C60
+Change Component Designator: OldDesignator=C? NewDesignator=C128
+Change Component Designator: OldDesignator=DA? NewDesignator=DA1
+Change Component Designator: OldDesignator=U? NewDesignator=U46
+Added Component: Designator=C55(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C61(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C62(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C63(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C127(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C129(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C130(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C131(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C132(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D18(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DA2(SOT95P280X145-5N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SN74AHC1G08DBVRE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-5 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R169(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R170(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R171(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R172(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R173(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R174(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R175(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R176(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R177(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R178(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R179(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R180(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R181(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R182(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R183(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R184(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R185(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R186(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R187(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R188(TRIM_TC33X-2-103E)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "TC33X-103ECT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TC33X-2-103E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-23 Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/TC33X-2-103E/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R189(TRIM_TC33X-2-103E)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "TC33X-103ECT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TC33X-2-103E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-23 Bourns"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/TC33X-2-103E/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R190(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R191(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R192(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=T1(SOT23)
+Add component (AddParameter): Name = "DATASHEET_URL"; Value = "https://s3.amazonaws.com/snapeda/datasheet/2N7002K_onsemi.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANUFACTURER"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "2N7002K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/2N7002K/Onsemi/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=T2(SOT23)
+Add component (AddParameter): Name = "DATASHEET_URL"; Value = "https://s3.amazonaws.com/snapeda/datasheet/2N7002K_onsemi.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANUFACTURER"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "2N7002K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/2N7002K/Onsemi/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U45(SOIC127P599X175-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM393D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U47(SOIC127P599X175-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM393D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U48(SOIC127P599X175-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM393D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U49(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SN74LVC2G17DBVR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SN74LVC2G17DBVR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U50(SOIC127P600X175-14N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Toshiba"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "74HC132D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-14 Toshiba Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U51(SOIC127P599X175-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM393D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U52(SOP65P400X130-8N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SN74LVC1G74DCTR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SN74LVC1G74DCTR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SSOP-8 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SN74LVC1G74DCTR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BSPD_VBAT Pin=C55-1
+Added Pin To Net: NetName=GND Pin=C55-2
+Added Pin To Net: NetName=GND Pin=C61-2
+Added Pin To Net: NetName=BSPD_VBAT Pin=C62-1
+Added Pin To Net: NetName=GND Pin=C62-2
+Added Pin To Net: NetName=BSPD_VBAT Pin=C63-1
+Added Pin To Net: NetName=GND Pin=C63-2
+Added Pin To Net: NetName=GND Pin=C127-2
+Added Pin To Net: NetName=BSPD_VBAT Pin=C129-1
+Added Pin To Net: NetName=GND Pin=C129-2
+Added Pin To Net: NetName=GND Pin=C130-1
+Added Pin To Net: NetName=BSPD_5V Pin=C130-2
+Added Pin To Net: NetName=GND Pin=C131-1
+Added Pin To Net: NetName=BSPD_5V Pin=C131-2
+Added Pin To Net: NetName=GND Pin=C132-1
+Added Pin To Net: NetName=BSPD_5V Pin=C132-2
+Added Pin To Net: NetName=GND Pin=D18-C
+Added Pin To Net: NetName=SENS_RAIL_OK Pin=R169-1
+Added Pin To Net: NetName=BSPD_5V Pin=R169-2
+Added Pin To Net: NetName=BSPD_5V Pin=R170-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=R171-1
+Added Pin To Net: NetName=BSPD_5V Pin=R172-1
+Added Pin To Net: NetName=GND Pin=R173-2
+Added Pin To Net: NetName=GND Pin=R174-2
+Added Pin To Net: NetName=GND Pin=R175-2
+Added Pin To Net: NetName=BSPD_5V Pin=R176-1
+Added Pin To Net: NetName=BSPD_5V Pin=R178-1
+Added Pin To Net: NetName=V5V0_SENS Pin=R179-1
+Added Pin To Net: NetName=BSPD_5V Pin=R181-1
+Added Pin To Net: NetName=BSPD_5V Pin=R183-2
+Added Pin To Net: NetName=GND Pin=R184-2
+Added Pin To Net: NetName=BSPD_5V Pin=R185-1
+Added Pin To Net: NetName=V5V0_SENS Pin=R186-1
+Added Pin To Net: NetName=V5V0_SENS Pin=R187-1
+Added Pin To Net: NetName=GND Pin=R190-2
+Added Pin To Net: NetName=GND Pin=R191-2
+Added Pin To Net: NetName=GND Pin=T1-2
+Added Pin To Net: NetName=SENS_TIMER_RST Pin=T2-1
+Added Pin To Net: NetName=GND Pin=T2-2
+Added Pin To Net: NetName=SENS_RAIL_OK Pin=U45-1
+Added Pin To Net: NetName=V5V0_SENS Pin=U45-3
+Added Pin To Net: NetName=GND Pin=U45-4
+Added Pin To Net: NetName=BSPD_VBAT Pin=U45-8
+Added Pin To Net: NetName=TPS1_ADC Pin=U47-2
+Added Pin To Net: NetName=GND Pin=U47-4
+Added Pin To Net: NetName=TPS2_ADC Pin=U47-5
+Added Pin To Net: NetName=BSPD_VBAT Pin=U47-8
+Added Pin To Net: NetName=GND Pin=U48-4
+Added Pin To Net: NetName=BSPD_VBAT Pin=U48-8
+Added Pin To Net: NetName=GND Pin=U49-2
+Added Pin To Net: NetName=BSPD_5V Pin=U49-5
+Added Pin To Net: NetName=GND Pin=U50-7
+Added Pin To Net: NetName=BSPD_5V Pin=U50-14
+Added Pin To Net: NetName=BSE_F_ADC Pin=U51-2
+Added Pin To Net: NetName=GND Pin=U51-4
+Added Pin To Net: NetName=BSE_R_ADC Pin=U51-6
+Added Pin To Net: NetName=BSPD_VBAT Pin=U51-8
+Added Pin To Net: NetName=BSPD_5V Pin=U52-2
+Added Pin To Net: NetName=GND Pin=U52-4
+Added Pin To Net: NetName=BSPD_5V Pin=U52-7
+Added Pin To Net: NetName=BSPD_5V Pin=U52-8
+Added Pin To Net: NetName=BRAKE_HARD_N Pin=R185-2
+Added Pin To Net: NetName=BRAKE_HARD_N Pin=U50-4
+Added Pin To Net: NetName=BRAKE_HARD_N Pin=U50-5
+Added Pin To Net: NetName=BRAKE_HARD_N Pin=U51-1
+Added Pin To Net: NetName=BRAKE_HARD_N Pin=U51-7
+Added Net: Name=BRAKE_HARD_N
+Added Pin To Net: NetName=BRAKE_HARD Pin=U50-6
+Added Pin To Net: NetName=BRAKE_HARD Pin=U50-10
+Added Net: Name=BRAKE_HARD
+Added Pin To Net: NetName=BRAKE_TIMER_CAP Pin=C61-1
+Added Pin To Net: NetName=BRAKE_TIMER_CAP Pin=R176-2
+Added Pin To Net: NetName=BRAKE_TIMER_CAP Pin=R177-1
+Added Pin To Net: NetName=BRAKE_TIMER_CAP Pin=U48-6
+Added Net: Name=BRAKE_TIMER_CAP
+Added Pin To Net: NetName=BRAKE_TIMER_RST Pin=T1-1
+Added Pin To Net: NetName=BRAKE_TIMER_RST Pin=U50-8
+Added Pin To Net: NetName=BRAKE_TIMER_RST Pin=U50-12
+Added Pin To Net: NetName=BRAKE_TIMER_RST Pin=U50-13
+Added Net: Name=BRAKE_TIMER_RST
+Added Pin To Net: NetName=BRAKE_TPS_REQ Pin=U50-11
+Added Net: Name=BRAKE_TPS_REQ
+Added Pin To Net: NetName=BSE_F_VREF_HARD Pin=R188-2
+Added Pin To Net: NetName=BSE_F_VREF_HARD Pin=R188-3
+Added Pin To Net: NetName=BSE_F_VREF_HARD Pin=R190-1
+Added Pin To Net: NetName=BSE_F_VREF_HARD Pin=U51-3
+Added Net: Name=BSE_F_VREF_HARD
+Added Pin To Net: NetName=BSE_R_VREF_HARD Pin=R189-2
+Added Pin To Net: NetName=BSE_R_VREF_HARD Pin=R189-3
+Added Pin To Net: NetName=BSE_R_VREF_HARD Pin=R191-1
+Added Pin To Net: NetName=BSE_R_VREF_HARD Pin=U51-5
+Added Net: Name=BSE_R_VREF_HARD
+Added Pin To Net: NetName=BSPD_FAULT_LATCHED Pin=R192-1
+Added Pin To Net: NetName=BSPD_FAULT_LATCHED Pin=U52-3
+Added Net: Name=BSPD_FAULT_LATCHED
+Added Pin To Net: NetName=BSPD_FAULT_QUAL_N Pin=U49-4
+Added Pin To Net: NetName=BSPD_FAULT_QUAL_N Pin=U52-6
+Added Net: Name=BSPD_FAULT_QUAL_N
+Added Pin To Net: NetName=BSPD_PERMIT Pin=U45-7
+Added Net: Name=BSPD_PERMIT
+Added Pin To Net: NetName=BSPD_POR_OC_N Pin=U49-1
+Added Net: Name=BSPD_POR_OC_N
+Added Pin To Net: NetName=BSPD_POR_OK Pin=U49-6
+Added Pin To Net: NetName=BSPD_POR_OK Pin=U52-1
+Added Net: Name=BSPD_POR_OK
+Added Pin To Net: NetName=BSPD_RUN_LATCHED Pin=U52-5
+Added Net: Name=BSPD_RUN_LATCHED
+Added Pin To Net: NetName=BSPD_TRIP_OC_N Pin=R183-1
+Added Pin To Net: NetName=BSPD_TRIP_OC_N Pin=U48-1
+Added Pin To Net: NetName=BSPD_TRIP_OC_N Pin=U48-7
+Added Pin To Net: NetName=BSPD_TRIP_OC_N Pin=U49-3
+Added Net: Name=BSPD_TRIP_OC_N
+Added Pin To Net: NetName=BSPD_VREF_2V5 Pin=R172-2
+Added Pin To Net: NetName=BSPD_VREF_2V5 Pin=R175-1
+Added Pin To Net: NetName=BSPD_VREF_2V5 Pin=U45-6
+Added Pin To Net: NetName=BSPD_VREF_2V5 Pin=U48-3
+Added Pin To Net: NetName=BSPD_VREF_2V5 Pin=U48-5
+Added Net: Name=BSPD_VREF_2V5
+Added Pin To Net: NetName=NetD18_A Pin=D18-A
+Added Pin To Net: NetName=NetD18_A Pin=R192-2
+Added Net: Name=NetD18_A
+Added Pin To Net: NetName=NetR177_2 Pin=R177-2
+Added Pin To Net: NetName=NetR177_2 Pin=T1-3
+Added Net: Name=NetR177_2
+Added Pin To Net: NetName=NetR180_2 Pin=R180-2
+Added Pin To Net: NetName=NetR180_2 Pin=T2-3
+Added Net: Name=NetR180_2
+Added Pin To Net: NetName=NetR186_2 Pin=R186-2
+Added Pin To Net: NetName=NetR186_2 Pin=R188-1
+Added Net: Name=NetR186_2
+Added Pin To Net: NetName=NetR187_2 Pin=R187-2
+Added Pin To Net: NetName=NetR187_2 Pin=R189-1
+Added Net: Name=NetR187_2
+Added Pin To Net: NetName=SENS_TIMER_CAP Pin=C127-1
+Added Pin To Net: NetName=SENS_TIMER_CAP Pin=R178-2
+Added Pin To Net: NetName=SENS_TIMER_CAP Pin=R180-1
+Added Pin To Net: NetName=SENS_TIMER_CAP Pin=U48-2
+Added Net: Name=SENS_TIMER_CAP
+Added Pin To Net: NetName=SENS_VREF_LOW Pin=R170-2
+Added Pin To Net: NetName=SENS_VREF_LOW Pin=R173-1
+Added Pin To Net: NetName=SENS_VREF_LOW Pin=U45-2
+Added Net: Name=SENS_VREF_LOW
+Added Pin To Net: NetName=TPS1_VREF_10PCT Pin=R182-2
+Added Pin To Net: NetName=TPS1_VREF_10PCT Pin=R184-1
+Added Pin To Net: NetName=TPS1_VREF_10PCT Pin=U47-3
+Added Net: Name=TPS1_VREF_10PCT
+Added Pin To Net: NetName=TPS2_VREF_10PCT Pin=R179-2
+Added Pin To Net: NetName=TPS2_VREF_10PCT Pin=R182-1
+Added Pin To Net: NetName=TPS2_VREF_10PCT Pin=U47-6
+Added Net: Name=TPS2_VREF_10PCT
+Added Pin To Net: NetName=TPS_GT10_N Pin=R181-2
+Added Pin To Net: NetName=TPS_GT10_N Pin=U47-1
+Added Pin To Net: NetName=TPS_GT10_N Pin=U47-7
+Added Pin To Net: NetName=TPS_GT10_N Pin=U50-1
+Added Pin To Net: NetName=TPS_GT10_N Pin=U50-2
+Added Net: Name=TPS_GT10_N
+Added Pin To Net: NetName=TPS_GT10 Pin=U50-3
+Added Pin To Net: NetName=TPS_GT10 Pin=U50-9
+Added Net: Name=TPS_GT10
+Added Pin To Net: NetName=UV_SENSE Pin=R171-2
+Added Pin To Net: NetName=UV_SENSE Pin=R174-1
+Added Pin To Net: NetName=UV_SENSE Pin=U45-5
+Added Net: Name=UV_SENSE
+Added Member To Class: ClassName=BSPD Member=Component C55 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C56 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C57 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C58 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C60 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C61 4.7µF
+Added Member To Class: ClassName=BSPD Member=Component C62 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C63 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C127 4.7µF
+Added Member To Class: ClassName=BSPD Member=Component C128 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C129 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C130 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C131 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C132 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component D18 BSPD FAULT
+Added Member To Class: ClassName=BSPD Member=Component DA2 SN74AHC1G08DBVRE4
+Added Member To Class: ClassName=BSPD Member=Component R169 10K
+Added Member To Class: ClassName=BSPD Member=Component R170 10K
+Added Member To Class: ClassName=BSPD Member=Component R171 22K
+Added Member To Class: ClassName=BSPD Member=Component R172 10K
+Added Member To Class: ClassName=BSPD Member=Component R173 91K
+Added Member To Class: ClassName=BSPD Member=Component R174 10K
+Added Member To Class: ClassName=BSPD Member=Component R175 10K
+Added Member To Class: ClassName=BSPD Member=Component R176 249K
+Added Member To Class: ClassName=BSPD Member=Component R177 100
+Added Member To Class: ClassName=BSPD Member=Component R178 22K
+Added Member To Class: ClassName=BSPD Member=Component R179 18K
+Added Member To Class: ClassName=BSPD Member=Component R180 100
+Added Member To Class: ClassName=BSPD Member=Component R181 10K
+Added Member To Class: ClassName=BSPD Member=Component R182 64K
+Added Member To Class: ClassName=BSPD Member=Component R183 10K
+Added Member To Class: ClassName=BSPD Member=Component R184 18K
+Added Member To Class: ClassName=BSPD Member=Component R185 10K
+Added Member To Class: ClassName=BSPD Member=Component R186 10K
+Added Member To Class: ClassName=BSPD Member=Component R187 10K
+Added Member To Class: ClassName=BSPD Member=Component R188 TC33X-2-103E
+Added Member To Class: ClassName=BSPD Member=Component R189 TC33X-2-103E
+Added Member To Class: ClassName=BSPD Member=Component R190 10K
+Added Member To Class: ClassName=BSPD Member=Component R191 10K
+Added Member To Class: ClassName=BSPD Member=Component R192 2.2K
+Added Member To Class: ClassName=BSPD Member=Component T1 2N7002K
+Added Member To Class: ClassName=BSPD Member=Component T2 2N7002K
+Added Member To Class: ClassName=BSPD Member=Component U45 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U47 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U48 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U49 SN74LVC2G17DBVR
+Added Member To Class: ClassName=BSPD Member=Component U50 74HC132D
+Added Member To Class: ClassName=BSPD Member=Component U51 LM393D
+Added Member To Class: ClassName=BSPD Member=Component U52 SN74LVC1G74DCTR

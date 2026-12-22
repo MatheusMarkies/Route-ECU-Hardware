@@ -1,0 +1,229 @@
+Removed Pin From Net: NetName=V5V0 Pin=R134-1
+Removed Pin From Net: NetName=V5V0_SENS Pin=R135-1
+Removed Pin From Net: NetName=V5V0_SENS Pin=R136-1
+Removed Pin From Net: NetName=V5V0_SENS Pin=R137-1
+Removed Pin From Net: NetName=V5V0_SENS Pin=R138-1
+Removed Pin From Net: NetName=V5V0 Pin=R140-1
+Removed Pin From Net: NetName=V5V0 Pin=R148-1
+Removed Pin From Net: NetName=V5V0 Pin=R149-1
+Removed Pin From Net: NetName=V5V0 Pin=U37-8
+Removed Pin From Net: NetName=TPS1_ADC Pin=U38-3
+Removed Pin From Net: NetName=TPS1_ADC Pin=U38-6
+Removed Pin From Net: NetName=V5V0 Pin=U38-8
+Removed Pin From Net: NetName=V5V0 Pin=U39-8
+Removed Pin From Net: NetName=TPS1_ADC Pin=U40-3
+Removed Pin From Net: NetName=TPS1_ADC Pin=U40-6
+Removed Pin From Net: NetName=V5V0 Pin=U40-8
+Change Component Description : Designator=J12 Old Description=AMPSEAL Series, 35 Way Through Hole Plug Power Conn, with Solder Termination New Description=AMPSEAL Series, 35 Way Through Hole Plug Power Conn, with Solder Termination | TE Connectivity 1-776163-1
+Change Component Description : Designator=U3 Old Description=CAN Flexible Data Rate Transceiver New Description=CAN Flexible Data Rate Transceiver | Microchip Technology Inc. MCP2562FDT-H/SN
+Change Component Description : Designator=J9 Old Description=Condensador electrolÃ­tico de tantalio sÃ³lido MnO2 de 10 ÂµF, 10 V CC +/-10 %, serie T491 New Description=Condensador electrolÃ­tico de tantalio sÃ³lido MnO2 de 10 ÂµF, 10 V CC +/-10 %, serie T491 | KEMET T491A106K010AT
+Change Component Description : Designator=D25 Old Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 New Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 | Diodes Inc BZT52C4V3-7-F
+Change Component Description : Designator=D27 Old Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 New Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 | Diodes Inc BZT52C4V3-7-F
+Change Component Description : Designator=U13 Old Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP New Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP | Microchip Technology Inc. TC4424CPA
+Change Component Description : Designator=U14 Old Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP New Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP | Microchip Technology Inc. TC4424CPA
+Change Component Description : Designator=R90 Old Description=Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 New Description=Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D14(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D15(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D16(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D17(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DA?(SOT23-5)
+Add component (AddParameter): Name = "DATASHEET_URL"; Value = "https://s3.amazonaws.com/snapeda/datasheet/NC7SZ02M5X_Fairchild_Semiconductor.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANUFACTURER"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "NC7SZ02M5X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/NC7SZ02M5X/Onsemi/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R165(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R166(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R167(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R168(RESC3116X65N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AA1206JR-07470RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOIC127P600X175-14N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Toshiba"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "74HC132D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOIC-14 Toshiba Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=GND Pin=D14-C
+Added Pin To Net: NetName=GND Pin=D15-C
+Added Pin To Net: NetName=GND Pin=D16-C
+Added Pin To Net: NetName=GND Pin=D17-C
+Added Pin To Net: NetName=GND Pin=DA?-3
+Added Pin To Net: NetName=IGN3_CMD Pin=R165-1
+Added Pin To Net: NetName=IGN2_CMD Pin=R166-1
+Added Pin To Net: NetName=IGN4_CMD Pin=R167-1
+Added Pin To Net: NetName=IGN1_CMD Pin=R168-1
+Added Pin To Net: NetName=TPS2_ADC Pin=U38-3
+Added Pin To Net: NetName=TPS2_ADC Pin=U38-6
+Added Pin To Net: NetName=BSE_R_ADC Pin=U40-3
+Added Pin To Net: NetName=BSE_R_ADC Pin=U40-6
+Added Pin To Net: NetName=TPS1_OK Pin=U?-1
+Added Pin To Net: NetName=TPS2_OK Pin=U?-2
+Added Pin To Net: NetName=BSE_F_OK Pin=U?-4
+Added Pin To Net: NetName=BSE_R_OK Pin=U?-5
+Added Pin To Net: NetName=GND Pin=U?-7
+Added Pin To Net: NetName=BSE_FAULT Pin=DA?-2
+Added Pin To Net: NetName=BSE_FAULT Pin=U?-6
+Added Net: Name=BSE_FAULT
+Added Pin To Net: NetName=BSPD_5V Pin=C?-2
+Added Pin To Net: NetName=BSPD_5V Pin=C?-2
+Added Pin To Net: NetName=BSPD_5V Pin=DA?-5
+Added Pin To Net: NetName=BSPD_5V Pin=R134-1
+Added Pin To Net: NetName=BSPD_5V Pin=R135-1
+Added Pin To Net: NetName=BSPD_5V Pin=R136-1
+Added Pin To Net: NetName=BSPD_5V Pin=R137-1
+Added Pin To Net: NetName=BSPD_5V Pin=R138-1
+Added Pin To Net: NetName=BSPD_5V Pin=R140-1
+Added Pin To Net: NetName=BSPD_5V Pin=R148-1
+Added Pin To Net: NetName=BSPD_5V Pin=R149-1
+Added Pin To Net: NetName=BSPD_5V Pin=U?-14
+Added Net: Name=BSPD_5V
+Added Pin To Net: NetName=BSPD_VBAT Pin=C?-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=C?-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=C?-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=C?-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=U37-8
+Added Pin To Net: NetName=BSPD_VBAT Pin=U38-8
+Added Pin To Net: NetName=BSPD_VBAT Pin=U39-8
+Added Pin To Net: NetName=BSPD_VBAT Pin=U40-8
+Added Net: Name=BSPD_VBAT
+Added Pin To Net: NetName=NetD14_A Pin=D14-A
+Added Pin To Net: NetName=NetD14_A Pin=R165-2
+Added Net: Name=NetD14_A
+Added Pin To Net: NetName=NetD15_A Pin=D15-A
+Added Pin To Net: NetName=NetD15_A Pin=R166-2
+Added Net: Name=NetD15_A
+Added Pin To Net: NetName=NetD16_A Pin=D16-A
+Added Pin To Net: NetName=NetD16_A Pin=R167-2
+Added Net: Name=NetD16_A
+Added Pin To Net: NetName=NetD17_A Pin=D17-A
+Added Pin To Net: NetName=NetD17_A Pin=R168-2
+Added Net: Name=NetD17_A
+Added Pin To Net: NetName=SENS_ALL_OK Pin=DA?-4
+Added Pin To Net: NetName=SENS_ALL_OK Pin=U?-9
+Added Net: Name=SENS_ALL_OK
+Added Pin To Net: NetName=SENS_FAULT_REQ Pin=U?-8
+Added Pin To Net: NetName=SENS_FAULT_REQ Pin=U?-12
+Added Pin To Net: NetName=SENS_FAULT_REQ Pin=U?-13
+Added Net: Name=SENS_FAULT_REQ
+Added Pin To Net: NetName=SENS_RAIL_OK Pin=U?-10
+Added Net: Name=SENS_RAIL_OK
+Added Pin To Net: NetName=SENS_TIMER_RST Pin=U?-11
+Added Net: Name=SENS_TIMER_RST
+Added Pin To Net: NetName=TPS_FAULT Pin=DA?-1
+Added Pin To Net: NetName=TPS_FAULT Pin=U?-3
+Added Net: Name=TPS_FAULT
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=BSPD Member=Component C? 0.1µF
+Added Member To Class: ClassName=SparkAndFuel Member=Component D11 INJ 2
+Added Member To Class: ClassName=SparkAndFuel Member=Component D14 IGN 3
+Added Member To Class: ClassName=SparkAndFuel Member=Component D15 IGN 2
+Added Member To Class: ClassName=SparkAndFuel Member=Component D16 IGN 4
+Added Member To Class: ClassName=SparkAndFuel Member=Component D17 IGN 1
+Added Member To Class: ClassName=BSPD Member=Component DA? NC7SZ02M5X
+Added Member To Class: ClassName=SparkAndFuel Member=Component R165 1K
+Added Member To Class: ClassName=SparkAndFuel Member=Component R166 1K
+Added Member To Class: ClassName=SparkAndFuel Member=Component R167 1K
+Added Member To Class: ClassName=SparkAndFuel Member=Component R168 1K
+Added Member To Class: ClassName=SparkAndFuel Member=Component U43 VNL5050S5-E
+Added Member To Class: ClassName=BSPD Member=Component U? 74HC132D

@@ -1,0 +1,153 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C137
+Change Component Designator: OldDesignator=R? NewDesignator=R193
+Change Component Designator: OldDesignator=R? NewDesignator=R195
+Change Component Designator: OldDesignator=U? NewDesignator=U55
+Change Component Description : Designator=R193 Old Description= New Description=4.7 kOhm 1% 1206 resistor
+Change Component Description : Designator=R195 Old Description= New Description=100 kOhm 1% 1206 resistor
+Change Component Description : Designator=D34 Old Description= New Description=SM8S20A 20V unidirectional TVS DO-218AB
+Change Component Description : Designator=J12 Old Description=AMPSEAL Series, 35 Way Through Hole Plug Power Conn, with Solder Termination New Description=AMPSEAL Series, 35 Way Through Hole Plug Power Conn, with Solder Termination | TE Connectivity 1-776163-1
+Change Component Description : Designator=U3 Old Description=CAN Flexible Data Rate Transceiver New Description=CAN Flexible Data Rate Transceiver | Microchip Technology Inc. MCP2562FDT-H/SN
+Change Component Description : Designator=J9 Old Description=Condensador electrolÃ­tico de tantalio sÃ³lido MnO2 de 10 ÂµF, 10 V CC +/-10 %, serie T491 New Description=Condensador electrolÃ­tico de tantalio sÃ³lido MnO2 de 10 ÂµF, 10 V CC +/-10 %, serie T491 | KEMET T491A106K010AT
+Change Component Description : Designator=D25 Old Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 New Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 | Diodes Inc BZT52C4V3-7-F
+Change Component Description : Designator=D27 Old Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 New Description=Diode Zener 4.3V 7% 500mW 2Pin SOD123 | Diodes Inc BZT52C4V3-7-F
+Change Component Description : Designator=U13 Old Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP New Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP | Microchip Technology Inc. TC4424CPA
+Change Component Description : Designator=U14 Old Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP New Description=Dual MOSFET Power Driver 3A 4.5 to 18V Non-Inverting 8-Pin PDIP | Microchip Technology Inc. TC4424CPA
+Change Component Description : Designator=R90 Old Description=Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 New Description=Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+Change component parameters: Designator = "D34" ("D34"); Footprint = "TVSP_SM8S36A"; UniqueID = "\AGYRVGFA" ("\AGYRVGFA")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Vishay"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "SM8S20A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R?" ("R?"); Footprint = "RESC3116X65N"; UniqueID = "\VYLUBEAE" ("\VYLUBEAE")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "RC1206FR-07100KL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R?" ("R?"); Footprint = "RESC3116X65N"; UniqueID = "\KAJQXVNL" ("\KAJQXVNL")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "RC1206FR-074K7L"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C138(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "GRM188Z71C475KE21D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C139(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C140(CAPC1608X90N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "06035C104MAZ2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C141(CAPPRD500W50D500H1100)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H100B"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "EEU-FR1H100B"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "RADIAL-2 Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1H100B/9921042"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/EEU-FR1H100B/Panasonic/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D19(LEDC2012X70N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "597-3305-607F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=IC5(SOT230P700X170-4N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com/Datasheets/2/BTS4140N.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Infineon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "BTS4140N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "726-BTS4140N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/BTS4140N?qs=MGskQgfwDztDMGtgOUZf%2Fw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=J5(SAMTEC_TSW-102-07-G-S)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Samtec Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TSW-102-07-G-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q5(SOT96P240X110-3N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "DMN6075SQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/dmn6075sq-7/diodes-incorporated?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.diodes.com//assets/Datasheets/DMN6075SQ.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.1mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Diodes Incorporated"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "DMN6075SQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "621-DMN6075SQ-7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMN6075SQ-7?qs=OTrKUuiFdkZBTPnT%2F2GqPA%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=R196(RESC3116X65N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC1206JR071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206-2 YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VR2(VREG_TPS7B6950QDCYRQ1)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/TPS7B6950QDCYRQ1/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TPS7B6950QDCYRQ1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-223-4 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TPS7B6950QDCYRQ1/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BSPD_5V Pin=C138-1
+Added Pin To Net: NetName=GND Pin=C138-2
+Added Pin To Net: NetName=BSPD_5V Pin=C139-1
+Added Pin To Net: NetName=GND Pin=C139-2
+Added Pin To Net: NetName=BSPD_VBAT Pin=C140-1
+Added Pin To Net: NetName=GND Pin=C140-2
+Added Pin To Net: NetName=GND Pin=C141-N
+Added Pin To Net: NetName=BSPD_VBAT Pin=C141-P
+Added Pin To Net: NetName=GND Pin=D19-C
+Added Pin To Net: NetName=BSPD_VBAT Pin=IC5-2
+Added Pin To Net: NetName=BSPD_VBAT Pin=IC5-4
+Added Pin To Net: NetName=VBAT_ECU Pin=J5-01
+Added Pin To Net: NetName=BSPD_VBAT Pin=J5-02
+Added Pin To Net: NetName=BSPD_PERMIT Pin=Q5-1
+Added Pin To Net: NetName=GND Pin=Q5-2
+Added Pin To Net: NetName=BSPD_5V Pin=R196-1
+Added Pin To Net: NetName=BSPD_VBAT Pin=VR2-1
+Added Pin To Net: NetName=GND Pin=VR2-2
+Added Pin To Net: NetName=BSPD_5V Pin=VR2-3
+Added Pin To Net: NetName=GND Pin=VR2-4
+Added Pin To Net: NetName=BSPD_COIL_HS Pin=IC5-3
+Added Pin To Net: NetName=BSPD_COIL_HS Pin=J11-E2
+Added Net: Name=BSPD_COIL_HS
+Added Pin To Net: NetName=BSPD_HS_EN_N Pin=IC5-1
+Added Pin To Net: NetName=BSPD_HS_EN_N Pin=Q5-3
+Added Net: Name=BSPD_HS_EN_N
+Added Pin To Net: NetName=NetD19_A Pin=D19-A
+Added Pin To Net: NetName=NetD19_A Pin=R196-2
+Added Net: Name=NetD19_A
+Added Member To Class: ClassName=PowerManagement Member=Component C138 4.7µF
+Added Member To Class: ClassName=PowerManagement Member=Component C139 0.1µF
+Added Member To Class: ClassName=PowerManagement Member=Component C140 0.1µF
+Added Member To Class: ClassName=PowerManagement Member=Component C141 10µF
+Added Member To Class: ClassName=PowerManagement Member=Component D19 BSPD ON Indicator
+Added Member To Class: ClassName=BSPD Member=Component IC5 BTS4140N
+Added Member To Class: ClassName=PowerManagement Member=Component J5 TSW-102-07-G-S
+Added Member To Class: ClassName=BSPD Member=Component Q5 DMN6075SQ-7
+Added Member To Class: ClassName=BSPD Member=Component R195 100K
+Added Member To Class: ClassName=PowerManagement Member=Component R196 1K
+Added Member To Class: ClassName=PowerManagement Member=Component VR2 TPS7B6950QDCYRQ1

@@ -45,6 +45,50 @@ Simulation
 ]
 [
 DESIGNATOR
+C2
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
 C3
 FOOTPRINT
 CAPC1608X90N
@@ -2601,13 +2645,13 @@ C61
 FOOTPRINT
 CAPC1608X90N
 PARTTYPE
-0.1µF
+4.7µF
 DESCRIPTION
 Multilayer Ceramic Capacitors MLCC - SMD/SMT
 Availability
 Unavailable
 Comment
-0.1µF
+4.7µF
 Component Kind
 Standard
 Description
@@ -2621,9 +2665,9 @@ Library Name
 Library Reference
 06035C104MAZ2A
 MF
-
+Murata
 MP
-06035C104MAZ2A
+GRM188Z71C475KE21D
 Package
 None
 PCB3D
@@ -5501,6 +5545,666 @@ Simulation
 ]
 [
 DESIGNATOR
+C127
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+4.7µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+4.7µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+Murata
+MP
+GRM188Z71C475KE21D
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C128
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C129
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C130
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C131
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C132
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C133
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+470nF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+470nF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+Murata
+MP
+GRM188R71C474KA88D
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C134
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C135
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+470nF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+470nF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+Murata
+MP
+GRM188R71C474KA88D
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C136
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+470nF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+470nF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+Murata
+MP
+GRM188R71C474KA88D
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C137
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C138
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+4.7µF
+DESCRIPTION
+4.7uF 16V X7R 10% ceramic capacitor 0603
+Availability
+Unavailable
+Comment
+4.7µF
+Component Kind
+Standard
+Description
+4.7uF 16V X7R 10% ceramic capacitor 0603
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+Murata
+MP
+GRM188Z71C475KE21D
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C139
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C140
+FOOTPRINT
+CAPC1608X90N
+PARTTYPE
+0.1µF
+DESCRIPTION
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Availability
+Unavailable
+Comment
+0.1µF
+Component Kind
+Standard
+Description
+Multilayer Ceramic Capacitors MLCC - SMD/SMT
+Footprint
+CAPC1608X90N
+Ibis Model
+
+Library Name
+06035C104MAZ2A.IntLib
+Library Reference
+06035C104MAZ2A
+MF
+
+MP
+06035C104MAZ2A
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+C141
+FOOTPRINT
+CAPPRD500W50D500H1100
+PARTTYPE
+10µF
+DESCRIPTION
+10uF 50V radial aluminum electrolytic, 105 degC, D5 x 11 mm, pitch 5 mm
+Availability
+In Stock
+Check_prices
+https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H100B
+Comment
+10µF
+Component Kind
+Standard
+Description
+10uF 50V radial aluminum electrolytic, 105 degC, D5 x 11 mm, pitch 5 mm
+Footprint
+CAPPRD500W50D500H1100
+Ibis Model
+
+Library Name
+ECEA1EN100UB.IntLib
+Library Reference
+ECEA1EN100UB
+MF
+Panasonic
+MP
+EEU-FR1H100B
+Package
+RADIAL-2 Panasonic
+PCB3D
+
+Pin Info
+
+Price
+None
+Purchase-URL
+https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1H100B/9921042
+
+*
+]
+[
+DESIGNATOR
 D1
 FOOTPRINT
 SOT95P280X145-6N
@@ -5901,13 +6605,13 @@ D10
 FOOTPRINT
 LEDC2012X70N
 PARTTYPE
-INJ 4
+INJ 1
 DESCRIPTION
 LED Uni-Color Green 4-Pin Chip 0805 T/R
 Availability
 Unavailable
 Comment
-INJ 4
+INJ 1
 Component Kind
 Standard
 Description
@@ -5943,43 +6647,43 @@ Simulation
 DESIGNATOR
 D11
 FOOTPRINT
-DIO_SS34
+LEDC2012X70N
 PARTTYPE
-SS34
+INJ 2
 DESCRIPTION
-3A, 40V, Schottky Rectifier
-Check_prices
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SS34
+INJ 2
 Component Kind
 Standard
 Description
-3A, 40V, Schottky Rectifier
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIO_SS34
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SS34.IntLib
+597-3305-607F.IntLib
 Library Reference
-SS34
+597-3305-607F
 MF
-Taiwan Semiconductor
+
 MP
-SS34
+597-3305-607F
 Package
-DO-214AB-2 Taiwan Semiconductor
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=snap
 
 *
 ]
@@ -6031,43 +6735,43 @@ Simulation
 DESIGNATOR
 D13
 FOOTPRINT
-DIO_SS34
+LEDC2012X70N
 PARTTYPE
-SS34
+INJ 4
 DESCRIPTION
-3A, 40V, Schottky Rectifier
-Check_prices
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SS34
+INJ 4
 Component Kind
 Standard
 Description
-3A, 40V, Schottky Rectifier
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIO_SS34
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SS34.IntLib
+597-3305-607F.IntLib
 Library Reference
-SS34
+597-3305-607F
 MF
-Taiwan Semiconductor
+
 MP
-SS34
+597-3305-607F
 Package
-DO-214AB-2 Taiwan Semiconductor
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=snap
 
 *
 ]
@@ -6075,43 +6779,43 @@ https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=snap
 DESIGNATOR
 D14
 FOOTPRINT
-DIOM4325X250N
+LEDC2012X70N
 PARTTYPE
-SMAJ36A
+IGN 3
 DESCRIPTION
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Check_prices
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SMAJ36A
+IGN 3
 Component Kind
 Standard
 Description
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIOM4325X250N
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SMAJ36A.IntLib
+597-3305-607F.IntLib
 Library Reference
-SMAJ36A
+597-3305-607F
 MF
-Littelfuse
+
 MP
-SMAJ36A
+597-3305-607F
 Package
-DO-214 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=snap
 
 *
 ]
@@ -6119,43 +6823,43 @@ https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=snap
 DESIGNATOR
 D15
 FOOTPRINT
-DIOM4325X250N
+LEDC2012X70N
 PARTTYPE
-SMAJ36A
+IGN 2
 DESCRIPTION
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Check_prices
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SMAJ36A
+IGN 2
 Component Kind
 Standard
 Description
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIOM4325X250N
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SMAJ36A.IntLib
+597-3305-607F.IntLib
 Library Reference
-SMAJ36A
+597-3305-607F
 MF
-Littelfuse
+
 MP
-SMAJ36A
+597-3305-607F
 Package
-DO-214 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=snap
 
 *
 ]
@@ -6165,13 +6869,13 @@ D16
 FOOTPRINT
 LEDC2012X70N
 PARTTYPE
-INJ 2
+IGN 4
 DESCRIPTION
 LED Uni-Color Green 4-Pin Chip 0805 T/R
 Availability
 Unavailable
 Comment
-INJ 2
+IGN 4
 Component Kind
 Standard
 Description
@@ -6207,43 +6911,43 @@ Simulation
 DESIGNATOR
 D17
 FOOTPRINT
-DIO_SS34
+LEDC2012X70N
 PARTTYPE
-SS34
+IGN 1
 DESCRIPTION
-3A, 40V, Schottky Rectifier
-Check_prices
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SS34
+IGN 1
 Component Kind
 Standard
 Description
-3A, 40V, Schottky Rectifier
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIO_SS34
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SS34.IntLib
+597-3305-607F.IntLib
 Library Reference
-SS34
+597-3305-607F
 MF
-Taiwan Semiconductor
+
 MP
-SS34
+597-3305-607F
 Package
-DO-214AB-2 Taiwan Semiconductor
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=snap
 
 *
 ]
@@ -6253,13 +6957,13 @@ D18
 FOOTPRINT
 LEDC2012X70N
 PARTTYPE
-INJ 1
+BSPD FAULT
 DESCRIPTION
 LED Uni-Color Green 4-Pin Chip 0805 T/R
 Availability
 Unavailable
 Comment
-INJ 1
+BSPD FAULT
 Component Kind
 Standard
 Description
@@ -6295,131 +6999,43 @@ Simulation
 DESIGNATOR
 D19
 FOOTPRINT
-DIO_SS34
+LEDC2012X70N
 PARTTYPE
-SS34
+BSPD ON Indicator
 DESCRIPTION
-3A, 40V, Schottky Rectifier
-Check_prices
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=eda
+LED Uni-Color Green 4-Pin Chip 0805 T/R
+Availability
+Unavailable
 Comment
-SS34
+BSPD ON Indicator
 Component Kind
 Standard
 Description
-3A, 40V, Schottky Rectifier
+LED Uni-Color Green 4-Pin Chip 0805 T/R
 Footprint
-DIO_SS34
+LEDC2012X70N
 Ibis Model
 
 Library Name
-SS34.IntLib
+597-3305-607F.IntLib
 Library Reference
-SS34
+597-3305-607F
 MF
-Taiwan Semiconductor
+
 MP
-SS34
+597-3305-607F
 Package
-DO-214AB-2 Taiwan Semiconductor
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/SS34/Taiwan+Semiconductor/view-part/?ref=snap
-
-*
-]
-[
-DESIGNATOR
-D20
-FOOTPRINT
-DIOM4325X250N
-PARTTYPE
-SMAJ36A
-DESCRIPTION
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Check_prices
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=eda
-Comment
-SMAJ36A
-Component Kind
-Standard
-Description
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Footprint
-DIOM4325X250N
-Ibis Model
-
-Library Name
-SMAJ36A.IntLib
-Library Reference
-SMAJ36A
-MF
-Littelfuse
-MP
-SMAJ36A
-Package
-DO-214 Bourns
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=snap
-
-*
-]
-[
-DESIGNATOR
-D21
-FOOTPRINT
-DIOM4325X250N
-PARTTYPE
-SMAJ36A
-DESCRIPTION
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Check_prices
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=eda
-Comment
-SMAJ36A
-Component Kind
-Standard
-Description
-400W Surface Mount Transient Voltage Supressors | Littelfuse SMAJ36A
-Footprint
-DIOM4325X250N
-Ibis Model
-
-Library Name
-SMAJ36A.IntLib
-Library Reference
-SMAJ36A
-MF
-Littelfuse
-MP
-SMAJ36A
-Package
-DO-214 Bourns
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/SMAJ36A/Littelfuse/view-part/?ref=snap
 
 *
 ]
@@ -6959,7 +7575,7 @@ TVSP_SM8S36A
 PARTTYPE
 SM8S20A
 DESCRIPTION
-
+SM8S20A 20V unidirectional TVS DO-218AB
 Availability
 Unavailable
 Comment
@@ -6967,7 +7583,7 @@ SM8S20A
 Component Kind
 Standard
 Description
-
+SM8S20A 20V unidirectional TVS DO-218AB
 Footprint
 TVSP_SM8S36A
 Ibis Model
@@ -6977,9 +7593,9 @@ SM8S36A.IntLib
 Library Reference
 SM8S36A
 MF
-
+Vishay
 MP
-SM8S36A
+SM8S20A
 Package
 None
 PCB3D
@@ -7080,6 +7696,50 @@ Signal Integrity
 
 Simulation
 
+
+*
+]
+[
+DESIGNATOR
+DA1
+FOOTPRINT
+SOT23-5
+PARTTYPE
+NC7SZ02M5X
+DESCRIPTION
+NOR Gate IC 1 Channel SOT-23-5
+Comment
+NC7SZ02M5X
+Component Kind
+Standard
+DATASHEET_URL
+https://s3.amazonaws.com/snapeda/datasheet/NC7SZ02M5X_Fairchild_Semiconductor.pdf
+Description
+NOR Gate IC 1 Channel SOT-23-5
+Footprint
+SOT23-5
+Ibis Model
+
+Library Name
+NC7SZ02M5X.IntLib
+Library Reference
+NC7SZ02M5X
+MANUFACTURER
+ON Semiconductor
+MPN
+NC7SZ02M5X
+Package
+Package
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SOURCE_URL
+https://www.snapeda.com/parts/NC7SZ02M5X/Onsemi/view-part/
 
 *
 ]
@@ -7393,6 +8053,50 @@ PCB3D
 ]
 [
 DESIGNATOR
+IC5
+FOOTPRINT
+SOT230P700X170-4N
+PARTTYPE
+BTS4140N
+DESCRIPTION
+Integrated Circuit
+Arrow Part Number
+
+Arrow Price/Stock
+
+Comment
+BTS4140N
+Component Kind
+Standard
+Datasheet Link
+https://componentsearchengine.com/Datasheets/2/BTS4140N.pdf
+Description
+Integrated Circuit
+Footprint
+SOT230P700X170-4N
+Height
+1.7mm
+Ibis Model
+
+Library Name
+
+Library Reference
+BTS4140N
+Manufacturer_Name
+Infineon
+Manufacturer_Part_Number
+BTS4140N
+Mouser Part Number
+726-BTS4140N
+Mouser Price/Stock
+https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/BTS4140N?qs=MGskQgfwDztDMGtgOUZf%2Fw%3D%3D
+PCB3D
+
+
+*
+]
+[
+DESIGNATOR
 J1
 FOOTPRINT
 SAMTEC-A-TSM-103-01-L-SH
@@ -7563,6 +8267,50 @@ None
 Purchase-URL
 https://pricing.snapeda.com/search/part/473521001/?ref=eda
 Signal Integrity
+
+
+*
+]
+[
+DESIGNATOR
+J5
+FOOTPRINT
+SAMTEC_TSW-102-07-G-S
+PARTTYPE
+TSW-102-07-G-S
+DESCRIPTION
+<a href="https://pricing.snapeda.com/parts/TSW-102-07-G-S/Samtec/view-part?ref=eda">Check availability</a>
+Availability
+Unavailable
+Comment
+TSW-102-07-G-S
+Component Kind
+Standard
+Description
+<a href="https://pricing.snapeda.com/parts/TSW-102-07-G-S/Samtec/view-part?ref=eda">Check availability</a>
+Footprint
+SAMTEC_TSW-102-07-G-S
+Ibis Model
+
+Library Name
+TSW-102-07-G-S.IntLib
+Library Reference
+TSW-102-07-G-S
+MF
+Samtec Inc.
+MP
+TSW-102-07-G-S
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
 
 
 *
@@ -8141,182 +8889,6 @@ Length
 ]
 [
 DESIGNATOR
-LM1
-FOOTPRINT
-DIP794W45P254L959H508Q8
-PARTTYPE
-LM1949
-DESCRIPTION
-
-Comment
-LM1949
-Component Kind
-Standard
-Description
-
-Footprint
-DIP794W45P254L959H508Q8
-Ibis Model
-
-Library Name
-LM1949.IntLib
-Library Reference
-Component_1
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-LM2
-FOOTPRINT
-DIP794W45P254L959H508Q8
-PARTTYPE
-LM1949
-DESCRIPTION
-
-Comment
-LM1949
-Component Kind
-Standard
-Description
-
-Footprint
-DIP794W45P254L959H508Q8
-Ibis Model
-
-Library Name
-LM1949.IntLib
-Library Reference
-Component_1
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-LM3
-FOOTPRINT
-DIP794W45P254L959H508Q8
-PARTTYPE
-LM1949
-DESCRIPTION
-
-Comment
-LM1949
-Component Kind
-Standard
-Description
-
-Footprint
-DIP794W45P254L959H508Q8
-Ibis Model
-
-Library Name
-LM1949.IntLib
-Library Reference
-Component_1
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-LM4
-FOOTPRINT
-DIP794W45P254L959H508Q8
-PARTTYPE
-LM1949
-DESCRIPTION
-
-Comment
-LM1949
-Component Kind
-Standard
-Description
-
-Footprint
-DIP794W45P254L959H508Q8
-Ibis Model
-
-Library Name
-LM1949.IntLib
-Library Reference
-Component_1
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
 MAP1
 FOOTPRINT
 SOP254P1821X1321-8N
@@ -8356,182 +8928,6 @@ Mouser Price/Stock
 https://www.mouser.co.uk/ProductDetail/NXP-Semiconductors/MPXA4250AC6U?qs=r8OyiFxb6ReTWAhl%252B7c3ZA%3D%3D
 PCB3D
 
-
-*
-]
-[
-DESIGNATOR
-NT1
-FOOTPRINT
-NetTie
-PARTTYPE
-
-DESCRIPTION
-
-Comment
-
-Component Kind
-Net Tie
-Description
-
-Footprint
-NetTie
-Ibis Model
-
-Library Name
-NetTie.IntLib
-Library Reference
-NT
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-NT2
-FOOTPRINT
-NetTie
-PARTTYPE
-
-DESCRIPTION
-
-Comment
-
-Component Kind
-Net Tie
-Description
-
-Footprint
-NetTie
-Ibis Model
-
-Library Name
-NetTie.IntLib
-Library Reference
-NT
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-NT3
-FOOTPRINT
-NetTie
-PARTTYPE
-
-DESCRIPTION
-
-Comment
-
-Component Kind
-Net Tie
-Description
-
-Footprint
-NetTie
-Ibis Model
-
-Library Name
-NetTie.IntLib
-Library Reference
-NT
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-]
-[
-DESIGNATOR
-NT4
-FOOTPRINT
-NetTie
-PARTTYPE
-
-DESCRIPTION
-
-Comment
-
-Component Kind
-Net Tie
-Description
-
-Footprint
-NetTie
-Ibis Model
-
-Library Name
-NetTie.IntLib
-Library Reference
-NT
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-
-*
-
-*
-
-*
-
-*
-
-*
 
 *
 ]
@@ -9067,175 +9463,43 @@ https://www.snapeda.com/parts/BSS138/Onsemi/view-part/?ref=snap
 DESIGNATOR
 Q5
 FOOTPRINT
-SOT93
+SOT96P240X110-3N
 PARTTYPE
-TIP142
+DMN6075SQ-7
 DESCRIPTION
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Check_prices
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=eda
+MOSFET (N-Channel)
+Arrow Part Number
+DMN6075SQ-7
+Arrow Price/Stock
+https://www.arrow.com/en/products/dmn6075sq-7/diodes-incorporated?utm_currency=USD&region=nac
 Comment
-TIP142
+DMN6075SQ-7
 Component Kind
 Standard
+Datasheet Link
+https://www.diodes.com//assets/Datasheets/DMN6075SQ.pdf
 Description
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
+MOSFET (N-Channel)
 Footprint
-SOT93
+SOT96P240X110-3N
+Height
+1.1mm
 Ibis Model
 
 Library Name
-TIP142.IntLib
+
 Library Reference
-TIP142
-MF
-ON Semiconductor
-MP
-TIP142
-Package
-SOT-93-3 ON Semiconductor
+DMN6075SQ-7
+Manufacturer_Name
+Diodes Incorporated
+Manufacturer_Part_Number
+DMN6075SQ-7
+Mouser Part Number
+621-DMN6075SQ-7
+Mouser Price/Stock
+https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMN6075SQ-7?qs=OTrKUuiFdkZBTPnT%2F2GqPA%3D%3D
 PCB3D
 
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=snap
-
-*
-]
-[
-DESIGNATOR
-Q6
-FOOTPRINT
-SOT93
-PARTTYPE
-TIP142
-DESCRIPTION
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Check_prices
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=eda
-Comment
-TIP142
-Component Kind
-Standard
-Description
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Footprint
-SOT93
-Ibis Model
-
-Library Name
-TIP142.IntLib
-Library Reference
-TIP142
-MF
-ON Semiconductor
-MP
-TIP142
-Package
-SOT-93-3 ON Semiconductor
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=snap
-
-*
-]
-[
-DESIGNATOR
-Q7
-FOOTPRINT
-SOT93
-PARTTYPE
-TIP142
-DESCRIPTION
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Check_prices
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=eda
-Comment
-TIP142
-Component Kind
-Standard
-Description
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Footprint
-SOT93
-Ibis Model
-
-Library Name
-TIP142.IntLib
-Library Reference
-TIP142
-MF
-ON Semiconductor
-MP
-TIP142
-Package
-SOT-93-3 ON Semiconductor
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=snap
-
-*
-]
-[
-DESIGNATOR
-Q8
-FOOTPRINT
-SOT93
-PARTTYPE
-TIP142
-DESCRIPTION
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Check_prices
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=eda
-Comment
-TIP142
-Component Kind
-Standard
-Description
-Bipolar (BJT) Transistor NPN - Darlington 100 V 10 A - 125 W Through Hole TO-247-3
-Footprint
-SOT93
-Ibis Model
-
-Library Name
-TIP142.IntLib
-Library Reference
-TIP142
-MF
-ON Semiconductor
-MP
-TIP142
-Package
-SOT-93-3 ON Semiconductor
-PCB3D
-
-Pin Info
-
-Signal Integrity
-
-Simulation
-
-SnapEDA_Link
-https://www.snapeda.com/parts/TIP142/Onsemi/view-part/?ref=snap
 
 *
 ]
@@ -10391,15 +10655,15 @@ RESC3116X65N
 PARTTYPE
 100K
 DESCRIPTION
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Check_prices
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=eda
 Comment
 100K
 Component Kind
 Standard
 Description
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Footprint
 RESC3116X65N
 Ibis Model
@@ -10411,7 +10675,7 @@ RC1206FR-074K7L
 MF
 Yageo
 MP
-RC1206FR-074K7L
+RC1206FR-07100KL
 Package
 3116 Yageo
 PCB3D
@@ -10423,7 +10687,7 @@ Signal Integrity
 Simulation
 
 SnapEDA_Link
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -10435,15 +10699,15 @@ RESC3116X65N
 PARTTYPE
 100K
 DESCRIPTION
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Check_prices
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=eda
 Comment
 100K
 Component Kind
 Standard
 Description
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Footprint
 RESC3116X65N
 Ibis Model
@@ -10455,7 +10719,7 @@ RC1206FR-074K7L
 MF
 Yageo
 MP
-RC1206FR-074K7L
+RC1206FR-07100KL
 Package
 3116 Yageo
 PCB3D
@@ -10467,7 +10731,7 @@ Signal Integrity
 Simulation
 
 SnapEDA_Link
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11007,15 +11271,15 @@ RESC3116X65N
 PARTTYPE
 100K
 DESCRIPTION
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Check_prices
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=eda
 Comment
 100K
 Component Kind
 Standard
 Description
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Footprint
 RESC3116X65N
 Ibis Model
@@ -11027,7 +11291,7 @@ RC1206FR-074K7L
 MF
 Yageo
 MP
-RC1206FR-074K7L
+RC1206FR-07100KL
 Package
 3116 Yageo
 PCB3D
@@ -11039,7 +11303,7 @@ Signal Integrity
 Simulation
 
 SnapEDA_Link
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11051,15 +11315,15 @@ RESC3116X65N
 PARTTYPE
 100K
 DESCRIPTION
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Check_prices
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=eda
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=eda
 Comment
 100K
 Component Kind
 Standard
 Description
-4.7 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
+100 kOhms Â±1% 0.25W, 1/4W Chip Resistor 1206 (3216 Metric) Moisture Resistant Thick Film
 Footprint
 RESC3116X65N
 Ibis Model
@@ -11071,7 +11335,7 @@ RC1206FR-074K7L
 MF
 Yageo
 MP
-RC1206FR-074K7L
+RC1206FR-07100KL
 Package
 3116 Yageo
 PCB3D
@@ -11083,7 +11347,7 @@ Signal Integrity
 Simulation
 
 SnapEDA_Link
-https://www.snapeda.com/parts/RC1206FR-074K7L/Yageo/view-part/?ref=snap
+https://www.snapeda.com/parts/RC1206FR-07100KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11139,39 +11403,39 @@ RESC3116X65N
 PARTTYPE
 1K
 DESCRIPTION
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
-Check_prices
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
 1K
 Component Kind
 Standard
 Description
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+
 Footprint
 RESC3116X65N
 Ibis Model
 
 Library Name
-RC1206JR-071KL.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-RC1206JR-071KL
+AA1206JR-07470RL
 MF
-Yageo Corporation
+
 MP
-RC1206JR071KL
+AA1206JR-07470RL
 Package
-1206-2 YAGEO
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11183,39 +11447,39 @@ RESC3116X65N
 PARTTYPE
 1K
 DESCRIPTION
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
-Check_prices
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
 1K
 Component Kind
 Standard
 Description
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+
 Footprint
 RESC3116X65N
 Ibis Model
 
 Library Name
-RC1206JR-071KL.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-RC1206JR-071KL
+AA1206JR-07470RL
 MF
-Yageo Corporation
+
 MP
-RC1206JR071KL
+AA1206JR-07470RL
 Package
-1206-2 YAGEO
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11225,13 +11489,13 @@ R43
 FOOTPRINT
 RESC3116X65N
 PARTTYPE
-47K
+1K
 DESCRIPTION
 
 Availability
 Unavailable
 Comment
-47K
+1K
 Component Kind
 Standard
 Description
@@ -11311,43 +11575,43 @@ Simulation
 DESIGNATOR
 R45
 FOOTPRINT
-RESC6331X80N
+RESC3116X65N
 PARTTYPE
-0.1 2W
+47K
 DESCRIPTION
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
-Check_prices
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
-0.1 2W
+47K
 Component Kind
 Standard
 Description
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+
 Footprint
-RESC6331X80N
+RESC3116X65N
 Ibis Model
 
 Library Name
-CRM2512-JX-R100ELF.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 MF
-Bourns
+
 MP
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 Package
-6331 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 
 *
 ]
@@ -11355,43 +11619,43 @@ https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 DESIGNATOR
 R46
 FOOTPRINT
-RESC6331X80N
+RESC3116X65N
 PARTTYPE
-0.1 2W
+47K
 DESCRIPTION
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
-Check_prices
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
-0.1 2W
+47K
 Component Kind
 Standard
 Description
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+
 Footprint
-RESC6331X80N
+RESC3116X65N
 Ibis Model
 
 Library Name
-CRM2512-JX-R100ELF.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 MF
-Bourns
+
 MP
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 Package
-6331 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 
 *
 ]
@@ -11403,39 +11667,39 @@ RESC3116X65N
 PARTTYPE
 1K
 DESCRIPTION
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
-Check_prices
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
 1K
 Component Kind
 Standard
 Description
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+
 Footprint
 RESC3116X65N
 Ibis Model
 
 Library Name
-RC1206JR-071KL.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-RC1206JR-071KL
+AA1206JR-07470RL
 MF
-Yageo Corporation
+
 MP
-RC1206JR071KL
+AA1206JR-07470RL
 Package
-1206-2 YAGEO
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11447,39 +11711,39 @@ RESC3116X65N
 PARTTYPE
 1K
 DESCRIPTION
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
-Check_prices
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
 1K
 Component Kind
 Standard
 Description
-RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+
 Footprint
 RESC3116X65N
 Ibis Model
 
 Library Name
-RC1206JR-071KL.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-RC1206JR-071KL
+AA1206JR-07470RL
 MF
-Yageo Corporation
+
 MP
-RC1206JR071KL
+AA1206JR-07470RL
 Package
-1206-2 YAGEO
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap
 
 *
 ]
@@ -11489,13 +11753,13 @@ R49
 FOOTPRINT
 RESC3116X65N
 PARTTYPE
-47K
+1K
 DESCRIPTION
 
 Availability
 Unavailable
 Comment
-47K
+1K
 Component Kind
 Standard
 Description
@@ -11533,13 +11797,13 @@ R50
 FOOTPRINT
 RESC3116X65N
 PARTTYPE
-47K
+1K
 DESCRIPTION
 
 Availability
 Unavailable
 Comment
-47K
+1K
 Component Kind
 Standard
 Description
@@ -11575,43 +11839,43 @@ Simulation
 DESIGNATOR
 R51
 FOOTPRINT
-RESC6331X80N
+RESC3116X65N
 PARTTYPE
-0.1 2W
+1K
 DESCRIPTION
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
-Check_prices
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
-0.1 2W
+1K
 Component Kind
 Standard
 Description
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+
 Footprint
-RESC6331X80N
+RESC3116X65N
 Ibis Model
 
 Library Name
-CRM2512-JX-R100ELF.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 MF
-Bourns
+
 MP
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 Package
-6331 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 
 *
 ]
@@ -11619,43 +11883,43 @@ https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 DESIGNATOR
 R52
 FOOTPRINT
-RESC6331X80N
+RESC3116X65N
 PARTTYPE
-0.1 2W
+1K
 DESCRIPTION
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
-Check_prices
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=eda
+
+Availability
+Unavailable
 Comment
-0.1 2W
+1K
 Component Kind
 Standard
 Description
-Resistor,Thick Film,Res 0.1 Ohms,Pwr-Rtg 2 W,Tol 5%,SMT,2512 | Bourns CRM2512-JX-R100ELF
+
 Footprint
-RESC6331X80N
+RESC3116X65N
 Ibis Model
 
 Library Name
-CRM2512-JX-R100ELF.IntLib
+AA1206JR-07470RL.IntLib
 Library Reference
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 MF
-Bourns
+
 MP
-CRM2512-JX-R100ELF
+AA1206JR-07470RL
 Package
-6331 Bourns
+None
 PCB3D
 
 Pin Info
 
+Price
+None
 Signal Integrity
 
 Simulation
 
-SnapEDA_Link
-https://www.snapeda.com/parts/CRM2512-JX-R100ELF/Bourns/view-part/?ref=snap
 
 *
 ]
@@ -15249,9 +15513,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RC1206FR-0710KL
 Package
 None
 PCB3D
@@ -15293,9 +15557,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15337,9 +15601,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15381,9 +15645,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15425,9 +15689,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15469,9 +15733,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Vishay
 MP
-AA1206JR-07470RL
+PTN1206Y8002BST1
 Package
 None
 PCB3D
@@ -15513,9 +15777,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RC1206FR-0710KL
 Package
 None
 PCB3D
@@ -15557,9 +15821,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Vishay
 MP
-AA1206JR-07470RL
+PTN1206Y8002BST1
 Package
 None
 PCB3D
@@ -15601,9 +15865,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Vishay
 MP
-AA1206JR-07470RL
+PTN1206Y8002BST1
 Package
 None
 PCB3D
@@ -15645,9 +15909,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Vishay
 MP
-AA1206JR-07470RL
+PTN1206Y8002BST1
 Package
 None
 PCB3D
@@ -15689,9 +15953,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15733,9 +15997,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15777,9 +16041,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15821,9 +16085,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RT1206BRD0710KL
 Package
 None
 PCB3D
@@ -15865,9 +16129,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RC1206FR-0710KL
 Package
 None
 PCB3D
@@ -15909,9 +16173,9 @@ AA1206JR-07470RL.IntLib
 Library Reference
 AA1206JR-07470RL
 MF
-
+Yageo
 MP
-AA1206JR-07470RL
+RC1206FR-0710KL
 Package
 None
 PCB3D
@@ -16061,6 +16325,1942 @@ Simulation
 ]
 [
 DESIGNATOR
+R153
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R154
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R155
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R156
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R157
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R158
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R159
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R160
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+47K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+47K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R161
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R162
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R163
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R164
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R165
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R166
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R167
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R168
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+1K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+
+MP
+AA1206JR-07470RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R169
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R170
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R171
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+22K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+22K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0722KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R172
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R173
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+91K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+91K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0791KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R174
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R175
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R176
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+249K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+249K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-07249KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R177
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+100
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+100
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-07100RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R178
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+22K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+22K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0722KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R179
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+18K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+18K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0718KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R180
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+100
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+100
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-07100RL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R181
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R182
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+64K
+DESCRIPTION
+
+Availability
+Non-standard 64K 0.1% 1206 - RFQ required, confirm MPN with Vishay before purchase
+Comment
+64K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Vishay
+MP
+PTN1206Y6402BST1
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R183
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R184
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+18K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+18K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0718KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R185
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R186
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R187
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R188
+FOOTPRINT
+TRIM_TC33X-2-103E
+PARTTYPE
+TC33X-2-103E
+DESCRIPTION
+10 kOhms 0.1W, 1/10W J Lead Surface Mount Trimmer Potentiometer Cermet 1 Turn Top Adjustment
+Check_prices
+https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=eda
+Comment
+TC33X-2-103E
+Component Kind
+Standard
+Description
+10 kOhms 0.1W, 1/10W J Lead Surface Mount Trimmer Potentiometer Cermet 1 Turn Top Adjustment
+Digi-Key_Part_Number
+TC33X-103ECT-ND
+Footprint
+TRIM_TC33X-2-103E
+Ibis Model
+
+Library Name
+TC33X-2-103E.IntLib
+Library Reference
+TC33X-2-103E
+MF
+Bourns
+MP
+TC33X-2-103E
+Package
+SOD-23 Bourns
+PCB3D
+
+Pin Info
+
+Purchase-URL
+https://pricing.snapeda.com/search/part/TC33X-2-103E/?ref=eda
+Signal Integrity
+
+
+*
+]
+[
+DESIGNATOR
+R189
+FOOTPRINT
+TRIM_TC33X-2-103E
+PARTTYPE
+TC33X-2-103E
+DESCRIPTION
+10 kOhms 0.1W, 1/10W J Lead Surface Mount Trimmer Potentiometer Cermet 1 Turn Top Adjustment
+Check_prices
+https://www.snapeda.com/parts/TC33X-2-103E/Bourns/view-part/47092/?ref=eda
+Comment
+TC33X-2-103E
+Component Kind
+Standard
+Description
+10 kOhms 0.1W, 1/10W J Lead Surface Mount Trimmer Potentiometer Cermet 1 Turn Top Adjustment
+Digi-Key_Part_Number
+TC33X-103ECT-ND
+Footprint
+TRIM_TC33X-2-103E
+Ibis Model
+
+Library Name
+TC33X-2-103E.IntLib
+Library Reference
+TC33X-2-103E
+MF
+Bourns
+MP
+TC33X-2-103E
+Package
+SOD-23 Bourns
+PCB3D
+
+Pin Info
+
+Purchase-URL
+https://pricing.snapeda.com/search/part/TC33X-2-103E/?ref=eda
+Signal Integrity
+
+
+*
+]
+[
+DESIGNATOR
+R190
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R191
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RT1206BRD0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R192
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+2.2K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+2.2K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-072K2L
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R193
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+4K7
+DESCRIPTION
+4.7 kOhm 1% 1206 resistor
+Availability
+Unavailable
+Comment
+4K7
+Component Kind
+Standard
+Description
+4.7 kOhm 1% 1206 resistor
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-074K7L
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R194
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+10K
+DESCRIPTION
+
+Availability
+Unavailable
+Comment
+10K
+Component Kind
+Standard
+Description
+
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-0710KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R195
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+100K
+DESCRIPTION
+100 kOhm 1% 1206 resistor
+Availability
+Unavailable
+Comment
+100K
+Component Kind
+Standard
+Description
+100 kOhm 1% 1206 resistor
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+AA1206JR-07470RL.IntLib
+Library Reference
+AA1206JR-07470RL
+MF
+Yageo
+MP
+RC1206FR-07100KL
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+R196
+FOOTPRINT
+RESC3116X65N
+PARTTYPE
+1K
+DESCRIPTION
+RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+Check_prices
+https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=eda
+Comment
+1K
+Component Kind
+Standard
+Description
+RES, THICK FILM, 1K, 5%, 0.25W, 1206; Resistance:1kohm; Resistance Tolerance:Â± 5%; Power Rating:250mW; Resistor Case Style:1206 ^3216 Metric]; Resistor Technology:Thick Film; Resistor Type:General Purpose; Product Range:RC Series
+Footprint
+RESC3116X65N
+Ibis Model
+
+Library Name
+RC1206JR-071KL.IntLib
+Library Reference
+RC1206JR-071KL
+MF
+Yageo Corporation
+MP
+RC1206JR071KL
+Package
+1206-2 YAGEO
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/RC1206JR071KL/Yageo/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
 RCAN1
 FOOTPRINT
 RESC3116X65N
@@ -16188,6 +18388,94 @@ Signal Integrity
 
 Simulation
 
+
+*
+]
+[
+DESIGNATOR
+T1
+FOOTPRINT
+SOT23
+PARTTYPE
+2N7002K
+DESCRIPTION
+N-Channel 60 V 320mA (Ta) 300mW (Ta) Surface Mount SOT-23-3 (TO-236)
+Comment
+2N7002K
+Component Kind
+Standard
+DATASHEET_URL
+https://s3.amazonaws.com/snapeda/datasheet/2N7002K_onsemi.pdf
+Description
+N-Channel 60 V 320mA (Ta) 300mW (Ta) Surface Mount SOT-23-3 (TO-236)
+Footprint
+SOT23
+Ibis Model
+
+Library Name
+2N7002K.IntLib
+Library Reference
+2N7002K
+MANUFACTURER
+onsemi
+MPN
+2N7002K
+Package
+Package
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SOURCE_URL
+https://www.snapeda.com/parts/2N7002K/Onsemi/view-part/
+
+*
+]
+[
+DESIGNATOR
+T2
+FOOTPRINT
+SOT23
+PARTTYPE
+2N7002K
+DESCRIPTION
+N-Channel 60 V 320mA (Ta) 300mW (Ta) Surface Mount SOT-23-3 (TO-236)
+Comment
+2N7002K
+Component Kind
+Standard
+DATASHEET_URL
+https://s3.amazonaws.com/snapeda/datasheet/2N7002K_onsemi.pdf
+Description
+N-Channel 60 V 320mA (Ta) 300mW (Ta) Surface Mount SOT-23-3 (TO-236)
+Footprint
+SOT23
+Ibis Model
+
+Library Name
+2N7002K.IntLib
+Library Reference
+2N7002K
+MANUFACTURER
+onsemi
+MPN
+2N7002K
+Package
+Package
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SOURCE_URL
+https://www.snapeda.com/parts/2N7002K/Onsemi/view-part/
 
 *
 ]
@@ -17953,6 +20241,666 @@ https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap
 ]
 [
 DESIGNATOR
+U41
+FOOTPRINT
+SO-8_STM
+PARTTYPE
+VNL5050S5-E
+DESCRIPTION
+OMNIFET III fully protected low-side driver
+Comment
+VNL5050S5-E
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.st.com/resource/en/datasheet/vnl5050n3-e.pdf
+Description
+OMNIFET III fully protected low-side driver
+Footprint
+SO-8_STM
+Ibis Model
+
+Library Name
+VNL5050S5-E.IntLib
+Library Reference
+VNL5050S5-E
+Manufacturer_Name
+STMicroelectronics
+Manufacturer_Part_Number
+VNL5050S5-E
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U42
+FOOTPRINT
+SO-8_STM
+PARTTYPE
+VNL5050S5-E
+DESCRIPTION
+OMNIFET III fully protected low-side driver
+Comment
+VNL5050S5-E
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.st.com/resource/en/datasheet/vnl5050n3-e.pdf
+Description
+OMNIFET III fully protected low-side driver
+Footprint
+SO-8_STM
+Ibis Model
+
+Library Name
+VNL5050S5-E.IntLib
+Library Reference
+VNL5050S5-E
+Manufacturer_Name
+STMicroelectronics
+Manufacturer_Part_Number
+VNL5050S5-E
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U43
+FOOTPRINT
+SO-8_STM
+PARTTYPE
+VNL5050S5-E
+DESCRIPTION
+OMNIFET III fully protected low-side driver
+Comment
+VNL5050S5-E
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.st.com/resource/en/datasheet/vnl5050n3-e.pdf
+Description
+OMNIFET III fully protected low-side driver
+Footprint
+SO-8_STM
+Ibis Model
+
+Library Name
+VNL5050S5-E.IntLib
+Library Reference
+VNL5050S5-E
+Manufacturer_Name
+STMicroelectronics
+Manufacturer_Part_Number
+VNL5050S5-E
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U44
+FOOTPRINT
+SO-8_STM
+PARTTYPE
+VNL5050S5-E
+DESCRIPTION
+OMNIFET III fully protected low-side driver
+Comment
+VNL5050S5-E
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.st.com/resource/en/datasheet/vnl5050n3-e.pdf
+Description
+OMNIFET III fully protected low-side driver
+Footprint
+SO-8_STM
+Ibis Model
+
+Library Name
+VNL5050S5-E.IntLib
+Library Reference
+VNL5050S5-E
+Manufacturer_Name
+STMicroelectronics
+Manufacturer_Part_Number
+VNL5050S5-E
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U45
+FOOTPRINT
+SOIC127P599X175-8N
+PARTTYPE
+LM393D
+DESCRIPTION
+Dual differential comparator, commercial grade
+Check_prices
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda
+Comment
+LM393D
+Component Kind
+Standard
+Description
+Dual differential comparator, commercial grade
+Footprint
+SOIC127P599X175-8N
+Ibis Model
+
+Library Name
+LM393D.IntLib
+Library Reference
+LM393D
+MF
+Texas Instruments
+MP
+LM393D
+Package
+SOIC-8 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U46
+FOOTPRINT
+SOIC127P600X175-14N
+PARTTYPE
+74HC132D
+DESCRIPTION
+NAND Gate IC 4 Channel Schmitt Trigger 14-SOIC
+Check_prices
+https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=eda
+Comment
+74HC132D
+Component Kind
+Standard
+Description
+NAND Gate IC 4 Channel Schmitt Trigger 14-SOIC
+Footprint
+SOIC127P600X175-14N
+Ibis Model
+
+Library Name
+74HC132D.IntLib
+Library Reference
+74HC132D
+MF
+Toshiba
+MP
+74HC132D
+Package
+SOIC-14 Toshiba Semiconductor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U47
+FOOTPRINT
+SOIC127P599X175-8N
+PARTTYPE
+LM393D
+DESCRIPTION
+Dual differential comparator, commercial grade
+Check_prices
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda
+Comment
+LM393D
+Component Kind
+Standard
+Description
+Dual differential comparator, commercial grade
+Footprint
+SOIC127P599X175-8N
+Ibis Model
+
+Library Name
+LM393D.IntLib
+Library Reference
+LM393D
+MF
+Texas Instruments
+MP
+LM393D
+Package
+SOIC-8 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U48
+FOOTPRINT
+SOIC127P599X175-8N
+PARTTYPE
+LM393BIDR
+DESCRIPTION
+Dual differential comparator, LM393B industrial grade
+Check_prices
+https://www.snapeda.com/parts/LM393BIDR/Texas+Instruments/view-part/?ref=eda
+Comment
+LM393BIDR
+Component Kind
+Standard
+Description
+Dual differential comparator, LM393B industrial grade
+Footprint
+SOIC127P599X175-8N
+Ibis Model
+
+Library Name
+LM393D.IntLib
+Library Reference
+LM393D
+MF
+Texas Instruments
+MP
+LM393BIDR
+Package
+SOIC-8 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/LM393BIDR/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U49
+FOOTPRINT
+SOT95P280X145-6N
+PARTTYPE
+SN74LVC2G17DBVR
+DESCRIPTION
+2-ch, 1.65-V to 5.5-V buffers with Schmitt-Trigger inputs
+Check_prices
+https://www.snapeda.com/parts/SN74LVC2G17DBVR/Texas+Instruments/view-part/?ref=eda
+Comment
+SN74LVC2G17DBVR
+Component Kind
+Standard
+Description
+2-ch, 1.65-V to 5.5-V buffers with Schmitt-Trigger inputs
+Footprint
+SOT95P280X145-6N
+Ibis Model
+
+Library Name
+SN74LVC2G17DBVR.IntLib
+Library Reference
+SN74LVC2G17DBVR
+MF
+Texas Instruments
+MP
+SN74LVC2G17DBVR
+Package
+SOT-23-6 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/SN74LVC2G17DBVR/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U50
+FOOTPRINT
+SOIC127P600X175-14N
+PARTTYPE
+74HC132D
+DESCRIPTION
+NAND Gate IC 4 Channel Schmitt Trigger 14-SOIC
+Check_prices
+https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=eda
+Comment
+74HC132D
+Component Kind
+Standard
+Description
+NAND Gate IC 4 Channel Schmitt Trigger 14-SOIC
+Footprint
+SOIC127P600X175-14N
+Ibis Model
+
+Library Name
+74HC132D.IntLib
+Library Reference
+74HC132D
+MF
+Toshiba
+MP
+74HC132D
+Package
+SOIC-14 Toshiba Semiconductor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/74HC132D/Toshiba/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U51
+FOOTPRINT
+SOIC127P599X175-8N
+PARTTYPE
+LM393D
+DESCRIPTION
+Dual differential comparator, commercial grade
+Check_prices
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=eda
+Comment
+LM393D
+Component Kind
+Standard
+Description
+Dual differential comparator, commercial grade
+Footprint
+SOIC127P599X175-8N
+Ibis Model
+
+Library Name
+LM393D.IntLib
+Library Reference
+LM393D
+MF
+Texas Instruments
+MP
+LM393D
+Package
+SOIC-8 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/LM393D/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U52
+FOOTPRINT
+SOP65P400X130-8N
+PARTTYPE
+SN74LVC1G74DCTR
+DESCRIPTION
+Single Positive-Edge-Triggered D-Type Flip-Flop With Clear and Preset
+Check_prices
+https://www.snapeda.com/parts/SN74LVC1G74DCTR/Texas+Instruments/view-part/?ref=eda
+Comment
+SN74LVC1G74DCTR
+Component Kind
+Standard
+Description
+Single Positive-Edge-Triggered D-Type Flip-Flop With Clear and Preset
+Footprint
+SOP65P400X130-8N
+Ibis Model
+
+Library Name
+SN74LVC1G74DCTR.IntLib
+Library Reference
+SN74LVC1G74DCTR
+MF
+Texas Instruments
+MP
+SN74LVC1G74DCTR
+Package
+SSOP-8 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/SN74LVC1G74DCTR/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+U53
+FOOTPRINT
+DBV0005A-IPC_A
+PARTTYPE
+TPS3840DL45
+DESCRIPTION
+Automotive high-input voltage supervisor with manual reset andÂ programmable-reset time delay 5-SOT-23 -40 to 125
+Comment
+TPS3840DL45
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.ti.com/lit/gpn/tps3840-q1
+Description
+Automotive high-input voltage supervisor with manual reset andÂ programmable-reset time delay 5-SOT-23 -40 to 125
+Footprint
+DBV0005A-IPC_A
+Ibis Model
+
+Library Name
+TPS3840DL45DBVRQ1.IntLib
+Library Reference
+TPS3840DL45DBVRQ1
+Manufacturer_Name
+Texas Instruments
+Manufacturer_Part_Number
+TPS3840DL45DBVRQ1
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U54
+FOOTPRINT
+DBV0005A-IPC_A
+PARTTYPE
+TPS3840DL20
+DESCRIPTION
+Automotive high-input voltage supervisor with manual reset andÂ programmable-reset time delay 5-SOT-23 -40 to 125
+Comment
+TPS3840DL20
+Component Kind
+Standard
+Copyright
+Copyright (C) 2026 Ultra Librarian. All rights reserved.
+Datasheet
+https://www.ti.com/lit/gpn/tps3840-q1
+Description
+Automotive high-input voltage supervisor with manual reset andÂ programmable-reset time delay 5-SOT-23 -40 to 125
+Footprint
+DBV0005A-IPC_A
+Ibis Model
+
+Library Name
+TPS3840DL45DBVRQ1.IntLib
+Library Reference
+TPS3840DL45DBVRQ1
+Manufacturer_Name
+Texas Instruments
+Manufacturer_Part_Number
+TPS3840DL20DBVRQ1
+PCB3D
+
+Pin Info
+
+RefDes
+RefDes
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+U55
+FOOTPRINT
+SOT95P280X145-5N
+PARTTYPE
+SN74AHC1G08DBVRE4
+DESCRIPTION
+Single 2-Input Positive-AND Gate 5-SOT-23 -55 to 125
+Check_prices
+https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=eda
+Comment
+SN74AHC1G08DBVRE4
+Component Kind
+Standard
+Description
+Single 2-Input Positive-AND Gate 5-SOT-23 -55 to 125
+Footprint
+SOT95P280X145-5N
+Ibis Model
+
+Library Name
+SN74AHC1G08DBVRE4.IntLib
+Library Reference
+SN74AHC1G08DBVRE4
+MF
+Texas Instruments
+MP
+SN74AHC1G08DBVRE4
+Package
+SOT-23-5 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
 VR1
 FOOTPRINT
 TO170P1524X483-6N
@@ -17992,6 +20940,50 @@ Price
 None
 Purchase-URL
 https://pricing.snapeda.com/search/part/LM2596S-5.0/NOPB/?ref=eda
+
+*
+]
+[
+DESIGNATOR
+VR2
+FOOTPRINT
+VREG_TPS7B6950QDCYRQ1
+PARTTYPE
+TPS7B6950QDCYRQ1
+DESCRIPTION
+Automotive 150-mA, off-battery (40-V), high-PSRR, low-IQ, low-dropout voltage regulator
+Check_prices
+https://www.snapeda.com/parts/TPS7B6950QDCYRQ1/Texas+Instruments/view-part/?ref=eda
+Comment
+TPS7B6950QDCYRQ1
+Component Kind
+Standard
+Description
+Automotive 150-mA, off-battery (40-V), high-PSRR, low-IQ, low-dropout voltage regulator
+Footprint
+VREG_TPS7B6950QDCYRQ1
+Ibis Model
+
+Library Name
+TPS7B6950QDCYRQ1.IntLib
+Library Reference
+TPS7B6950QDCYRQ1
+MF
+Texas Instruments
+MP
+TPS7B6950QDCYRQ1
+Package
+SOT-223-4 Texas Instruments
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/TPS7B6950QDCYRQ1/Texas+Instruments/view-part/?ref=snap
 
 *
 ]
@@ -18380,6 +21372,7 @@ D24-1 SS54-HF-K IO
 D26-1 SS54-HF-K IO           
 D29-1 SS54-HF-K IO           
 D32-C SS34-K Passive      
+J5-01 TSW-102-07-G-S-01 Passive      
 NT5-2 NT-2 Passive      
 NT6-2 NT-2 Passive      
 NT7-2 NT-2 Passive      
@@ -18436,10 +21429,9 @@ R112-2 4.7K-2 Passive
 R113-2 4.7K-2 Passive      
 R114-2 4.7K-2 Passive      
 R120-2 10K-2 Passive      
-R135-1 10K-1 Passive      
-R136-1 10K-1 Passive      
-R137-1 10K-1 Passive      
-R138-1 10K-1 Passive      
+R179-1 18K-1 Passive      
+R186-1 10K-1 Passive      
+R187-1 10K-1 Passive      
 U6-9 ADS8688IDBTR-AVDD Power        
 U6-30 ADS8688IDBTR-AVDD Power        
 U7-9 ADS8688IDBTR-AVDD Power        
@@ -18464,6 +21456,7 @@ U29-6 SN74LVC1T45DCKRG4-VCCB Power
 U30-6 SN74LVC1T45DCKRG4-VCCB Power        
 U31-6 SN74LVC1T45DCKRG4-VCCB Power        
 U34-8 ADS1115IDGST-VDD Power        
+U45-3 LM393D-1IN+ Input        
 )
 (
 V5V0
@@ -18486,20 +21479,12 @@ J2-02 TSM-104-01-L-MT-02 Passive
 L1-2 33uH, 4.2A-2 Passive      
 R41-1 1K-1 Passive      
 R42-1 1K-1 Passive      
-R47-1 1K-1 Passive      
-R48-1 1K-1 Passive      
+R43-1 1K-1 Passive      
 R102-1 1K-1 Passive      
-R134-1 10K-1 Passive      
-R140-1 10K-1 Passive      
-R148-1 10K-1 Passive      
-R149-1 10K-1 Passive      
+R159-1 1K-1 Passive      
 U3-3 MCP2562FDT-H/SN-VDD Power        
 U13-6 TC4424CPA-VDD Power        
 U14-6 TC4424CPA-VDD Power        
-U37-8 LM393D-VCC Power        
-U38-8 LM393D-VCC Power        
-U39-8 LM393D-VCC Power        
-U40-8 LM393D-VCC Power        
 VR1-4 LM2596S-5.0-FEEDBACK Input        
 )
 (
@@ -18525,10 +21510,6 @@ C20-1 0.1µF-1 Passive
 C21-1 0.1µF-1 Passive      
 C22-2 0.1µF-2 Passive      
 C28-2 0.1µF-2 Passive      
-C56-2 0.1µF-2 Passive      
-C57-2 0.1µF-2 Passive      
-C62-2 0.1µF-2 Passive      
-C63-2 0.1µF-2 Passive      
 C66-2 0.1µF-2 Passive      
 C67-2 0.1µF-2 Passive      
 C71-2 0.1µF-2 Passive      
@@ -18561,10 +21542,6 @@ J4-4 47352-1001-VDD Passive
 J13-03 Tel MCU Prog-03 Passive      
 J13-09 Tel MCU Prog-09 Passive      
 L2-2 33uH, 4.2A-2 Passive      
-LM1-7 LM1949-VCC Passive      
-LM2-7 LM1949-VCC Passive      
-LM3-7 LM1949-VCC Passive      
-LM4-7 LM1949-VCC Passive      
 Q1-1 BSS138-G Passive      
 Q2-1 BSS138-G Passive      
 Q3-1 BSS138-G Passive      
@@ -18586,10 +21563,6 @@ R31-2 4.7K-2 Passive
 R32-2 4.7K-2 Passive      
 R36-2 4.7K-2 Passive      
 R40-2 4.7K-2 Passive      
-R43-1 47K-1 Passive      
-R44-1 47K-1 Passive      
-R49-1 47K-1 Passive      
-R50-1 47K-1 Passive      
 R79-2 10K-2 Passive      
 R100-1 10K-1 Passive      
 R101-1 1K-1 Passive      
@@ -18611,6 +21584,10 @@ R133-2 10K-2 Passive
 R150-2 10K-2 Passive      
 R151-2 10K-2 Passive      
 R152-2 10K-2 Passive      
+R153-2 10K-2 Passive      
+R154-2 10K-2 Passive      
+R155-2 10K-2 Passive      
+R163-2 10K-2 Passive      
 U1-6 STM32H743VIT6-VBAT Power        
 U1-11 STM32H743VIT6-VDD Power        
 U1-27 STM32H743VIT6-VDD Power        
@@ -18644,6 +21621,12 @@ U32-4 LM2596S-3.3/NOPB-FB Input
 U35-2 PCA9306DP1,125-VREF1 Power        
 U36-5 MAX31856MUD+T-AVDD Power        
 U36-8 MAX31856MUD+T-DVDD Power        
+)
+(
+UV_SENSE
+R171-2 22K-2 Passive      
+R174-1 10K-1 Passive      
+U45-5 LM393D-2IN+ Input        
 )
 (
 USB_VBUS
@@ -18696,6 +21679,24 @@ J2-05 TSM-104-01-L-MT-05 Passive
 U1-56 STM32H743VIT6-PD9 IO           
 )
 (
+TPS_GT10_N
+R181-2 10K-2 Passive      
+U47-1 LM393D-1OUT OpenCollector
+U47-7 LM393D-2OUT OpenCollector
+U50-1 74HC132D-1A Input        
+U50-2 74HC132D-1B Input        
+)
+(
+TPS_GT10
+U50-3 74HC132D-1Y Output       
+U50-9 74HC132D-3A Input        
+)
+(
+TPS_FAULT
+DA1-1 NC7SZ02M5X-A IO           
+U46-3 74HC132D-1Y Output       
+)
+(
 TPS2_VREF_LOW
 R141-2 80K-2 Passive      
 R145-1 10K-1 Passive      
@@ -18708,10 +21709,17 @@ R141-1 80K-1 Passive
 U38-5 LM393D-2IN+ Input        
 )
 (
+TPS2_VREF_10PCT
+R179-2 18K-2 Passive      
+R182-1 64K-1 Passive      
+U47-6 LM393D-2IN- Input        
+)
+(
 TPS2_OK
 R140-2 10K-2 Passive      
-U38-1 LM393D-1OUT Output       
-U38-7 LM393D-2OUT Output       
+U38-1 LM393D-1OUT OpenCollector
+U38-7 LM393D-2OUT OpenCollector
+U46-2 74HC132D-1B Input        
 )
 (
 TPS2_ADC
@@ -18720,6 +21728,9 @@ J11-B2 Main-B2 Passive
 R25-2 100K-2 Passive      
 U6-12 ADS8688IDBTR-AIN_6P Input        
 U11-2 SP721ABTG-IN_3 Input        
+U38-3 LM393D-1IN+ Input        
+U38-6 LM393D-2IN- Input        
+U47-5 LM393D-2IN+ Input        
 )
 (
 TPS1_VREF_LOW
@@ -18734,10 +21745,17 @@ R143-1 80K-1 Passive
 U37-5 LM393D-2IN+ Input        
 )
 (
+TPS1_VREF_10PCT
+R182-2 64K-2 Passive      
+R184-1 18K-1 Passive      
+U47-3 LM393D-1IN+ Input        
+)
+(
 TPS1_OK
 R134-2 10K-2 Passive      
-U37-1 LM393D-1OUT Output       
-U37-7 LM393D-2OUT Output       
+U37-1 LM393D-1OUT OpenCollector
+U37-7 LM393D-2OUT OpenCollector
+U46-1 74HC132D-1A Input        
 )
 (
 TPS1_ADC
@@ -18748,10 +21766,7 @@ U6-27 ADS8688IDBTR-AIN_5P Input
 U11-5 SP721ABTG-IN_4 Input        
 U37-3 LM393D-1IN+ Input        
 U37-6 LM393D-2IN- Input        
-U38-3 LM393D-1IN+ Input        
-U38-6 LM393D-2IN- Input        
-U40-3 LM393D-1IN+ Input        
-U40-6 LM393D-2IN- Input        
+U47-2 LM393D-1IN- Input        
 )
 (
 TEMP_SDA
@@ -18855,6 +21870,41 @@ SPI_ADC_MISO
 U1-30 STM32H743VIT6-PA6 IO           
 U6-36 ADS8688IDBTR-SDO Output       
 U7-36 ADS8688IDBTR-SDO Output       
+)
+(
+SENS_VREF_LOW
+R170-2 10K-2 Passive      
+R173-1 91K-1 Passive      
+U45-2 LM393D-1IN- Input        
+)
+(
+SENS_TIMER_RST
+T2-1 2N7002K-G Passive      
+U46-11 74HC132D-4Y Output       
+)
+(
+SENS_TIMER_CAP
+C127-1 4.7µF-1 Passive      
+R178-2 22K-2 Passive      
+R180-1 100-1 Passive      
+U48-2 LM393BIDR-1IN- Input        
+)
+(
+SENS_RAIL_OK
+R169-1 10K-1 Passive      
+U45-1 LM393D-1OUT OpenCollector
+U46-10 74HC132D-3B Input        
+)
+(
+SENS_FAULT_REQ
+U46-8 74HC132D-3Y Output       
+U46-12 74HC132D-4A Input        
+U46-13 74HC132D-4B Input        
+)
+(
+SENS_ALL_OK
+DA1-4 NC7SZ02M5X-Y IO           
+U46-9 74HC132D-3A Input        
 )
 (
 SD_D3
@@ -19041,6 +22091,32 @@ J11-J1 Main-J1 Passive
 U5-2 PC817X3NSZ9F-C Passive      
 )
 (
+NetR187_2
+R187-2 10K-2 Passive      
+R189-1 TC33X-2-103E-CCW Passive      
+)
+(
+NetR186_2
+R186-2 10K-2 Passive      
+R188-1 TC33X-2-103E-CCW Passive      
+)
+(
+NetR180_2
+R180-2 100-2 Passive      
+T2-3 2N7002K-D Passive      
+)
+(
+NetR177_2
+R177-2 100-2 Passive      
+T1-3 2N7002K-D Passive      
+)
+(
+NetR160_1
+R160-1 47K-1 Passive      
+R161-2 1K-2 Passive      
+U44-2 VNL5050S5-E-2 Passive      
+)
+(
 NetR152_1
 R152-1 10K-1 Passive      
 U7-2 ADS8688IDBTR-R\S\T\\/P\D\\ Input        
@@ -19102,6 +22178,24 @@ R59-2 10K-2 Passive
 U17-1 MAX9924UAUB+T-IN+ Input        
 )
 (
+NetR46_1
+R46-1 47K-1 Passive      
+R49-2 1K-2 Passive      
+U42-2 VNL5050S5-E-2 Passive      
+)
+(
+NetR45_1
+R45-1 47K-1 Passive      
+R48-2 1K-2 Passive      
+U43-2 VNL5050S5-E-2 Passive      
+)
+(
+NetR44_1
+R44-1 47K-1 Passive      
+R47-2 1K-2 Passive      
+U41-2 VNL5050S5-E-2 Passive      
+)
+(
 NetR29_1
 R29-1 1.2K-1 Passive      
 U9-1 PC817X3NSZ9F-A Passive      
@@ -19147,30 +22241,6 @@ Q9-3 TSM4NB65CH_C5G-S Passive
 R90-1 0.1 2W-1 Passive      
 )
 (
-NetLM4_4
-LM4-4 LM1949-Sens Passive      
-Q8-E TIP142-E Passive      
-R52-1 0.1 2W-1 Passive      
-)
-(
-NetLM3_4
-LM3-4 LM1949-Sens Passive      
-Q7-E TIP142-E Passive      
-R51-1 0.1 2W-1 Passive      
-)
-(
-NetLM2_4
-LM2-4 LM1949-Sens Passive      
-Q6-E TIP142-E Passive      
-R46-2 0.1 2W-2 Passive      
-)
-(
-NetLM1_4
-LM1-4 LM1949-Sens Passive      
-Q5-E TIP142-E Passive      
-R45-1 0.1 2W-1 Passive      
-)
-(
 NetJ8_IN
 J8-IN IRLZ34N-G Passive      
 R73-2 220-2 Passive      
@@ -19212,44 +22282,54 @@ L1-1 33uH, 4.2A-1 Passive
 VR1-2 LM2596S-5.0-OUTPUT Output       
 )
 (
-NetD18_C
-D18-C INJ 1-C Passive      
-D19-A SS34-A Passive      
+NetD19_A
+D19-A BSPD ON Indicator-A Passive      
+R196-2 1K-2 Passive      
 )
 (
 NetD18_A
-D18-A INJ 1-A Passive      
-R48-2 1K-2 Passive      
+D18-A BSPD FAULT-A Passive      
+R192-2 2.2K-2 Passive      
 )
 (
-NetD16_C
-D16-C INJ 2-C Passive      
-D17-A SS34-A Passive      
+NetD17_A
+D17-A IGN 1-A Passive      
+R168-2 1K-2 Passive      
 )
 (
 NetD16_A
-D16-A INJ 2-A Passive      
-R47-2 1K-2 Passive      
+D16-A IGN 4-A Passive      
+R167-2 1K-2 Passive      
 )
 (
-NetD12_C
-D12-C INJ 3-C Passive      
-D13-A SS34-A Passive      
+NetD15_A
+D15-A IGN 2-A Passive      
+R166-2 1K-2 Passive      
+)
+(
+NetD14_A
+D14-A IGN 3-A Passive      
+R165-2 1K-2 Passive      
+)
+(
+NetD13_A
+D13-A INJ 4-A Passive      
+R164-2 1K-2 Passive      
 )
 (
 NetD12_A
 D12-A INJ 3-A Passive      
-R42-2 1K-2 Passive      
+R157-2 1K-2 Passive      
 )
 (
-NetD10_C
-D10-C INJ 4-C Passive      
-D11-A SS34-A Passive      
+NetD11_A
+D11-A INJ 2-A Passive      
+R158-2 1K-2 Passive      
 )
 (
 NetD10_A
-D10-A INJ 4-A Passive      
-R41-2 1K-2 Passive      
+D10-A INJ 1-A Passive      
+R156-2 1K-2 Passive      
 )
 (
 NetD5_A
@@ -19305,72 +22385,22 @@ R75-2 1K-2 Passive
 U25-1 VNL5050S5-E-1 Passive      
 )
 (
-NetC61_1
-C61-1 0.1µF-1 Passive      
-LM4-8 LM1949-TIMER Passive      
-R50-2 47K-2 Passive      
-)
-(
-NetC60_2
-C60-2 0.1µF-2 Passive      
-LM4-2 LM1949-Out Passive      
-Q8-B TIP142-B Passive      
-)
-(
-NetC60_1
-C60-1 0.1µF-1 Passive      
-LM4-3 LM1949-Comp Passive      
-)
-(
-NetC59_2
-C59-2 0.1µF-2 Passive      
-LM3-2 LM1949-Out Passive      
-Q7-B TIP142-B Passive      
-)
-(
-NetC59_1
-C59-1 0.1µF-1 Passive      
-LM3-3 LM1949-Comp Passive      
-)
-(
-NetC58_1
-C58-1 0.1µF-1 Passive      
-LM3-8 LM1949-TIMER Passive      
-R49-2 47K-2 Passive      
-)
-(
-NetC55_1
-C55-1 0.1µF-1 Passive      
-LM2-8 LM1949-TIMER Passive      
-R44-2 47K-2 Passive      
-)
-(
 NetC54_2
 C54-2 0.1µF-2 Passive      
-LM2-2 LM1949-Out Passive      
-Q6-B TIP142-B Passive      
-)
-(
-NetC54_1
-C54-1 0.1µF-1 Passive      
-LM2-3 LM1949-Comp Passive      
+R159-2 1K-2 Passive      
+U44-1 VNL5050S5-E-1 Passive      
 )
 (
 NetC53_2
 C53-2 0.1µF-2 Passive      
-LM1-2 LM1949-Out Passive      
-Q5-B TIP142-B Passive      
+R43-2 1K-2 Passive      
+U42-1 VNL5050S5-E-1 Passive      
 )
 (
-NetC53_1
-C53-1 0.1µF-1 Passive      
-LM1-3 LM1949-Comp Passive      
-)
-(
-NetC52_1
-C52-1 0.1µF-1 Passive      
-LM1-8 LM1949-TIMER Passive      
-R43-2 47K-2 Passive      
+NetC52_2
+C52-2 0.1µF-2 Passive      
+R42-2 1K-2 Passive      
+U43-1 VNL5050S5-E-1 Passive      
 )
 (
 NetC26_1
@@ -19386,6 +22416,12 @@ U1-73 STM32H743VIT6-VCAP Power
 NetC9_2
 C9-2 2.2µF-2 Passive      
 U1-48 STM32H743VIT6-VCAP Power        
+)
+(
+NetC2_2
+C2-2 0.1µF-2 Passive      
+R41-2 1K-2 Passive      
+U41-1 VNL5050S5-E-1 Passive      
 )
 (
 MCU_RESET_N
@@ -19526,82 +22562,102 @@ J3-06 Main MCU Prog-06 Passive
 U1-77 STM32H743VIT6-PA15 IO           
 )
 (
-INJ4_SENSE_GND
-LM1-5 LM1949-Sens_GND Passive      
-NT1-2 -2 Passive      
-R45-2 0.1 2W-2 Passive      
+INJ_4_STATUS_MCU
+R162-1 1K-1 Passive      
+U1-60 STM32H743VIT6-PD13 IO           
+)
+(
+INJ_4_STATUS_DRV
+R162-2 1K-2 Passive      
+R163-1 10K-1 Passive      
+U44-3 VNL5050S5-E-3 Passive      
+)
+(
+INJ_3_STATUS_MCU
+R51-1 1K-1 Passive      
+U1-59 STM32H743VIT6-PD12 IO           
+)
+(
+INJ_3_STATUS_DRV
+R51-2 1K-2 Passive      
+R154-1 10K-1 Passive      
+U43-3 VNL5050S5-E-3 Passive      
+)
+(
+INJ_2_STATUS_MCU
+R52-1 1K-1 Passive      
+U1-58 STM32H743VIT6-PD11 IO           
+)
+(
+INJ_2_STATUS_DRV
+R52-2 1K-2 Passive      
+R155-1 10K-1 Passive      
+U42-3 VNL5050S5-E-3 Passive      
+)
+(
+INJ_1_STATUS_MCU
+R50-1 1K-1 Passive      
+U1-57 STM32H743VIT6-PD10 IO           
+)
+(
+INJ_1_STATUS_DRV
+R50-2 1K-2 Passive      
+R153-1 10K-1 Passive      
+U41-3 VNL5050S5-E-3 Passive      
 )
 (
 INJ4_LS
-D11-C SS34-K Passive      
-D14-C SMAJ36A-C Passive      
 J12-27 1-776163-1-27 Passive      
-Q5-C TIP142-C Passive      
+U44-5 VNL5050S5-E-5 Passive      
+U44-8 VNL5050S5-E-8 Passive      
 )
 (
 INJ4_CMD
-LM1-1 LM1949-In Passive      
+R161-1 1K-1 Passive      
+R164-1 1K-1 Passive      
 U1-25 STM32H743VIT6-PA3 IO           
 )
 (
-INJ3_SENSE_GND
-LM2-5 LM1949-Sens_GND Passive      
-NT2-2 -2 Passive      
-R46-1 0.1 2W-1 Passive      
-)
-(
 INJ3_LS
-D13-C SS34-K Passive      
-D15-C SMAJ36A-C Passive      
 J12-26 1-776163-1-26 Passive      
-Q6-C TIP142-C Passive      
+U43-5 VNL5050S5-E-5 Passive      
+U43-8 VNL5050S5-E-8 Passive      
 )
 (
 INJ3_CMD
-LM2-1 LM1949-In Passive      
+R48-1 1K-1 Passive      
+R157-1 1K-1 Passive      
 U1-24 STM32H743VIT6-PA2 IO           
 )
 (
-INJ2_SENSE_GND
-LM3-5 LM1949-Sens_GND Passive      
-NT3-2 -2 Passive      
-R51-2 0.1 2W-2 Passive      
-)
-(
 INJ2_LS
-D17-C SS34-K Passive      
-D20-C SMAJ36A-C Passive      
 J12-25 1-776163-1-25 Passive      
-Q7-C TIP142-C Passive      
+U42-5 VNL5050S5-E-5 Passive      
+U42-8 VNL5050S5-E-8 Passive      
 )
 (
 INJ2_CMD
-LM3-1 LM1949-In Passive      
+R49-1 1K-1 Passive      
+R158-1 1K-1 Passive      
 U1-23 STM32H743VIT6-PA1 IO           
 )
 (
-INJ1_SENSE_GND
-LM4-5 LM1949-Sens_GND Passive      
-NT4-2 -2 Passive      
-R52-2 0.1 2W-2 Passive      
-)
-(
 INJ1_LS
-D19-C SS34-K Passive      
-D21-C SMAJ36A-C Passive      
 J12-24 1-776163-1-24 Passive      
-Q8-C TIP142-C Passive      
+U41-5 VNL5050S5-E-5 Passive      
+U41-8 VNL5050S5-E-8 Passive      
 )
 (
 INJ1_CMD
-LM4-1 LM1949-In Passive      
+R47-1 1K-1 Passive      
+R156-1 1K-1 Passive      
 U1-22 STM32H743VIT6-PA0 IO           
 )
 (
 IGN_SW_N
 C42-2 0.1µF-2 Passive      
 R28-1 1K-1 Passive      
-U1-84 STM32H743VIT6-PD3 IO           
+U2-16 STM32G071RBT6-PC3 IO           
 )
 (
 IGN_SW_12V
@@ -19616,6 +22672,7 @@ U14-5 TC4424CPA-*OUT_B Output
 (
 IGN4_CMD
 R56-2 10K-2 Passive      
+R167-1 1K-1 Passive      
 U1-44 STM32H743VIT6-PE14 IO           
 U14-4 TC4424CPA-IN_B Input        
 )
@@ -19627,6 +22684,7 @@ U13-7 TC4424CPA-*OUT_A Output
 (
 IGN3_CMD
 R53-2 10K-2 Passive      
+R165-1 1K-1 Passive      
 U1-43 STM32H743VIT6-PE13 IO           
 U13-2 TC4424CPA-IN_A Input        
 )
@@ -19638,6 +22696,7 @@ U13-5 TC4424CPA-*OUT_B Output
 (
 IGN2_CMD
 R54-2 10K-2 Passive      
+R166-1 1K-1 Passive      
 U1-41 STM32H743VIT6-PE11 IO           
 U13-4 TC4424CPA-IN_B Input        
 )
@@ -19649,6 +22708,7 @@ U14-7 TC4424CPA-*OUT_A Output
 (
 IGN1_CMD
 R55-2 10K-2 Passive      
+R168-1 1K-1 Passive      
 U1-39 STM32H743VIT6-PE9 IO           
 U14-2 TC4424CPA-IN_A Input        
 )
@@ -19746,6 +22806,7 @@ Y2-1 16MHz-1 Passive
 (
 GND
 C1-2 0.1µF-2 Passive      
+C2-1 0.1µF-1 Passive      
 C3-2 0.1µF-2 Passive      
 C4-2 0.1µF-2 Passive      
 C5-1 0.1µF-1 Passive      
@@ -19795,14 +22856,18 @@ C48-1 0.1µF-1 Passive
 C49-1 0.1µF-1 Passive      
 C50-1 0.1µF-1 Passive      
 C51-1 0.1µF-1 Passive      
-C52-2 0.1µF-2 Passive      
+C52-1 0.1µF-1 Passive      
+C53-1 0.1µF-1 Passive      
+C54-1 0.1µF-1 Passive      
 C55-2 0.1µF-2 Passive      
 C56-1 0.1µF-1 Passive      
-C57-1 0.1µF-1 Passive      
-C58-2 0.1µF-2 Passive      
-C61-2 0.1µF-2 Passive      
-C62-1 0.1µF-1 Passive      
-C63-1 0.1µF-1 Passive      
+C57-2 0.1µF-2 Passive      
+C58-1 0.1µF-1 Passive      
+C59-2 0.1µF-2 Passive      
+C60-2 0.1µF-2 Passive      
+C61-2 4.7µF-2 Passive      
+C62-2 0.1µF-2 Passive      
+C63-2 0.1µF-2 Passive      
 C64-1 0.1µF-1 Passive      
 C65-1 0.1µF-1 Passive      
 C66-1 0.1µF-1 Passive      
@@ -19862,11 +22927,32 @@ C123-1 0.1µF-1 Passive
 C124-1 0.1µF-1 Passive      
 C125-1 0.1µF-1 Passive      
 C126-1 0.1µF-1 Passive      
+C127-2 4.7µF-2 Passive      
+C128-2 0.1µF-2 Passive      
+C129-2 0.1µF-2 Passive      
+C130-1 0.1µF-1 Passive      
+C131-1 0.1µF-1 Passive      
+C132-1 0.1µF-1 Passive      
+C133-1 470nF-1 Passive      
+C134-1 0.1µF-1 Passive      
+C135-1 470nF-1 Passive      
+C136-1 470nF-1 Passive      
+C137-1 0.1µF-1 Passive      
+C138-2 4.7µF-2 Passive      
+C139-2 0.1µF-2 Passive      
+C140-2 0.1µF-2 Passive      
+C141-N 10µF-N Passive      
 D1-2 USBLC6-2SC6Y-GND IO           
-D14-A SMAJ36A-A Passive      
-D15-A SMAJ36A-A Passive      
-D20-A SMAJ36A-A Passive      
-D21-A SMAJ36A-A Passive      
+D10-C INJ 1-C Passive      
+D11-C INJ 2-C Passive      
+D12-C INJ 3-C Passive      
+D13-C INJ 4-C Passive      
+D14-C IGN 3-C Passive      
+D15-C IGN 2-C Passive      
+D16-C IGN 4-C Passive      
+D17-C IGN 1-C Passive      
+D18-C BSPD FAULT-C Passive      
+D19-C BSPD ON Indicator-C Passive      
 D22-A SMF5.0A-A Passive      
 D23-A SMF5.0A-A Passive      
 D25-2 BZT52C4V3-7-F-A Passive      
@@ -19877,8 +22963,11 @@ D33-A SS34-A Passive
 D34-2 SM8S20A-A Passive      
 D35-C 3.3V Indicator-C Passive      
 D36-C 5V Indicator-C Passive      
+DA1-3 NC7SZ02M5X-NEG IO           
 IC1-7 MCP2518FDT-E_SL-VSS Passive      
+IC2-2 ADG729BRUZ-A1 Passive      
 IC2-15 ADG729BRUZ-GND Passive      
+IC2-16 ADG729BRUZ-A0 Passive      
 IC3-2 74LVC1G157GV-Q100H-GND Passive      
 IC4-2 74LVC1G157GV-Q100H-GND Passive      
 J1-03 TSM-103-01-L-SH-03 Passive      
@@ -19918,25 +23007,21 @@ J16-S1 EGT2 CON-SHIELD Passive
 J16-S2 EGT2 CON-SHIELD Passive      
 J17-S1 EGT1 CON-SHIELD Passive      
 J17-S2 EGT1 CON-SHIELD Passive      
-LM1-6 LM1949-GND Passive      
-LM2-6 LM1949-GND Passive      
-LM3-6 LM1949-GND Passive      
-LM4-6 LM1949-GND Passive      
 MAP1-3 MPXA4250AC6U-GND Passive      
-NT1-1 -1 Passive      
-NT2-1 -1 Passive      
-NT3-1 -1 Passive      
-NT4-1 -1 Passive      
 NT10-1 -1 Passive      
 NT11-1 -1 Passive      
 NT12-1 -1 Passive      
 NT13-1 -1 Passive      
+Q5-2 DMN6075SQ-7-S Passive      
 Q10-2 BC847B-E Passive      
 Q11-2 BSS138-S Passive      
 R3-2 10K-2 Passive      
 R4-1 10K-1 Passive      
 R17-2 10K-2 Passive      
 R37-1 100K-1 Passive      
+R44-2 47K-2 Passive      
+R45-2 47K-2 Passive      
+R46-2 47K-2 Passive      
 R53-1 10K-1 Passive      
 R54-1 10K-1 Passive      
 R55-1 10K-1 Passive      
@@ -19966,10 +23051,20 @@ R144-2 10K-2 Passive
 R145-2 10K-2 Passive      
 R146-2 10K-2 Passive      
 R147-2 10K-2 Passive      
+R160-2 47K-2 Passive      
+R173-2 91K-2 Passive      
+R174-2 10K-2 Passive      
+R175-2 10K-2 Passive      
+R184-2 18K-2 Passive      
+R190-2 10K-2 Passive      
+R191-2 10K-2 Passive      
+R195-2 100K-2 Passive      
 S1-3 Reset Main BT-NO Passive      
 S1-4 Reset Main BT-NO Passive      
 S2-3 Reset Tel BT-NO Passive      
 S2-4 Reset Tel BT-NO Passive      
+T1-2 2N7002K-S Passive      
+T2-2 2N7002K-S Passive      
 U1-10 STM32H743VIT6-VSS Power        
 U1-19 STM32H743VIT6-VSSA Power        
 U1-26 STM32H743VIT6-VSS Power        
@@ -20077,9 +23172,30 @@ U37-4 LM393D-GND Power
 U38-4 LM393D-GND Power        
 U39-4 LM393D-GND Power        
 U40-4 LM393D-GND Power        
+U41-6 VNL5050S5-E-6 Passive      
+U41-7 VNL5050S5-E-7 Passive      
+U42-6 VNL5050S5-E-6 Passive      
+U42-7 VNL5050S5-E-7 Passive      
+U43-6 VNL5050S5-E-6 Passive      
+U43-7 VNL5050S5-E-7 Passive      
+U44-6 VNL5050S5-E-6 Passive      
+U44-7 VNL5050S5-E-7 Passive      
+U45-4 LM393D-GND Power        
+U46-7 74HC132D-GND Passive      
+U47-4 LM393D-GND Power        
+U48-4 LM393BIDR-GND Power        
+U49-2 SN74LVC2G17DBVR-GND Power        
+U50-7 74HC132D-GND Passive      
+U51-4 LM393D-GND Power        
+U52-4 SN74LVC1G74DCTR-GND Power        
+U53-3 TPS3840DL45-GND Power        
+U54-3 TPS3840DL20-GND Power        
+U55-3 SN74AHC1G08DBVRE4-GND Power        
 VR1-3 LM2596S-5.0-GROUND Power        
 VR1-5 LM2596S-5.0-O\N\\/OFF Input        
 VR1-6 LM2596S-5.0-GND_TAB Power        
+VR2-2 TPS7B6950QDCYRQ1-GND_2 Power        
+VR2-4 TPS7B6950QDCYRQ1-GND_4 Power        
 X1-4 USB-B1HSB6-GND Power        
 Y2-2 16MHz-GND Power        
 Y2-4 16MHz-GND Power        
@@ -20489,6 +23605,147 @@ R124-1 10K-1 Passive
 U2-13 STM32G071RBT6-PC0 IO           
 )
 (
+BSPD_VREF_2V5
+R172-2 10K-2 Passive      
+R175-1 10K-1 Passive      
+U45-6 LM393D-2IN- Input        
+U48-3 LM393BIDR-1IN+ Input        
+U48-5 LM393BIDR-2IN+ Input        
+)
+(
+BSPD_VBAT
+C55-1 0.1µF-1 Passive      
+C57-1 0.1µF-1 Passive      
+C59-1 0.1µF-1 Passive      
+C60-1 0.1µF-1 Passive      
+C62-1 0.1µF-1 Passive      
+C63-1 0.1µF-1 Passive      
+C128-1 0.1µF-1 Passive      
+C129-1 0.1µF-1 Passive      
+C140-1 0.1µF-1 Passive      
+C141-P 10µF-P Passive      
+IC5-2 BTS4140N-VBB_1 Power        
+IC5-4 BTS4140N-VBB_2 Power        
+J5-02 TSW-102-07-G-S-02 Passive      
+R171-1 22K-1 Passive      
+U37-8 LM393D-VCC Power        
+U38-8 LM393D-VCC Power        
+U39-8 LM393D-VCC Power        
+U40-8 LM393D-VCC Power        
+U45-8 LM393D-VCC Power        
+U47-8 LM393D-VCC Power        
+U48-8 LM393BIDR-VCC Power        
+U51-8 LM393D-VCC Power        
+VR2-1 TPS7B6950QDCYRQ1-IN Input        
+)
+(
+BSPD_TRIP_OC_N
+R183-1 10K-1 Passive      
+U48-1 LM393BIDR-1OUT OpenCollector
+U48-7 LM393BIDR-2OUT OpenCollector
+U49-3 SN74LVC2G17DBVR-2A Input        
+U53-1 TPS3840DL45-RESET_N OpenCollector
+)
+(
+BSPD_RUN_LATCHED
+U52-5 SN74LVC1G74DCTR-Q Output       
+U55-2 SN74AHC1G08DBVRE4-B Input        
+)
+(
+BSPD_RUN_CMD
+R193-1 4K7-1 Passive      
+U55-4 SN74AHC1G08DBVRE4-Y Output       
+)
+(
+BSPD_POR_OK
+U49-6 SN74LVC2G17DBVR-1Y Output       
+U52-1 SN74LVC1G74DCTR-CLK Input        
+U55-1 SN74AHC1G08DBVRE4-A Input        
+)
+(
+BSPD_POR_OC_N
+R194-2 10K-2 Passive      
+U49-1 SN74LVC2G17DBVR-1A Input        
+U54-1 TPS3840DL20-RESET_N OpenCollector
+)
+(
+BSPD_POR_CAP
+C133-2 470nF-2 Passive      
+U54-5 TPS3840DL20-CT Passive      
+)
+(
+BSPD_PERMIT
+Q5-1 DMN6075SQ-7-G Passive      
+R193-2 4K7-2 Passive      
+R195-1 100K-1 Passive      
+U45-7 LM393D-2OUT OpenCollector
+)
+(
+BSPD_HS_EN_N
+IC5-1 BTS4140N-IN Input        
+Q5-3 DMN6075SQ-7-D Passive      
+)
+(
+BSPD_FAULT_QUAL_N
+U49-4 SN74LVC2G17DBVR-2Y Output       
+U52-6 SN74LVC1G74DCTR-C\L\R\\ Input        
+)
+(
+BSPD_FAULT_LATCHED
+R192-1 2.2K-1 Passive      
+U52-3 SN74LVC1G74DCTR-Q\\ Output       
+)
+(
+BSPD_COIL_HS
+IC5-3 BTS4140N-OUT Output       
+J11-E2 Main-E2 Passive      
+)
+(
+BSPD_5V
+C56-2 0.1µF-2 Passive      
+C58-2 0.1µF-2 Passive      
+C130-2 0.1µF-2 Passive      
+C131-2 0.1µF-2 Passive      
+C132-2 0.1µF-2 Passive      
+C134-2 0.1µF-2 Passive      
+C135-2 470nF-2 Passive      
+C136-2 470nF-2 Passive      
+C137-2 0.1µF-2 Passive      
+C138-1 4.7µF-1 Passive      
+C139-1 0.1µF-1 Passive      
+DA1-5 NC7SZ02M5X-POS IO           
+R134-1 10K-1 Passive      
+R135-1 10K-1 Passive      
+R136-1 10K-1 Passive      
+R137-1 10K-1 Passive      
+R138-1 10K-1 Passive      
+R140-1 10K-1 Passive      
+R148-1 10K-1 Passive      
+R149-1 10K-1 Passive      
+R169-2 10K-2 Passive      
+R170-1 10K-1 Passive      
+R172-1 10K-1 Passive      
+R176-1 249K-1 Passive      
+R178-1 22K-1 Passive      
+R181-1 10K-1 Passive      
+R183-2 10K-2 Passive      
+R185-1 10K-1 Passive      
+R194-1 10K-1 Passive      
+R196-1 1K-1 Passive      
+U46-14 74HC132D-VCC Power        
+U49-5 SN74LVC2G17DBVR-VCC Power        
+U50-14 74HC132D-VCC Power        
+U52-2 SN74LVC1G74DCTR-D Input        
+U52-7 SN74LVC1G74DCTR-P\R\E\\ Input        
+U52-8 SN74LVC1G74DCTR-VCC Power        
+U53-2 TPS3840DL45-VDD Power        
+U53-4 TPS3840DL45-MR_NC_N Input        
+U54-2 TPS3840DL20-VDD Power        
+U54-4 TPS3840DL20-MR_NC_N Input        
+U55-5 SN74AHC1G08DBVRE4-VCC Power        
+VR2-3 TPS7B6950QDCYRQ1-OUT Output       
+)
+(
 BSE_R_VREF_LOW
 R139-2 80K-2 Passive      
 R144-1 10K-1 Passive      
@@ -20501,16 +23758,32 @@ R139-1 80K-1 Passive
 U40-5 LM393D-2IN+ Input        
 )
 (
+BSE_R_VREF_HARD
+R189-2 TC33X-2-103E-W Passive      
+R189-3 TC33X-2-103E-CW Passive      
+R191-1 10K-1 Passive      
+U51-5 LM393D-2IN+ Input        
+)
+(
 BSE_R_OK
 R149-2 10K-2 Passive      
-U40-1 LM393D-1OUT Output       
-U40-7 LM393D-2OUT Output       
+U40-1 LM393D-1OUT OpenCollector
+U40-7 LM393D-2OUT OpenCollector
+U46-5 74HC132D-2B Input        
 )
 (
 BSE_R_ADC
 C50-2 0.1µF-2 Passive      
 J11-D4 Main-D4 Passive      
 R39-2 100K-2 Passive      
+U40-3 LM393D-1IN+ Input        
+U40-6 LM393D-2IN- Input        
+U51-6 LM393D-2IN- Input        
+)
+(
+BSE_FAULT
+DA1-2 NC7SZ02M5X-B IO           
+U46-6 74HC132D-2Y Output       
 )
 (
 BSE_F_VREF_LOW
@@ -20525,10 +23798,18 @@ R142-1 80K-1 Passive
 U39-5 LM393D-2IN+ Input        
 )
 (
+BSE_F_VREF_HARD
+R188-2 TC33X-2-103E-W Passive      
+R188-3 TC33X-2-103E-CW Passive      
+R190-1 10K-1 Passive      
+U51-3 LM393D-1IN+ Input        
+)
+(
 BSE_F_OK
 R148-2 10K-2 Passive      
-U39-1 LM393D-1OUT Output       
-U39-7 LM393D-2OUT Output       
+U39-1 LM393D-1OUT OpenCollector
+U39-7 LM393D-2OUT OpenCollector
+U46-4 74HC132D-2A Input        
 )
 (
 BSE_F_ADC
@@ -20537,6 +23818,38 @@ J11-E1 Main-E1 Passive
 R38-2 100K-2 Passive      
 U39-3 LM393D-1IN+ Input        
 U39-6 LM393D-2IN- Input        
+U51-2 LM393D-1IN- Input        
+)
+(
+BRAKE_TPS_REQ
+U50-11 74HC132D-4Y Output       
+)
+(
+BRAKE_TIMER_RST
+T1-1 2N7002K-G Passive      
+U50-8 74HC132D-3Y Output       
+U50-12 74HC132D-4A Input        
+U50-13 74HC132D-4B Input        
+)
+(
+BRAKE_TIMER_CAP
+C61-1 4.7µF-1 Passive      
+R176-2 249K-2 Passive      
+R177-1 100-1 Passive      
+U48-6 LM393BIDR-2IN- Input        
+)
+(
+BRAKE_HARD_N
+R185-2 10K-2 Passive      
+U50-4 74HC132D-2A Input        
+U50-5 74HC132D-2B Input        
+U51-1 LM393D-1OUT OpenCollector
+U51-7 LM393D-2OUT OpenCollector
+)
+(
+BRAKE_HARD
+U50-6 74HC132D-2Y Output       
+U50-10 74HC132D-3B Input        
 )
 (
 AUX_SWDIO
