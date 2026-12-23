@@ -1,23 +1,21 @@
-# Alocação elétrica dos conectores — 07/11/2026
+# Alocação elétrica dos conectores — 23/12/2026
 
-Distribuição da folha [ECUConnectors.SchDoc](../ECUConnectors.SchDoc), conferida pela conectividade compilada no Altium. O [PDF](../ECTU.pdf) e a [netlist](../Project%20Outputs%20for%20ECTU/ECTU.NET) arquivados são anteriores à ligação do APP2.
+A tabela segue os símbolos de [ECUConnectors.SchDoc](../ECUConnectors.SchDoc), na folha 11 do [PDF](../ECTU.pdf), e as redes da [exportação do Altium](../Project%20Outputs%20for%20ECTU/ECTU.NET). Os pinos identificam as ligações elétricas. Antes de fabricar o chicote, confira a orientação, as cavidades e os contatos dos conectores físicos.
 
-A tabela usa os identificadores dos pinos nos símbolos atuais. **Não é uma liberação do chicote ou da PCB:** a correspondência física entre símbolo, pads e cavidades do CMC48 ainda deve ser validada.
-
-| Conector | Função | Posições conectadas | Reservadas | Total |
+| Conector | Função | Posições conectadas | Sem rede | Total |
 |---|---|---:|---:|---:|
-| J11 | Sensores e comunicação | 42 | 6 | 48 |
+| J11 | Sensores, CAN e BSPD | 43 | 5 | 48 |
 | J12 | Atuação, alimentação e lambda | 34 | 1 | 35 |
 
-Os 83 pinos principais têm 76 posições ligadas e sete reservas. O APP2 usa J11-B4. O J11-E2, anteriormente ligado ao AUX6, ficou reservado. Os quatro conectores EGT são adicionais a essas 83 posições.
+Das 83 posições principais, 77 têm rede atribuída. Permanecem livres J11-L4, J11-M1 a M4 e J12-23. Os quatro conectores EGT ficam fora dessa contagem.
 
-## Organização aplicada
+## Mudanças no J11
 
-- J11 reúne entradas analógicas, NTCs e seus retornos, CKP/CMP, quatro rodas, neutro, CAN e alimentação dos sensores.
-- J12 reúne injetores, comandos de smart coils, ETC, IAC, relés, PWM, lambda, alimentação e retornos de potência.
-- Três reservas do orçamento anterior do J12 foram usadas para `IAC_VBAT`, `RELAY1_VBAT` e `RELAY2_VBAT`, já presentes na folha.
-- O pino J12-17 é a referência dos comandos de ignição. Sua função no chicote deve ser separada do retorno de corrente de potência das bobinas.
-- GND permanece eletricamente comum. A organização dos trajetos de retorno na PCB ainda deve ser feita.
+- B4 leva `APP2_ADC` ao canal AIN_5P de U7. O segundo canal do pedal ocupa a entrada do ADC antes usada por AUX6.
+- D4 recebe a pressão traseira (`BSE_R_ADC`) e E1, a dianteira (`BSE_F_ADC`). Na netlist, os dois sinais chegam ao [BSPD](../BSPD.SchDoc) e aos canais AIN_3P e AIN_4P de [U7](../ExternalInterface.SchDoc), respectivamente. A [tabela das pressões de freio](../README.md#leitura-das-pressões-de-freio) indica os pinos de proteção em U12.
+- **E2 agora é uma saída.** O BTS4140N (IC5) aciona a bobina do relé externo por `BSPD_COIL_HS`. Revise qualquer chicote anterior que usasse essa posição como entrada auxiliar.
+
+No J12, o pino 17 é a referência dos comandos de ignição. Separe essa função do retorno de potência das bobinas ao planejar o chicote. O GND é comum no esquema.
 
 ## EGT e interfaces separadas
 
@@ -30,29 +28,21 @@ Os quatro conectores EGT estão incluídos na folha, fora das 48 + 35 posições
 | EGT3 | J15 | `EGT3_TC_POS` | `EGT3_TC_NEG` |
 | EGT4 | J14 | `EGT4_TC_POS` | `EGT4_TC_NEG` |
 
-Os pinos P/N chegam aos canais correspondentes do ADG729. Os pinos S1/S2 dos quatro símbolos estão ligados a GND na netlist; essa indicação precisa ser confrontada com a função real dos terminais e elementos de fixação do componente físico. `TC_NEG` permanece separado de GND. As transições de materiais e a compensação de junta fria devem ser consideradas no layout.
+Os pinos P/N chegam aos canais correspondentes do ADG729. Os pinos S1/S2 dos quatro símbolos estão ligados a GND na netlist; essa indicação precisa ser confrontada com a função real dos terminais e elementos de fixação do componente físico. `TC_NEG` permanece separado de GND.
 
 USB, microSD, UART e programação permanecem na folha de interfaces.
 
-## Verificação
+## Conferência da exportação
 
-- A conectividade compilada confirma as 76 ligações e os sete pinos reservados da tabela.
-- Os oito sinais P/N de EGT1 a EGT4 foram conferidos entre os quatro conectores e os canais correspondentes de IC2 (ADG729).
-- Os oito pinos S1/S2 dos conectores EGT aparecem em GND.
-- O PDF arquivado contém as 12 folhas do esquemático na revisão anterior à troca de AUX6 por APP2.
-- Os hashes SHA-256 das fontes estão no [manifesto das imagens](images/sources.json).
-
-A revisão elétrica, a conferência dos footprints, o dimensionamento dos contatos e a atualização da PCB seguem como próximas etapas.
+A [tabela em CSV](ALOCACAO_CONECTORES.csv) inclui todas as posições de J11 e J12, com o campo de rede vazio para as reservas. Os pares P/N de EGT1 a EGT4 chegam a IC2. Os oito terminais S1/S2 aparecem em GND. O [manifesto](images/sources.json) identifica o PDF e a netlist usados na conferência.
 
 ## Referências físicas
 
-- J11: [desenho Molex SD-500762-001](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/500/500762/5007620483_sd.pdf). O símbolo usa `A1..M4` e a netlist indica o footprint `CONN_SD-500762-001_MOL`. A correspondência com pads e cavidades ainda precisa de revisão física.
-- J12: a netlist indica o footprint `TE_1-776163-1` e os pinos `1..35`. A conferência anterior pela API do Altium encontrou esses 35 identificadores no footprint; dimensões, contatos e correntes ainda precisam de revisão para a nova PCB.
+- J11: [desenho Molex SD-500762-001](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/500/500762/5007620483_sd.pdf). O símbolo usa `A1..M4` e a netlist indica o footprint `CONN_SD-500762-001_MOL`. Conferir a correspondência dos pinos com as cavidades.
+- J12: a netlist indica o footprint `TE_1-776163-1` e os pinos `1..35`. A conferência anterior pela API do Altium encontrou esses 35 identificadores no footprint. Confira as dimensões, os contatos e as correntes do chicote.
 - EGT: J14 a J17 usam o modelo `OMEGA_PCC-SMP-K-5` na netlist. Conferir desenho mecânico, terminais P/N, função de S1/S2 e montagem antes de fechar os footprints.
 
 ## Tabela de conexões
-
-[Planilha CSV](ALOCACAO_CONECTORES.csv)
 
 | Conector | Pino no símbolo | Rede | Função / reserva |
 |---|---|---|---|
@@ -71,9 +61,9 @@ A revisão elétrica, a conferência dos footprints, o dimensionamento dos conta
 | J11 | D1 | `AUX1_ADC` | Entrada extra 1 |
 | J11 | D2 | `AUX2_ADC` | Entrada extra 2 |
 | J11 | D3 | `AUX3_ADC` | Entrada extra 3 |
-| J11 | D4 | `AUX4_ADC` | Entrada extra 4 |
-| J11 | E1 | `AUX5_ADC` | Entrada extra 5 |
-| J11 | E2 | Sem conexão — reserva | Posição liberada pelo AUX6 |
+| J11 | D4 | `BSE_R_ADC` | Pressão de freio traseira (BSPD) |
+| J11 | E1 | `BSE_F_ADC` | Pressão de freio dianteira (BSPD) |
+| J11 | E2 | `BSPD_COIL_HS` | Comando high-side da bobina do relé do BSPD |
 | J11 | E3 | `CAN_H` | CAN H |
 | J11 | E4 | `CAN_L` | CAN L |
 | J11 | F1 | `CKP_VR_POS` | CKP VR + |

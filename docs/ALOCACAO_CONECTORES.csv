@@ -14,9 +14,9 @@ J11;C4;EOT_ADC;Temperatura do oleo
 J11;D1;AUX1_ADC;Entrada extra 1
 J11;D2;AUX2_ADC;Entrada extra 2
 J11;D3;AUX3_ADC;Entrada extra 3
-J11;D4;AUX4_ADC;Entrada extra 4
-J11;E1;AUX5_ADC;Entrada extra 5
-J11;E2;;RESERVA - posicao liberada pelo AUX6
+J11;D4;BSE_R_ADC;Pressão de freio traseira (BSPD)
+J11;E1;BSE_F_ADC;Pressão de freio dianteira (BSPD)
+J11;E2;BSPD_COIL_HS;Comando high-side da bobina do relé do BSPD
 J11;E3;CAN_H;CAN H
 J11;E4;CAN_L;CAN L
 J11;F1;CKP_VR_POS;CKP VR +

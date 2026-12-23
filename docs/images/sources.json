@@ -1,9 +1,9 @@
 {
-  "revision_date": "2026-10-31",
+  "revision_date": "2026-12-23",
   "source": "ECTU.pdf",
-  "source_sha256": "31c6acfbd382184b2de208e66a93040d6117ea5c45588ec51d7a7c195da25dcd",
+  "source_sha256": "4c58cce755af05ec4da3fc44a616432c0acccd603472cc0f4f3264293746f634",
   "netlist": "Project Outputs for ECTU/ECTU.NET",
-  "netlist_sha256": "b673b9470dccc5a0aa9707f82317ea5b594cee979db481e7363bab1989f186a2",
+  "netlist_sha256": "77743138322d5c873814aa30ccb27150211c138ef8f0907d62cb8dd3b2dfe9b7",
   "schematics": {
     "schematic-mcus.png": {
       "page": 1,
@@ -15,7 +15,7 @@
     },
     "schematic-analog.png": {
       "page": 3,
-      "caption": "Aquisição analógica e saídas PWM"
+      "caption": "Aquisição analógica, pressão de freio em U7 e saídas PWM"
     },
     "schematic-injection-ignition.png": {
       "page": 4,
@@ -52,6 +52,10 @@
     "schematic-temperatures.png": {
       "page": 12,
       "caption": "Temperaturas NTC e termopares multiplexados"
+    },
+    "schematic-bspd.png": {
+      "page": 13,
+      "caption": "BSPD e comando do relé de desligamento"
     }
   },
   "details": {
@@ -59,11 +63,11 @@
       "page": 11,
       "clip_points": [
         545,
-        105,
+        100,
         700,
         410
       ],
-      "caption": "J11: sensores e comunicação"
+      "caption": "J11: sensores, CAN e comando do BSPD"
     },
     "schematic-j12-detail.png": {
       "page": 11,

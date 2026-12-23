@@ -20,7 +20,7 @@ NETLIST = ROOT / "Project Outputs for ECTU" / "ECTU.NET"
 PAGES = {
     "schematic-mcus.png": (1, "Microcontroladores, clocks e resets"),
     "schematic-communications.png": (2, "CAN, USB, microSD e interfaces de serviço"),
-    "schematic-analog.png": (3, "Aquisição analógica e saídas PWM"),
+    "schematic-analog.png": (3, "Aquisição analógica, pressão de freio em U7 e saídas PWM"),
     "schematic-injection-ignition.png": (4, "Injeção e comandos de ignição"),
     "schematic-crank-cam.png": (5, "Rotação, fase e velocidade das rodas"),
     "schematic-low-side.png": (6, "Drivers de IAC e relés"),
@@ -30,9 +30,10 @@ PAGES = {
     "schematic-etc.png": (10, "Ponte H da borboleta eletrônica"),
     "schematic-connectors.png": (11, "J11, J12 e quatro conectores EGT tipo K"),
     "schematic-temperatures.png": (12, "Temperaturas NTC e termopares multiplexados"),
+    "schematic-bspd.png": (13, "BSPD e comando do relé de desligamento"),
 }
 DETAILS = {
-    "schematic-j11-detail.png": (11, (545, 105, 700, 410), "J11: sensores e comunicação"),
+    "schematic-j11-detail.png": (11, (545, 100, 700, 410), "J11: sensores, CAN e comando do BSPD"),
     "schematic-j12-detail.png": (11, (285, 105, 415, 410), "J12: atuação, alimentação e lambda"),
     "schematic-egt-connectors-detail.png": (11, (195, 450, 415, 535), "J17 a J14: EGT1 a EGT4"),
 }
@@ -94,16 +95,16 @@ class Diagram:
 
 
 def architecture():
-    d = Diagram(1600, 1160, "ROUTE ECU / ECTU", "Arquitetura do esquemático consolidado em 31/10/2026")
+    d = Diagram(1600, 1160, "ROUTE ECU / ECTU", "Arquitetura do hardware · esquemático de 23/12/2026")
     d.box(580, 200, 420, 245, "STM32H743VIT6 · H7", ["Sincronismo e controle do motor", "Injeção, ignição e atuadores", "SPI1: ADCs / SPI2: CJ125", "USB, microSD e SWD próprio"], "#08766e", "#edf8f5")
-    d.box(580, 710, 420, 245, "STM32G071RBT6 · G0", ["Captura das quatro rodas", "Temperaturas, EGT e CAN", "I²C2: FRAM + ADG729", "UART e SWD/reset próprios"], "#245fa1", "#edf3fb")
-    d.box(55, 200, 420, 245, "Aquisição principal", ["CKP / CMP: VR ou Hall", "2 × ADS8688 via SPI", "TPS, APP1, pressões e AUX", "MAP / MAF e sinais do CJ125"], "#08766e")
-    d.box(55, 495, 420, 190, "Estágios de saída", ["4 injetores / 4 comandos de ignição", "ETC, IAC e dois relés", "4 saídas PWM"], "#9c6526")
+    d.box(580, 710, 420, 245, "STM32G071RBT6 · G0", ["Captura das quatro rodas", "Temperaturas, EGT, CAN e PWM", "I²C2: FRAM + ADG729", "UART e SWD/reset próprios"], "#245fa1", "#edf3fb")
+    d.box(55, 200, 420, 245, "Aquisição principal", ["CKP / CMP: VR ou Hall", "2 × ADS8688 via SPI", "TPS1/2, APP1/2, pressões e AUX1–3", "MAP / MAF e sinais do CJ125", "Freios em U7 · traseiro 3, dianteiro 4"], "#08766e")
+    d.box(55, 495, 420, 190, "Estágios de saída", ["4 injetores High-Z · VNL5050S5-E", "4 comandos de ignição · TC4424", "ETC, IAC e dois relés"], "#9c6526")
     d.box(55, 735, 420, 220, "Aquisição auxiliar", ["4 entradas de velocidade de roda", "ADS1115: quatro NTCs", "MAX31856 + ADG729:", "quatro termopares, leitura sequencial"], "#245fa1")
-    d.box(1110, 210, 435, 175, "PC · Route ECU Workbench", ["USB Full Speed no H7", "Telemetria e tuning:", "integração de firmware em definição"], "#7054a1")
+    d.box(1110, 210, 435, 175, "PC · Route ECU Workbench", ["USB Full Speed no H7", "Telemetria e tuning:", "integração prevista com o firmware"], "#7054a1")
     d.box(1110, 485, 435, 140, "microSD", ["SDMMC de quatro bits no H7", "Armazenamento previsto para logs"], "#536b83")
     d.box(1110, 730, 435, 145, "Interface CAN FD", ["MCP2518FD: controlador SPI", "MCP2562FD: transceiver CAN"], "#245fa1")
-    d.box(1110, 920, 435, 100, "FRAM · MB85RC1MT", ["I²C2 do G0 no netlist atual"], "#536b83")
+    d.box(1110, 920, 435, 100, "FRAM · MB85RC1MT", ["I²C2 do G0"], "#536b83")
     d.arrow([(475, 315), (580, 315)])
     d.label(528, 295, "Entradas")
     d.arrow([(580, 405), (525, 405), (525, 565), (475, 565)])
@@ -121,12 +122,13 @@ def architecture():
     d.label(1055, 782, "SPI1")
     d.arrow([(1000, 905), (1055, 905), (1055, 970), (1110, 970)], both=True)
     d.label(1055, 999, "I²C2")
-    d.footer("Esquemático desta etapa concluído. A PCB da nova versão ainda está pendente.", "Diagrama de conexões e funções previstas; implementação e desempenho dependem de firmware e validação.")
+    d.footer("BSPD em hardware  ·  TPS1/2 e freios dianteiro e traseiro  →  comparadores e temporização  →  comando do relé em J11-E2.",
+             "A integração do firmware e o comportamento dos circuitos dependem de ensaios.")
     d.save("architecture")
 
 
 def communication():
-    d = Diagram(1600, 870, "Comunicação entre os MCUs e o PC", "Proposta de firmware: transferências assíncronas e trabalho de comunicação limitado")
+    d = Diagram(1600, 870, "Comunicação entre os MCUs e o PC", "Proposta de firmware com transferências assíncronas e filas limitadas")
     d.box(55, 190, 310, 170, "G0 · aquisição", ["Prepara blocos de dados", "Sequência, timestamp e CRC", "Avisa quando está pronto"], "#245fa1")
     d.box(445, 190, 310, 170, "SPI dedicado", ["H7 agenda a transferência", "DMA para TX e RX", "Recepção em buffers"], "#245fa1")
     d.box(835, 190, 310, 170, "H7 · telemetria", ["Valida e atualiza o estado", "Fila USB limitada", "Atendimento sem bloqueio"], "#08766e")
@@ -134,7 +136,7 @@ def communication():
     for a, b in [(365,445),(755,835),(1145,1225)]:
         d.arrow([(a,275),(b,275)])
     d.label(1185, 253, "USB")
-    d.box(445, 415, 700, 105, "H7 · controle do motor", ["Prioridade sobre a comunicação; usa uma cópia consistente dos dados."], "#9c6526", "#fff8eb")
+    d.box(445, 415, 700, 105, "H7 · controle do motor", ["O controle tem prioridade e usa uma cópia consistente dos dados."], "#9c6526", "#fff8eb")
     d.arrow([(600,360),(600,415)])
     d.box(55, 590, 310, 145, "G0 · configuração", ["Recebe o que lhe pertence", "Responde em outro quadro"], "#245fa1")
     d.box(445, 590, 310, 145, "Validar e aplicar", ["Limites e confirmação", "Atualização em ponto definido"], "#9c6526")
@@ -144,19 +146,19 @@ def communication():
         d.arrow([(a,660),(b,660)])
     d.label(405, 638, "SPI")
     d.arrow([(600,590),(600,520)])
-    d.footer("O painel pode substituir amostras antigas; comandos precisam de confirmação e tratamento de fila cheia.", "DMA, protocolo, taxas de atualização e jitter ainda precisam ser implementados e medidos.")
+    d.footer("O painel pode substituir amostras antigas. Comandos precisam de confirmação e tratamento de fila cheia.", "Validar o protocolo e o uso de DMA. Medir a taxa de atualização e a variação da latência.")
     d.save("communication-flow")
 
 
 def connectors():
     d = Diagram(1600, 950, "Conectores e organização do chicote", "Separação por função elétrica na folha ECUConnectors.SchDoc")
     d.box(55, 180, 700, 325, "J11 · Molex CMC48", [
-        "Sensores e comunicação · 42 ligados + 6 reservas",
-        "MAP / MAF, TPS1/2, APP1, pressões e AUX1–6",
+        "Sensores, CAN e BSPD · 43 ligados + 5 reservas",
+        "MAP / MAF, TPS1/2, APP1/2, pressões e AUX1–3",
         "IAT / CHT / ECT / EOT e retornos dedicados",
-        "CKP / CMP: VR e Hall; quatro rodas e neutro",
+        "CKP / CMP com seleção VR ou Hall, quatro rodas e neutro",
         "CAN H/L, 5 V dos sensores e referências GND",
-        "APP2 e futuras funções: posições reservadas",
+        "BSE traseiro em D4, dianteiro em E1 e saída do BSPD em E2",
     ], "#08766e", "#edf8f5")
     d.box(835, 180, 710, 325, "J12 · TE AMPSEAL 35", [
         "Atuação, alimentação e lambda · 34 ligados + 1 reserva",
@@ -178,13 +180,15 @@ def connectors():
         "G0 com programação e reset próprios",
         "Relés externos: VBAT e LS acionam a bobina",
     ], "#7054a1")
-    d.footer("Alocação elétrica documentada; revisar cavidades, footprints, contatos e trajetos de retorno na PCB.", "A separação dos ramais não cria isolamento elétrico: GND permanece comum no esquema.")
+    d.footer("Conferir a orientação dos conectores, as cavidades e os contatos antes de montar o chicote.", "Os ramais compartilham o GND. A saída em J11-E2 comanda a bobina do relé externo do BSPD.")
     d.save("connector-partition")
 
 
 def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     with fitz.open(SOURCE) as document:
+        if sorted(i for i, _ in PAGES.values()) != list(range(1, len(document) + 1)):
+            raise ValueError("Revise a correspondência entre PAGES e as folhas de ECTU.pdf.")
         for name, (number, _) in PAGES.items():
             document[number - 1].get_pixmap(matrix=fitz.Matrix(4, 4), alpha=False).save(OUTPUT / name)
         for name, (number, rect, _) in DETAILS.items():
@@ -193,7 +197,7 @@ def main():
     communication()
     connectors()
     manifest = {
-        "revision_date": "2026-10-31",
+        "revision_date": "2026-12-23",
         "source": "ECTU.pdf",
         "source_sha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
         "netlist": "Project Outputs for ECTU/ECTU.NET",

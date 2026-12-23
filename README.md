@@ -1,144 +1,144 @@
 # Route ECU — Hardware
 
-Projeto de uma unidade de controle eletrônico para motores de combustão interna, com quatro canais de injeção, quatro comandos de ignição e aquisição de sensores distribuída entre dois microcontroladores STM32.
+A Route ECU é uma unidade de controle para motores de combustão interna. O **STM32H743VIT6** (H7) controla o sincronismo, os quatro injetores de alta impedância, a ignição e a borboleta eletrônica. O **STM32G071RBT6** (G0) cuida das rodas, das temperaturas, das saídas PWM e da comunicação CAN FD. O circuito de plausibilidade de frenagem (BSPD) usa lógica dedicada em hardware.
 
-**Status: esquemático desta versão concluído e exportado em 31/10/2026. A distribuição elétrica de J11/J12 e os quatro conectores EGT estão no projeto. A PCB da nova versão é a próxima etapa.**
+[Esquemático em PDF](ECTU.pdf) · [Projeto Altium](ECTU.PrjPcb) · [Pinagem do chicote](docs/ALOCACAO_CONECTORES.md) · [Licença de uso pessoal e acadêmico](LICENSE)
 
-Esta documentação acompanha as 12 folhas do [PDF do projeto](ECTU.pdf) e a [netlist exportada](Project%20Outputs%20for%20ECTU/ECTU.NET). A conclusão do esquemático encerra esta etapa de desenho; a revisão elétrica/ERC, a conferência dos footprints e a validação em bancada seguem no desenvolvimento do hardware.
+**Em desenvolvimento.** A exportação de 23/12/2026 reúne 13 folhas. A revisão elétrica e os testes de bancada ainda estão pendentes. A [licença](LICENSE) permite uso pessoal e acadêmico sem fins comerciais e proíbe a venda do hardware, dos kits e dos arquivos do projeto.
 
-![Arquitetura do hardware da Route ECU](docs/images/architecture.png)
+> [!WARNING]
+> **O pino J11-E2 agora é uma saída para a bobina do relé do BSPD.** Nas versões anteriores, essa posição foi usada por AUX6 e depois ficou reservada. Antes de reutilizar um chicote, confira também J11-D4 e J11-E1, agora destinados aos sensores de pressão de freio.
 
-## Repositórios do projeto
+## O que mudou nesta revisão
 
-| Repositório | Conteúdo |
+| Área | Alteração em relação à exportação de outubro |
 |---|---|
-| [Route ECU Hardware](https://github.com/MatheusMarkies/Route-ECU-Hardware) | Esquemáticos, projeto Altium e documentação do hardware. |
-| [Route ECU Firmware](https://github.com/MatheusMarkies/Route-ECU-Firmware) | Firmware embarcado da ECU. |
-| [Route ECU Workbench](https://github.com/MatheusMarkies/Route-ECU-Workbench) | Software de telemetria, configuração e tuning. |
+| Injeção | Quatro drivers VNL5050S5-E substituem os estágios de pico e sustentação com LM1949 e TIP142. Cada canal tem retorno de diagnóstico para o H7. |
+| Rotação e fase | Dois multiplexadores substituem os jumpers de seleção VR/Hall. O H7 pode selecionar CKP e CMP de forma independente. |
+| Pedal | APP2 entra por J11-B4 e ocupa o canal de U7 antes usado por AUX6. APP1 continua em U6. |
+| Aquisição de freio · 23/12 | A folha 3 agora liga as pressões traseira e dianteira aos canais 3 e 4 de U7. Os mesmos sinais continuam ligados ao BSPD. U12 faz a proteção dessas entradas. |
+| Freios e borboleta | A nova folha 13 reúne o BSPD. A folha 9 inclui sua alimentação e a folha 11 traz as duas entradas de freio e a saída para o relé. |
+| Distribuição entre MCUs | Os quatro comandos PWM, a seleção de nível e a leitura de pós-chave passaram para o G0. O H7 recebeu os diagnósticos dos injetores e mudou o comando do relé 2 para PB5. |
+| Interfaces | A revisão acrescenta resistores de polarização no microSD, nas seleções dos ADCs, do CAN e do conversor EGT e no barramento de temperatura. A interrupção `CAN_CTRL_INT1_N` está em PD2 do G0. |
 
-Os três repositórios fazem parte do mesmo projeto. A compatibilidade entre uma revisão de hardware, uma versão do firmware e uma versão do Workbench deve ser verificada durante a integração.
+![Arquitetura da Route ECU com os dois STM32, aquisição, atuadores e interfaces](docs/images/architecture.png)
 
-## Hardware desta versão
+## Injeção, ignição e sincronismo
 
-| Bloco | Organização no esquema |
+A folha [SparkAndFuel](SparkAndFuel.SchDoc) usa quatro saídas *low-side* para injetores **High-Z**. O H7 envia o comando e recebe o estado de cada driver por linhas separadas. Cada linha de diagnóstico indica o estado do driver, sem fornecer uma medição da corrente do injetor.
+
+| Canal | Comando no H7 | Driver | Saída no chicote | Diagnóstico no H7 |
+|---|---|---|---|---|
+| 1 | PA0 | U41 | J12-24 · `INJ1_LS` | PD10 |
+| 2 | PA1 | U42 | J12-25 · `INJ2_LS` | PD11 |
+| 3 | PA2 | U43 | J12-26 · `INJ3_LS` | PD12 |
+| 4 | PA3 | U44 | J12-27 · `INJ4_LS` | PD13 |
+
+U13 e U14 (TC4424) comandam quatro bobinas com ignitor integrado pelos pinos J12-13 a J12-16. O J12-17 é a referência desses comandos. O projeto prevê um caminho separado no chicote para a corrente de potência das bobinas.
+
+Na folha [CrankAndCam](CrankAndCam.SchDoc), o MAX9924 condiciona o sinal VR de cada sensor. Os multiplexadores 74LVC1G157 selecionam o sinal condicionado ou o caminho Hall. R122 e R123 mantêm a seleção em nível baixo por padrão, correspondente a Hall no esquema.
+
+| Sinal | Seletor | Seleção no H7 | Captura no H7 |
+|---|---|---|---|
+| Rotação do virabrequim (CKP) | IC4 | PB1 · `CKP_SRC_SEL` | PB10 · `CKP_MCU` |
+| Fase do comando (CMP) | IC3 | PB2 · `CMP_SRC_SEL` | PB11 · `CMP_MCU` |
+
+## BSPD e circuito de desligamento
+
+O *Brake System Plausibility Device* (BSPD) acompanha os sinais de pressão de freio e de posição da borboleta. A [folha 13](BSPD.SchDoc) implementa a detecção e o comando do relé por comparadores, temporizadores e lógica discreta. O caminho de decisão independe da execução do firmware dos STM32.
+
+| Etapa | Implementação no esquema |
 |---|---|
-| Processamento principal | STM32H743VIT6, responsável pelo sincronismo do motor, controle e interface USB. |
-| Processamento auxiliar | STM32G071RBT6, com aquisição das rodas, temperaturas, EGT e interface CAN. |
-| Comunicação entre MCUs | SPI dedicado, com H7 como mestre, G0 como escravo, chip select e linha de aviso. |
-| Injeção | Quatro canais low-side com LM1949 e TIP142, em arquitetura peak-and-hold. |
-| Ignição | Quatro saídas de comando por TC4424 para bobinas com ignitor integrado, conforme a folha de conectores. |
-| Rotação e fase | Entradas CKP/CMP para sensores VR ou Hall; condicionamento VR por MAX9924. |
-| Aquisição analógica | Dois ADS8688 de oito canais, ligados ao H7 por SPI. |
-| Temperaturas NTC | Quatro entradas: IAT, CHT, ECT e EOT, lidas por um ADS1115. |
-| Temperaturas EGT | Quatro conectores dedicados tipo K, com pares selecionados por ADG729 e lidos sequencialmente por um MAX31856. |
-| Lambda wideband | Circuito baseado no CJ125, com interface SPI, sinais analógicos UA/UR e comando do aquecedor. |
-| Borboleta eletrônica | Ponte H com DRV8873H, com comandos e sinal de falha para o H7. |
-| Atuadores auxiliares | IAC, dois comandos de relés low-side e quatro saídas PWM. |
-| CAN FD | Controlador MCP2518FD no SPI do G0 e transceiver MCP2562FD. |
-| Comunicação com o PC | USB Full Speed no H7, destinado à telemetria e ao tuning pelo Workbench. |
-| Armazenamento | FRAM MB85RC1MT por I²C e microSD por SDMMC de quatro bits. |
-| Alimentação | Entrada nominal de projeto de 12 V, reguladores de 5 V e 3,3 V e alimentação filtrada de sensores. |
-| Programação e recuperação | Interfaces de programação e redes de reset separadas para H7 e G0; comando do reset do G0 pelo H7. |
+| Entradas | TPS1 e TPS2 chegam por J11-B1 e B2. A pressão traseira entra por D4 (`BSE_R_ADC`) e a dianteira por E1 (`BSE_F_ADC`). |
+| Supervisão | U37 a U40 verificam a faixa dos quatro sinais. U45 monitora a alimentação dos sensores e a tensão do ramo do BSPD. |
+| Frenagem e abertura | U47 compara os sinais TPS com as referências de abertura. U51 compara as pressões com os limites ajustáveis por R188 e R189. |
+| Temporização e memória | Há temporizações separadas para falha de sensor e para frenagem forte com a borboleta aberta. U48 compara as rampas de tensão e U52 retém o estado da lógica. |
+| Alimentação e saída | J5 expõe `VBAT_ECU` e `BSPD_VBAT` em pinos distintos. VR2 gera `BSPD_5V`. IC5 (BTS4140N) comanda a bobina do relé externo por `BSPD_COIL_HS` em J11-E2. |
 
-Esses itens descrevem os blocos do esquemático. Faixa de alimentação, consumo, precisão, correntes e comportamento térmico serão verificados com a PCB e os ensaios desta revisão.
+### Leitura das pressões de freio
 
-## Escolhas de projeto e justificativas
+Cada sensor envia o mesmo sinal aos comparadores do BSPD e ao ADS8688 (U7). Os comparadores avaliam a frenagem em hardware, enquanto o H7 pode ler a tensão dos sensores por SPI. Na [folha 3 do esquemático](ExternalInterface.SchDoc), o SP721 (U12) protege as duas entradas.
 
-### Dois MCUs com responsabilidades definidas
+| Freio | Entrada no chicote | Rede | Proteção em U12 | Comparadores do BSPD | Entrada de U7 |
+|---|---|---|---|---|---|
+| Traseiro | J11-D4 | `BSE_R_ADC` | Pino 6 | U40 e U51 | AIN_3P · pino 23 |
+| Dianteiro | J11-E1 | `BSE_F_ADC` | Pino 5 | U39 e U51 | AIN_4P · pino 25 |
 
-O H7 concentra as tarefas que dependem do sincronismo do motor: captura de CKP/CMP, agendamento de injeção e ignição e controle dos atuadores. O G0 concentra aquisição e interfaces auxiliares, incluindo quatro rodas, temperaturas, EGT e CAN. Essa divisão distribui periféricos e rotinas de atendimento, preservando a prioridade do controle principal.
+Para exibir as pressões no Workbench, o firmware precisa ler os canais 3 e 4 e aplicar a curva de cada sensor. A conversão de tensão em pressão ainda precisa de validação em bancada.
 
-A divisão exige que cada dado recebido tenha validade e tempo de atualização conhecidos. O H7 precisa identificar dados vencidos ou perda de comunicação com o G0 e executar o tratamento previsto para cada função.
+[![Folha 13 — supervisão dos sensores, temporização e comando do relé do BSPD](docs/images/schematic-bspd.png)](docs/images/schematic-bspd.png)
 
-### SPI dedicado entre H7 e G0
+Ainda é preciso verificar os limiares, tempos de atuação, retenção de falha, comportamento na energização e integração com o circuito externo de desligamento. A presença do BSPD no esquemático não comprova conformidade com o regulamento da competição.
 
-O enlace usa um periférico próprio em cada MCU, separado do SPI dos ADCs e do SPI auxiliar de CAN/EGT. O H7, como mestre, controla o início e o tamanho das transferências. A linha `MCU_COM_SYNC_IRQ` permite que o G0 avise quando há dados preparados.
+## Aquisição e controle
 
-O uso de DMA, buffers alternados e transferências em blocos é a estratégia proposta para reduzir o trabalho de movimentação de dados pela CPU. A alocação dos canais de DMA, o protocolo e os limites de tempo ainda precisam ser definidos e testados no firmware.
+Os dois ADS8688 compartilham o barramento SPI do H7 e têm seleções independentes. A tabela segue a ordem de AIN_0P a AIN_7P na [folha de aquisição analógica](ExternalInterface.SchDoc).
 
-### USB no H7 e uma conexão para o Workbench
-
-O USB do H7 será a interface do programa com a ECU. Dados produzidos pelo G0 chegam ao H7 pelo SPI e são encaminhados ao Workbench junto aos dados do controle principal. Comandos destinados ao G0 percorrem o caminho inverso.
-
-O atendimento ao PC deve usar filas limitadas e operações sem espera bloqueante. Uma pausa do programa ou a desconexão do cabo não deve fazer o controle do motor esperar pela comunicação. Telemetria de painel pode priorizar o estado mais recente; comandos de tuning precisam de identificação, validação e confirmação.
-
-![Proposta de fluxo de telemetria e tuning](docs/images/communication-flow.png)
-
-*Fluxo proposto para o firmware. DMA, prioridades, taxas de atualização e latências ainda não foram validados nesta documentação.*
-
-### ADCs externos para funções diferentes
-
-Os dois ADS8688 concentram 16 canais de aquisição analógica, incluindo sensores externos, monitoramento de alimentação e sinais do CJ125. O ADS1115 atende às quatro temperaturas NTC. Essa organização distribui os canais sem exigir um pino ADC interno do MCU para cada sensor e permite tratar separadamente as taxas de aquisição das diferentes grandezas.
-
-O condicionamento continua sendo parte do hardware: divisores, filtros, proteção e resistores de polarização dependem do sensor. A configuração de faixa do ADC não substitui esses circuitos. O APP2 usa o `AIN_5P` do U7, antes ocupado pelo AUX6, e segue o condicionamento do APP1.
-
-### CAN FD no auxiliar mantendo o G071
-
-O STM32G071RBT6 escolhido para o auxiliar não possui controlador CAN integrado. O MCP2518FD fornece essa função por SPI, enquanto o MCP2562FD faz a interface elétrica com o barramento. Assim, o CAN fica sob responsabilidade do G0 mantendo o MCU previsto no projeto.
-
-O controlador CAN e o MAX31856 compartilham o SPI auxiliar com chip selects independentes. O firmware deve arbitrar as transações e respeitar os modos e limites de cada componente.
-
-### Quatro termopares com um conversor
-
-O ADG729 seleciona o par de termopar que será lido pelo MAX31856. Isso permite atender quatro posições de EGT com um único conversor, aceitando uma leitura sequencial. O tempo de acomodação após a troca de canal, a conversão e a atualização de cada temperatura precisam entrar no dimensionamento do firmware.
-
-Os negativos dos termopares permanecem como `TC_NEG`; eles não devem ser tratados como retornos de GND na distribuição dos conectores.
-
-As entradas usam quatro conectores dedicados com o modelo `OMEGA_PCC-SMP-K-5` vinculado no projeto. Na PCB, as transições das ligas do termopar para cobre e a medição de junta fria precisam compartilhar uma região de temperatura uniforme, afastada dos estágios de potência. A seleção por multiplexador também exige verificar a acomodação e a atualização de cada canal.
-
-### Estágios específicos para os atuadores
-
-Os injetores utilizam controle de corrente por LM1949 com estágio de potência TIP142. As saídas de ignição desta revisão são comandos para smart coils, e o motor da borboleta usa uma ponte H dedicada. Cada tipo de carga tem seu próprio estágio de acionamento, em vez de ser tratado como uma saída genérica do MCU.
-
-Correntes de pico e sustentação, dissipação, clamps e comportamento em falha ainda precisam ser verificados com as cargas e a PCB definitivas.
-
-### Reset independente e monitoramento dos 5 V
-
-As redes `MCU_RESET_N` e `AUX_RESET_N` foram separadas. O G0 possui botão próprio e um estágio NPN comandado pelo H7, permitindo solicitar um reset do auxiliar sem acionar o reset externo do MCU principal. Durante a recuperação, os dados do G0 devem ser considerados inválidos até a comunicação ser restabelecida.
-
-A alimentação `V5V0_SENS` possui um divisor para `VSENS_MCU_ADC` no ADC interno do H7. Essa medição ajuda a acompanhar a alimentação dos sensores sem depender apenas dos ADCs externos, que também recebem alimentação dessa rede.
-
-## Conectores e organização do chicote
-
-**A folha `ECUConnectors.SchDoc` distribui sensores e comunicação no J11, e atuação, alimentação e lambda no J12. A tabela usa os pinos dos símbolos atuais; ainda não é uma liberação da pinagem física do chicote.**
-
-| Designador | Conector / função | Distribuição elétrica |
+| Canal | ADC1 · U7 | ADC2 · U6 |
 |---|---|---|
-| J11 | CMC48, identificado como `Main` no símbolo. | 42 posições conectadas e 6 reservadas. |
-| J12 | Conector TE `1-776163-1`, com 35 posições. | 34 posições conectadas e 1 reservada. |
-| J17, J16, J15 e J14 | Quatro conectores EGT, modelo vinculado `OMEGA_PCC-SMP-K-5`. | EGT1, EGT2, EGT3 e EGT4, respectivamente. |
+| 0 | AUX1 | Tensão da bateria |
+| 1 | AUX2 | MAP externo |
+| 2 | AUX3 | MAF externo |
+| 3 | Pressão de freio traseira · `BSE_R_ADC` | Pressão de combustível |
+| 4 | Pressão de freio dianteira · `BSE_F_ADC` | Pressão de óleo |
+| 5 | APP2 | TPS1 |
+| 6 | CJ125 · UA | TPS2 |
+| 7 | CJ125 · UR | APP1 |
 
-O J11 concentra sensores, suas alimentações e referências, além do CAN. O J12 concentra os comandos dos atuadores, as alimentações e os sinais da lambda. Essa separação organiza os ramais e orienta o posicionamento dos circuitos e dos retornos na PCB. GND permanece eletricamente comum no esquema.
+O H7 também lê o MAP interno em PC1 e a alimentação dos sensores em PC0, por meio de `VSENS_MCU_ADC`. O monitoramento de tensão complementa as leituras dos ADCs externos, que usam a própria rede `V5V0_SENS`.
 
-![Distribuição dos conectores e funções](docs/images/connector-partition.png)
+| Subsistema | Circuito e interface |
+|---|---|
+| Temperaturas | O ADS1115 lê IAT, CHT, ECT e EOT. O PCA9306 interliga o barramento de temperatura ao G0. |
+| Gases de escape | O ADG729 seleciona um dos quatro termopares tipo K para leitura sequencial pelo MAX31856. |
+| Rodas | O G0 recebe os sinais dianteiros esquerdo e direito em PA0 e PA1 e os traseiros em PA2 e PA3. |
+| Lambda de banda larga | O H7 comunica-se com o CJ125 por SPI, lê UA e UR em U7 e controla o aquecedor por PWM. |
+| Borboleta eletrônica | A ponte H DRV8873H aciona o motor. O H7 fornece os comandos e recebe `ETC_FAULT_N`. |
+| Marcha lenta e relés | U25 (VNL5050S5-E) aciona a IAC e fornece diagnóstico ao H7. Os relés 1 e 2 recebem comandos de PD7 e PB5 do H7. |
+| Saídas PWM | Na ordem PWM1 a PWM4, o G0 usa PB4, PB5, PB0 e PB1 para comando e PB2, PB3, PB6 e PB7 para seleção de nível. |
+| Alimentação | Entrada nominal de 12 V, reguladores de 5 V e 3,3 V, alimentação filtrada dos sensores e ramo dedicado ao BSPD. |
 
-Consulte a [alocação completa dos 83 pinos e dos conectores EGT](docs/ALOCACAO_CONECTORES.md), conferida no esquemático compilado em 07/11/2026. O PDF, a netlist arquivada e as imagens desta seção são anteriores à ligação do APP2. Os quatro pares EGT ficam fora das 48 + 35 posições dos conectores principais. A revisão física deve confirmar o mapeamento do CMC48, os footprints, os contatos de alimentação/retorno e a organização dos ramais.
+## Comunicação, armazenamento e programação
 
-| J11: sensores e comunicação | J12: atuação, alimentação e lambda |
+O enlace dedicado entre os controladores usa SPI4 no H7 e SPI2 no G0. O H7 inicia as transferências e controla `MCU_COM_NSS`. O G0 pode sinalizar dados disponíveis por `MCU_COM_SYNC_IRQ`. O firmware precisa identificar dados vencidos ou inválidos, sobretudo após uma falha de comunicação ou um reset.
+
+- **CAN FD e EGT.** O MCP2518FD e o MAX31856 compartilham o SPI auxiliar do G0 com seleções independentes. O MCP2562FD faz a interface elétrica com o CAN.
+- **Armazenamento.** A FRAM MB85RC1MT e o ADG729 compartilham o I²C2 do G0. O microSD usa o SDMMC de quatro bits do H7.
+- **Programação.** Cada STM32 tem interface SWD e reset próprios. O H7 pode solicitar o reset do G0 por `AUX_RESET_CMD`. O G0 recebe o sinal de pós-chave `IGN_SW_N` em PC3.
+- **Workbench.** O USB Full Speed do H7 é a interface prevista para telemetria, configuração e ajustes. A proposta usa DMA, filas limitadas e confirmação dos comandos para manter a prioridade das tarefas de controle do motor.
+
+<details>
+<summary>Ver proposta de comunicação entre os dois STM32 e o Workbench</summary>
+
+![Fluxo previsto de aquisição, telemetria e configuração](docs/images/communication-flow.png)
+
+O protocolo, as taxas de atualização e as latências precisam ser verificados durante a integração do firmware.
+
+</details>
+
+## Conectores e chicote
+
+A [tabela de alocação](docs/ALOCACAO_CONECTORES.md) e o [CSV](docs/ALOCACAO_CONECTORES.csv) identificam as **83 posições principais**, das quais 77 estão ligadas e seis permanecem sem rede. A numeração segue os símbolos do Altium. Antes de montar o chicote, confira a orientação dos conectores e a correspondência entre pinos e cavidades.
+
+| Conector | Função | Ligadas | Sem rede |
+|---|---|---:|---|
+| J11 · Molex CMC48 | Sensores, CAN, alimentação dos sensores e saída do BSPD | 43 | L4, M1, M2, M3 e M4 |
+| J12 · TE 1-776163-1 | Alimentação, atuadores, pós-chave e lambda | 34 | 23 |
+
+![Distribuição do chicote entre J11, J12, termopares e interfaces de serviço](docs/images/connector-partition.png)
+
+| J11 · Sensores, CAN e BSPD | J12 · Atuação, alimentação e lambda |
 |---|---|
 | [![Detalhe de J11](docs/images/schematic-j11-detail.png)](docs/images/schematic-j11-detail.png) | [![Detalhe de J12](docs/images/schematic-j12-detail.png)](docs/images/schematic-j12-detail.png) |
 
-### Quatro entradas EGT dedicadas
-
-| Canal | Conector | Positivo | Negativo |
-|---|---|---|---|
-| EGT1 | J17 | `EGT1_TC_POS` → P | `EGT1_TC_NEG` → N |
-| EGT2 | J16 | `EGT2_TC_POS` → P | `EGT2_TC_NEG` → N |
-| EGT3 | J15 | `EGT3_TC_POS` → P | `EGT3_TC_NEG` → N |
-| EGT4 | J14 | `EGT4_TC_POS` → P | `EGT4_TC_NEG` → N |
-
-[![Quatro conectores EGT no esquemático atual](docs/images/schematic-egt-connectors-detail.png)](docs/images/schematic-egt-connectors-detail.png)
-
-### Alimentação e comando dos relés
-
-Cada relé externo recebe dois fios para sua bobina: `RELAYx_VBAT` leva o positivo de `VBAT_ECU`, através de NT5/NT6, e `RELAYx_LS` é o retorno chaveado para GND pelo driver da ECU. No J12, o relé 1 usa os pinos 34/31, e o relé 2 usa 35/32, na ordem VBAT/LS. Os contatos de potência do relé e a alimentação da carga pertencem ao circuito externo.
-
-### Sinais disponibilizados na folha
+<details>
+<summary>Ver redes do chicote agrupadas por função</summary>
 
 | Grupo | Redes na interface externa |
 |---|---|
 | Alimentação | `VBAT_IN`, `V5V0_SENS`, `GND` |
-| Sensores analógicos | `MAP_EXT_IN`, `MAF_EXT_IN`, `TPS1_ADC`, `TPS2_ADC`, `APP1_ADC`, `APP2_ADC`, `OIL_PRESS_ADC`, `FUEL_PRESS_ADC`, `AUX1_ADC`, `AUX2_ADC`, `AUX3_ADC`, `AUX4_ADC`, `AUX5_ADC` |
+| Sensores analógicos | `MAP_EXT_IN`, `MAF_EXT_IN`, `TPS1_ADC`, `TPS2_ADC`, `APP1_ADC`, `APP2_ADC`, `OIL_PRESS_ADC`, `FUEL_PRESS_ADC`, `AUX1_ADC`, `AUX2_ADC`, `AUX3_ADC` |
+| BSPD | `BSE_R_ADC`, `BSE_F_ADC`, `BSPD_COIL_HS` |
 | Temperaturas NTC | `IAT_ADC`, `IAT_RETURN`, `CHT_ADC`, `CHT_RETURN`, `ECT_ADC`, `ECT_RETURN`, `EOT_ADC`, `EOT_RETURN` |
 | Termopares EGT | `EGT1_TC_POS`, `EGT1_TC_NEG`, `EGT2_TC_POS`, `EGT2_TC_NEG`, `EGT3_TC_POS`, `EGT3_TC_NEG`, `EGT4_TC_POS`, `EGT4_TC_NEG` |
 | Neutro e pós-chave | `NEUTRAL_SW_IN`, `IGN_SW_12V` |
@@ -153,91 +153,91 @@ Cada relé externo recebe dois fios para sua bobina: `RELAYx_VBAT` leva o positi
 | Relés auxiliares | `RELAY1_LS`, `RELAY1_VBAT`, `RELAY2_LS`, `RELAY2_VBAT` |
 | Saídas PWM | `PWM1_OUT`, `PWM2_OUT`, `PWM3_OUT`, `PWM4_OUT` |
 
-Essa relação reúne as redes da interface externa. A tabela de alocação contém 76 posições ligadas e sete reservadas. O APP2 entra pelo J11-B4 e o J11-E2 ficou reservado. PWM5/PWM6 aparecem nas anotações de planejamento, mas não são apresentados como saídas externas disponíveis.
+</details>
 
-USB, microSD e os headers de programação/serviço são interfaces separadas dos dois conectores do chicote. Alimentações e retornos usam contatos repetidos conforme a tabela; o dimensionamento de corrente e o percurso desses retornos serão revisados com a PCB.
+**Relés auxiliares.** No J12, o par 34/31 atende à bobina do relé 1 e o par 35/32 à do relé 2. Em cada par, o primeiro pino fornece o positivo de `VBAT_ECU` por NT5 ou NT6 e o segundo é o retorno chaveado. Os contatos de potência ficam no circuito externo. O comando do relé do BSPD tem um estágio próprio em J11-E2.
 
-## Prints dos esquemáticos
+**Termopares.** Os quatro conectores EGT ficam fora das 83 posições. O modelo vinculado é `OMEGA_PCC-SMP-K-5`. Os terminais negativos dos termopares são entradas de medição separadas de GND.
 
-As imagens abaixo mostram as 12 folhas do [PDF atualizado](ECTU.pdf), incluindo a distribuição dos conectores e as quatro entradas EGT. Clique para abrir em resolução maior. O [manifesto das imagens](docs/images/sources.json) registra as páginas e os hashes do PDF e da netlist usados nesta atualização.
+| Canal | Conector | P | N |
+|---|---|---|---|
+| EGT1 | J17 | `EGT1_TC_POS` | `EGT1_TC_NEG` |
+| EGT2 | J16 | `EGT2_TC_POS` | `EGT2_TC_NEG` |
+| EGT3 | J15 | `EGT3_TC_POS` | `EGT3_TC_NEG` |
+| EGT4 | J14 | `EGT4_TC_POS` | `EGT4_TC_NEG` |
 
-| Microcontroladores, clocks e resets | Comunicação, CAN e USB |
-|---|---|
-| [![Microcontroladores](docs/images/schematic-mcus.png)](docs/images/schematic-mcus.png) | [![Interfaces de comunicação](docs/images/schematic-communications.png)](docs/images/schematic-communications.png) |
+[![Conectores dos quatro termopares](docs/images/schematic-egt-connectors-detail.png)](docs/images/schematic-egt-connectors-detail.png)
 
-| Aquisição analógica e PWM | Injeção e comandos de ignição |
-|---|---|
-| [![Aquisição analógica](docs/images/schematic-analog.png)](docs/images/schematic-analog.png) | [![Injeção e ignição](docs/images/schematic-injection-ignition.png)](docs/images/schematic-injection-ignition.png) |
+O intervalo de atualização de cada canal depende do tempo de acomodação do multiplexador e da conversão.
 
-| Rotação, fase e velocidade das rodas | Drivers de IAC e relés |
-|---|---|
-| [![Rotação e fase](docs/images/schematic-crank-cam.png)](docs/images/schematic-crank-cam.png) | [![IAC e relés](docs/images/schematic-low-side.png)](docs/images/schematic-low-side.png) |
+## Verificações pendentes
 
-| Pressão e fluxo de ar | Lambda wideband e aquecedor |
-|---|---|
-| [![Pressão e fluxo de ar](docs/images/schematic-pressure-airflow.png)](docs/images/schematic-pressure-airflow.png) | [![Lambda](docs/images/schematic-lambda.png)](docs/images/schematic-lambda.png) |
+- Revisar o ERC, os estados durante reset e as proteções das entradas.
+- Conferir a orientação dos conectores, a capacidade de corrente dos contatos e os retornos de potência e de sinal.
+- Ensaiar alimentação, injetores, ignição, borboleta e BSPD em bancada, incluindo falhas de sensores, variações da alimentação e cargas simultâneas.
+- Registrar as versões do hardware, do firmware e do Workbench usadas em cada ensaio de integração.
 
-| Alimentação e proteções | Borboleta eletrônica |
-|---|---|
-| [![Alimentação](docs/images/schematic-power.png)](docs/images/schematic-power.png) | [![Borboleta eletrônica](docs/images/schematic-etc.png)](docs/images/schematic-etc.png) |
+## Como abrir o projeto
 
-| Temperaturas e termopares | Conectores do chicote e EGT |
-|---|---|
-| [![Temperaturas](docs/images/schematic-temperatures.png)](docs/images/schematic-temperatures.png) | [![Conectores](docs/images/schematic-connectors.png)](docs/images/schematic-connectors.png) |
-
-O projeto também contém arquivos de PCB e material de revisões anteriores. **A PCB desta nova versão ainda não foi concluída.** Esses arquivos não representam um layout final correspondente ao esquemático atual. Posicionamento, roteamento, integração dos conectores e DRC são as próximas etapas desta revisão.
-
-## Arquivos e abertura do projeto
-
-O projeto é mantido em **Altium Designer**. Para abrir os arquivos editáveis:
+Para consultar o circuito sem o Altium Designer, abra o [PDF completo](ECTU.pdf) ou selecione uma das imagens abaixo. Para trabalhar nos arquivos editáveis, clone o repositório e abra o [projeto](ECTU.PrjPcb) no Altium Designer.
 
 ```bash
 git clone https://github.com/MatheusMarkies/Route-ECU-Hardware.git
 cd Route-ECU-Hardware
 ```
 
-Abra `ECTU.PrjPcb` no Altium e revise as dependências de bibliotecas. O PDF e as imagens podem ser consultados sem o Altium.
+Confira os caminhos das bibliotecas ao abrir o projeto em outro computador. Há referências externas ao diretório do repositório. Consulte as [orientações de bibliotecas](Libraries/LEIA-ME.md), os [modelos de folha](Templates/) e a [configuração de exportação](ECTU.OutJob).
 
-| Arquivo ou pasta | Conteúdo |
+## Esquemáticos
+
+As imagens reproduzem as 13 folhas do PDF exportado em 23/12/2026. O PDF e a [netlist](Project%20Outputs%20for%20ECTU/ECTU.NET) antecedem a atualização de U12. Para conferir os sinais de freio nesse componente, consulte a [folha 3 editável](ExternalInterface.SchDoc). Os nomes dos arquivos abrem as fontes do Altium e as miniaturas abrem as imagens em tamanho maior. O [manifesto](docs/images/sources.json) registra as páginas, os recortes e os hashes do PDF e da netlist. As [instruções de geração](docs/images/README.md) descrevem como atualizar as figuras.
+
+| 1 · [MCU.SchDoc](MCU.SchDoc) | 2 · [CommunicationInterfaces.SchDoc](CommunicationInterfaces.SchDoc) |
 |---|---|
-| [ECTU.PrjPcb](ECTU.PrjPcb) | Projeto principal do Altium. |
-| [ECTU.pdf](ECTU.pdf) | Exportação do projeto; inclui as folhas do esquemático. |
-| [ECTU.NET](Project%20Outputs%20for%20ECTU/ECTU.NET) | Netlist da revisão usada para conferir a alocação dos conectores. |
-| [MCU.SchDoc](MCU.SchDoc) | H7, G0, clocks, programação e resets. |
-| [CommunicationInterfaces.SchDoc](CommunicationInterfaces.SchDoc) | CAN, USB, UART, I²C, FRAM e microSD. |
-| [ExternalInterface.SchDoc](ExternalInterface.SchDoc) | ADCs externos, entradas auxiliares e saídas PWM. |
-| [SparkAndFuel.SchDoc](SparkAndFuel.SchDoc) | Injeção e comandos de ignição. |
-| [CrankAndCam.SchDoc](CrankAndCam.SchDoc) | CKP, CMP e entradas de velocidade das rodas. |
-| [TemperatureSensors.SchDoc](TemperatureSensors.SchDoc) | Temperaturas NTC e termopares. |
-| [PressureAirflow.SchDoc](PressureAirflow.SchDoc) | Pressão e fluxo de ar. |
-| [LambdaWidebandController.SchDoc](LambdaWidebandController.SchDoc) | Controlador lambda e aquecedor. |
-| [ETC.SchDoc](ETC.SchDoc) | Acionamento da borboleta eletrônica. |
-| [LowSideSwitches.SchDoc](LowSideSwitches.SchDoc) | IAC e relés auxiliares. |
-| [PowerManagement.SchDoc](PowerManagement.SchDoc) | Alimentação, reguladores e filtros. |
-| [ECUConnectors.SchDoc](ECUConnectors.SchDoc) | J11/J12 e quatro conectores EGT dedicados. |
-| [docs/ALOCACAO_CONECTORES.md](docs/ALOCACAO_CONECTORES.md) | Tabela dos 83 pinos principais, identificação dos EGTs e conferência com a netlist. |
-| [Libraries/](Libraries/) | Bibliotecas locais e documentação dos vínculos. |
-| [Templates/](Templates/) | Modelo dos carimbos do projeto. |
-| [docs/images/](docs/images/) | Prints, diagramas editáveis e rastreabilidade das imagens. |
+| [![Microcontroladores e resets](docs/images/schematic-mcus.png)](docs/images/schematic-mcus.png) | [![Comunicação e armazenamento](docs/images/schematic-communications.png)](docs/images/schematic-communications.png) |
 
-Algumas referências de bibliotecas e modelos ainda são herdadas do ambiente de desenvolvimento. A presença das cópias locais não garante que todos os vínculos do Altium estejam resolvidos em outro computador. Consulte as [orientações das bibliotecas](Libraries/LEIA-ME.md) e confira símbolos, footprints e caminhos antes de atualizar o projeto.
+| 3 · [ExternalInterface.SchDoc](ExternalInterface.SchDoc) | 4 · [SparkAndFuel.SchDoc](SparkAndFuel.SchDoc) |
+|---|---|
+| [![Entradas analógicas e PWM](docs/images/schematic-analog.png)](docs/images/schematic-analog.png) | [![Injeção e ignição](docs/images/schematic-injection-ignition.png)](docs/images/schematic-injection-ignition.png) |
 
-## Próximas etapas
+| 5 · [CrankAndCam.SchDoc](CrankAndCam.SchDoc) | 6 · [LowSideSwitches.SchDoc](LowSideSwitches.SchDoc) |
+|---|---|
+| [![Rotação, fase e rodas](docs/images/schematic-crank-cam.png)](docs/images/schematic-crank-cam.png) | [![IAC e relés](docs/images/schematic-low-side.png)](docs/images/schematic-low-side.png) |
 
-- Revisar ERC, tipos elétricos dos pinos, estados durante inicialização/reset e circuitos de proteção.
-- Validar o mapeamento físico dos conectores, dimensionar contatos e revisar a alocação elétrica antes de fechar o chicote.
-- Desenvolver a PCB da nova versão e revisar posicionamento, roteamento, dissipação e DRC.
-- Implementar e integrar os firmwares dos dois MCUs com o Workbench.
-- Definir o protocolo SPI, o encaminhamento USB, as filas, os limites de tráfego e a sincronização dos dados.
-- Validar aquisição, atuadores, comunicação e temporização em bancada, incluindo carga simultânea de periféricos.
-- Registrar a revisão de hardware e as versões de firmware/software utilizadas em cada resultado de teste.
+| 7 · [PressureAirflow.SchDoc](PressureAirflow.SchDoc) | 8 · [LambdaWidebandController.SchDoc](LambdaWidebandController.SchDoc) |
+|---|---|
+| [![Pressão e fluxo de ar](docs/images/schematic-pressure-airflow.png)](docs/images/schematic-pressure-airflow.png) | [![Sonda lambda e aquecedor](docs/images/schematic-lambda.png)](docs/images/schematic-lambda.png) |
 
-## Contribuições
+| 9 · [PowerManagement.SchDoc](PowerManagement.SchDoc) | 10 · [ETC.SchDoc](ETC.SchDoc) |
+|---|---|
+| [![Alimentação e proteções](docs/images/schematic-power.png)](docs/images/schematic-power.png) | [![Borboleta eletrônica](docs/images/schematic-etc.png)](docs/images/schematic-etc.png) |
 
-Sugestões, revisões de circuito e contribuições de documentação são bem-vindas por issues e pull requests. Ao apontar um problema, informe a revisão ou commit, a folha, o designador e a rede envolvidos. Para alterações de circuito, descreva a justificativa e a verificação realizada.
+| 11 · [ECUConnectors.SchDoc](ECUConnectors.SchDoc) | 12 · [TemperatureSensors.SchDoc](TemperatureSensors.SchDoc) |
+|---|---|
+| [![Conectores e chicote](docs/images/schematic-connectors.png)](docs/images/schematic-connectors.png) | [![NTCs e termopares](docs/images/schematic-temperatures.png)](docs/images/schematic-temperatures.png) |
+
+**13** · [BSPD.SchDoc](BSPD.SchDoc) · [Abrir a folha do BSPD em tamanho maior](docs/images/schematic-bspd.png)
+
+## Repositórios e contribuições
+
+| Repositório | Conteúdo |
+|---|---|
+| [Route ECU Hardware](https://github.com/MatheusMarkies/Route-ECU-Hardware) | Esquemáticos, bibliotecas e documentação de hardware. |
+| [Route ECU Firmware](https://github.com/MatheusMarkies/Route-ECU-Firmware) | Firmware embarcado dos controladores. |
+| [Route ECU Workbench](https://github.com/MatheusMarkies/Route-ECU-Workbench) | Aplicação de telemetria, configuração e ajuste da ECU. |
+
+Para relatar um problema, abra uma *issue* com a revisão ou o commit, a folha, o designador e a rede envolvidos. Em um *pull request*, descreva a alteração, a justificativa e as verificações realizadas.
 
 ## Autor e licença
 
-Projeto de [Matheus Markies](https://github.com/MatheusMarkies).
+Copyright © 2026 [Matheus Markies](https://github.com/MatheusMarkies). O hardware e a documentação original da Route ECU estão disponíveis para **uso pessoal e acadêmico, sem exploração comercial**, conforme a [licença completa](LICENSE).
 
-A licença do hardware está em definição. Este repositório ainda não contém um arquivo `LICENSE`.
+| Uso | Condições |
+|---|---|
+| Estudar, copiar, modificar, fabricar, montar e testar | Permitido para uso pessoal, ensino, pesquisa, TCC e equipes estudantis, incluindo Fórmula SAE, sem finalidade comercial. |
+| Compartilhar os arquivos | Distribua gratuitamente para as mesmas finalidades. Mantenha os créditos, o link e a licença. Identifique as mudanças e cite o autor e o repositório em trabalhos acadêmicos. |
+| Contratar fabricação ou montagem | É permitido pagar pela produção das unidades para o próprio projeto. O prestador só pode usar os arquivos necessários para aquela encomenda, sem estoque ou revenda. |
+| Vender hardware, kits ou arquivos | **Proibido, inclusive a preço de custo e em versões modificadas**, salvo autorização prévia e por escrito do titular. |
+| Incorporar o projeto a produtos comerciais, alugar, licenciar mediante pagamento ou prestar serviços remunerados | Exige autorização prévia e por escrito, ressalvada a fabricação sob encomenda prevista na seção 3 da licença. |
+
+A licença cobre os materiais originais sobre os quais o autor detém direitos. Bibliotecas e modelos de terceiros mantêm seus próprios termos, incluindo as [restrições de redistribuição dos modelos da SamacSys](Libraries/IntLib/LIB_74LVC1G157GV-Q100H/license.txt). Os repositórios de firmware e do Workbench ficam fora desta licença.

@@ -1,0 +1,63 @@
+Route ECU — Licença de hardware para uso pessoal e acadêmico
+Copyright © 2026 Matheus Markies
+https://github.com/MatheusMarkies/Route-ECU-Hardware
+
+1. Arquivos abrangidos
+
+Esta licença abrange os esquemáticos, o layout da placa, os arquivos de
+projeto e fabricação e a documentação original da Route ECU sobre os quais
+o autor detém os direitos. Bibliotecas, modelos e outros materiais de
+terceiros continuam sujeitos aos termos de seus respectivos titulares.
+Esta licença não se estende aos repositórios de firmware e do Workbench.
+
+2. Usos permitidos
+
+O autor concede permissão gratuita, não exclusiva e mundial para estudar,
+copiar e modificar os arquivos e para fabricar, montar, testar e usar a
+placa original ou modificada exclusivamente para uma das seguintes
+finalidades, sempre sem exploração comercial e enquanto forem respeitadas
+as condições desta licença.
+
+  a) Uso pessoal, incluindo aprendizado, experimentação e projetos de hobby.
+  b) Uso acadêmico, incluindo ensino, pesquisa, trabalhos de conclusão de
+     curso e projetos de equipes estudantis, como a Fórmula SAE.
+
+É permitido compartilhar gratuitamente os arquivos originais ou modificados
+para essas mesmas finalidades. Mantenha o crédito a Matheus Markies, o link
+do projeto e esta licença junto aos arquivos. Identifique as alterações
+feitas e não as apresente como versões oficiais. Ao publicar trabalhos
+acadêmicos que utilizem o projeto, cite o autor e o repositório.
+
+3. Fabricação sob encomenda
+
+Para os usos permitidos, o usuário pode enviar os arquivos estritamente
+necessários a um prestador remunerado de fabricação ou montagem. O prestador
+pode usá-los apenas para atender à encomenda e entregar as unidades ao
+solicitante. Esta permissão não abrange produção para estoque, oferta a
+outros clientes, revenda ou reutilização dos arquivos em outros pedidos.
+
+4. Restrições comerciais
+
+Fora da encomenda prevista na seção 3, esta licença não autoriza vender,
+oferecer à venda, alugar ou licenciar mediante pagamento os arquivos,
+placas nuas ou montadas, kits ou ECUs, mesmo a preço de custo. A restrição
+abrange tanto o projeto original quanto as versões que utilizem ou adaptem
+os materiais abrangidos.
+
+Também não se autoriza usar esses materiais para desenvolver ou fabricar
+produtos comerciais, incorporá-los a produtos destinados à venda ou usar
+o projeto para prestar serviços remunerados. Dar crédito ao autor ou
+publicar as modificações não concede autorização comercial.
+
+Qualquer uso além das permissões desta licença que dependa dos direitos
+do titular exige autorização prévia e por escrito do titular.
+
+5. Limites
+
+O projeto é experimental e fornecido sem garantia de funcionamento,
+segurança ou adequação a uma aplicação específica, nos limites da lei.
+Cabe a quem o utiliza verificar o projeto e validar sua aplicação.
+
+Ficam preservados os direitos assegurados pela legislação aplicável e as
+permissões de visualização e criação de forks concedidas pelos termos do
+GitHub. Todos os demais direitos do titular ficam reservados.

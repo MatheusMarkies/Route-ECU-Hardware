@@ -3,7 +3,7 @@
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52677b"/></marker></defs>
 <rect width="1600" height="870" fill="#f7f9fc"/>
 <text x="55" y="63" fill="#152c44" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">Comunicação entre os MCUs e o PC</text>
-<text x="55" y="105" fill="#52677b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Proposta de firmware: transferências assíncronas e trabalho de comunicação limitado</text>
+<text x="55" y="105" fill="#52677b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Proposta de firmware com transferências assíncronas e filas limitadas</text>
 <rect x="55" y="190" width="310" height="170" rx="13" fill="#ffffff" stroke="#245fa1" stroke-width="2"/>
 <rect x="55" y="205" width="5" height="140" fill="#245fa1"/>
 <text x="77" y="229" fill="#245fa1" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">G0 · aquisição</text>
@@ -38,7 +38,7 @@
 <rect x="445" y="415" width="700" height="105" rx="13" fill="#fff8eb" stroke="#9c6526" stroke-width="2"/>
 <rect x="445" y="430" width="5" height="75" fill="#9c6526"/>
 <text x="467" y="454" fill="#9c6526" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">H7 · controle do motor</text>
-<text x="467" y="492" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Prioridade sobre a comunicação; usa uma cópia consistente dos dados.</text>
+<text x="467" y="492" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">O controle tem prioridade e usa uma cópia consistente dos dados.</text>
 <polyline points="600,360 600,415" fill="none" stroke="#52677b" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="600.00,415.00 595.00,403.00 605.00,403.00" fill="#52677b"/>
 <rect x="55" y="590" width="310" height="145" rx="13" fill="#ffffff" stroke="#245fa1" stroke-width="2"/>
@@ -71,6 +71,6 @@
 <polyline points="600,590 600,520" fill="none" stroke="#52677b" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="600.00,520.00 605.00,532.00 595.00,532.00" fill="#52677b"/>
 <path d="M 55 778 H 1545" stroke="#d3dce6"/>
-<text x="55" y="811" fill="#263d52" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">O painel pode substituir amostras antigas; comandos precisam de confirmação e tratamento de fila cheia.</text>
-<text x="55" y="839" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">DMA, protocolo, taxas de atualização e jitter ainda precisam ser implementados e medidos.</text>
+<text x="55" y="811" fill="#263d52" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">O painel pode substituir amostras antigas. Comandos precisam de confirmação e tratamento de fila cheia.</text>
+<text x="55" y="839" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Validar o protocolo e o uso de DMA. Medir a taxa de atualização e a variação da latência.</text>
 </svg>

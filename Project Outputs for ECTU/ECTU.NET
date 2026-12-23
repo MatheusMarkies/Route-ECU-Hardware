@@ -23776,6 +23776,7 @@ BSE_R_ADC
 C50-2 0.1µF-2 Passive      
 J11-D4 Main-D4 Passive      
 R39-2 100K-2 Passive      
+U7-23 ADS8688IDBTR-AIN_3P Input        
 U40-3 LM393D-1IN+ Input        
 U40-6 LM393D-2IN- Input        
 U51-6 LM393D-2IN- Input        
@@ -23816,6 +23817,7 @@ BSE_F_ADC
 C49-2 0.1µF-2 Passive      
 J11-E1 Main-E1 Passive      
 R38-2 100K-2 Passive      
+U7-25 ADS8688IDBTR-AIN_4P Input        
 U39-3 LM393D-1IN+ Input        
 U39-6 LM393D-2IN- Input        
 U51-2 LM393D-1IN- Input        
@@ -23878,12 +23880,10 @@ U1-90 STM32H743VIT6-PB4 IO
 )
 (
 AUX5_ADC
-U7-25 ADS8688IDBTR-AIN_4P Input        
 U12-5 SP721ABTG-IN_4 Input        
 )
 (
 AUX4_ADC
-U7-23 ADS8688IDBTR-AIN_3P Input        
 U12-6 SP721ABTG-IN_6 Input        
 )
 (

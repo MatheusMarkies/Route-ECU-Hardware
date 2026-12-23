@@ -3,7 +3,7 @@
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52677b"/></marker></defs>
 <rect width="1600" height="1160" fill="#f7f9fc"/>
 <text x="55" y="63" fill="#152c44" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">ROUTE ECU / ECTU</text>
-<text x="55" y="105" fill="#52677b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Arquitetura do esquemático consolidado em 31/10/2026</text>
+<text x="55" y="105" fill="#52677b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Arquitetura do hardware · esquemático de 23/12/2026</text>
 <rect x="580" y="200" width="420" height="245" rx="13" fill="#edf8f5" stroke="#08766e" stroke-width="2"/>
 <rect x="580" y="215" width="5" height="215" fill="#08766e"/>
 <text x="602" y="239" fill="#08766e" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">STM32H743VIT6 · H7</text>
@@ -15,7 +15,7 @@
 <rect x="580" y="725" width="5" height="215" fill="#245fa1"/>
 <text x="602" y="749" fill="#245fa1" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">STM32G071RBT6 · G0</text>
 <text x="602" y="787" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Captura das quatro rodas</text>
-<text x="602" y="816" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Temperaturas, EGT e CAN</text>
+<text x="602" y="816" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Temperaturas, EGT, CAN e PWM</text>
 <text x="602" y="845" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">I²C2: FRAM + ADG729</text>
 <text x="602" y="874" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">UART e SWD/reset próprios</text>
 <rect x="55" y="200" width="420" height="245" rx="13" fill="#ffffff" stroke="#08766e" stroke-width="2"/>
@@ -23,14 +23,15 @@
 <text x="77" y="239" fill="#08766e" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Aquisição principal</text>
 <text x="77" y="277" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">CKP / CMP: VR ou Hall</text>
 <text x="77" y="306" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">2 × ADS8688 via SPI</text>
-<text x="77" y="335" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">TPS, APP1, pressões e AUX</text>
+<text x="77" y="335" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">TPS1/2, APP1/2, pressões e AUX1–3</text>
 <text x="77" y="364" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">MAP / MAF e sinais do CJ125</text>
+<text x="77" y="393" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Freios em U7 · traseiro 3, dianteiro 4</text>
 <rect x="55" y="495" width="420" height="190" rx="13" fill="#ffffff" stroke="#9c6526" stroke-width="2"/>
 <rect x="55" y="510" width="5" height="160" fill="#9c6526"/>
 <text x="77" y="534" fill="#9c6526" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Estágios de saída</text>
-<text x="77" y="572" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">4 injetores / 4 comandos de ignição</text>
-<text x="77" y="601" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">ETC, IAC e dois relés</text>
-<text x="77" y="630" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">4 saídas PWM</text>
+<text x="77" y="572" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">4 injetores High-Z · VNL5050S5-E</text>
+<text x="77" y="601" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">4 comandos de ignição · TC4424</text>
+<text x="77" y="630" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">ETC, IAC e dois relés</text>
 <rect x="55" y="735" width="420" height="220" rx="13" fill="#ffffff" stroke="#245fa1" stroke-width="2"/>
 <rect x="55" y="750" width="5" height="190" fill="#245fa1"/>
 <text x="77" y="774" fill="#245fa1" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Aquisição auxiliar</text>
@@ -43,7 +44,7 @@
 <text x="1132" y="249" fill="#7054a1" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">PC · Route ECU Workbench</text>
 <text x="1132" y="287" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">USB Full Speed no H7</text>
 <text x="1132" y="316" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Telemetria e tuning:</text>
-<text x="1132" y="345" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">integração de firmware em definição</text>
+<text x="1132" y="345" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">integração prevista com o firmware</text>
 <rect x="1110" y="485" width="435" height="140" rx="13" fill="#ffffff" stroke="#536b83" stroke-width="2"/>
 <rect x="1110" y="500" width="5" height="110" fill="#536b83"/>
 <text x="1132" y="524" fill="#536b83" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">microSD</text>
@@ -57,7 +58,7 @@
 <rect x="1110" y="920" width="435" height="100" rx="13" fill="#ffffff" stroke="#536b83" stroke-width="2"/>
 <rect x="1110" y="935" width="5" height="70" fill="#536b83"/>
 <text x="1132" y="959" fill="#536b83" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">FRAM · MB85RC1MT</text>
-<text x="1132" y="997" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">I²C2 do G0 no netlist atual</text>
+<text x="1132" y="997" fill="#263d52" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">I²C2 do G0</text>
 <polyline points="475,315 580,315" fill="none" stroke="#52677b" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="580.00,315.00 568.00,320.00 568.00,310.00" fill="#52677b"/>
 <text x="528" y="295" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Entradas</text>
@@ -89,6 +90,6 @@
 <polygon points="1000.00,905.00 1012.00,900.00 1012.00,910.00" fill="#52677b"/>
 <text x="1055" y="999" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">I²C2</text>
 <path d="M 55 1068 H 1545" stroke="#d3dce6"/>
-<text x="55" y="1101" fill="#263d52" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Esquemático desta etapa concluído. A PCB da nova versão ainda está pendente.</text>
-<text x="55" y="1129" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Diagrama de conexões e funções previstas; implementação e desempenho dependem de firmware e validação.</text>
+<text x="55" y="1101" fill="#263d52" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BSPD em hardware  ·  TPS1/2 e freios dianteiro e traseiro  →  comparadores e temporização  →  comando do relé em J11-E2.</text>
+<text x="55" y="1129" fill="#52677b" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">A integração do firmware e o comportamento dos circuitos dependem de ensaios.</text>
 </svg>

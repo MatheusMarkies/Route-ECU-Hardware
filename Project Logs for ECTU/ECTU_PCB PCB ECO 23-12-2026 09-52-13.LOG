@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=BSE_R_ADC Pin=U7-23
+Added Pin To Net: NetName=BSE_F_ADC Pin=U7-25
+Added Pin To Net: NetName=BSE_F_ADC Pin=U12-5
+Added Pin To Net: NetName=BSE_R_ADC Pin=U12-6
